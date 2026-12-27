@@ -39,11 +39,21 @@ Anything not listed as confirmed is shown on the page as "to be confirmed", neve
 4. Three heroes (tooth as watermelon, meet the doctors, weekend dentist). Rejected: the hero must be about the visitor
 5. "Eat the apple. See the dentist anyway." was chosen and shown in five settings
 6. The fruit was questioned, because the brand is watermelon. More sarcastic lines were requested
+7. December 27: six-section home page, one visitor question each: hero, What's going on, You see it then you decide, $99, Two dentists, Saturday or Sunday. Buttons are 44 px tall; the standard is WCAG 2.2 AA
+
+8. December 27: treatment pages rebuilt below their openings. Research found the old lower halves were the same text blocks on every page
 
 ## Where it stands
-- **Hero line: not chosen.** Suggested: "Apples keep the doctor away. So we picked watermelon." The full list is in `HERO-LINES.md`
-- **Hero picture: not chosen.** Suggested: the Sunday table with a watermelon slice as the star
-- `home/site/index.html` still has the older lamp opening
+- **Hero line:** "Eat the apple. Visit the dentist anyway."
+- **Hero picture:** a still picture: the whole watermelon slice (img/slice-hd.webp, from home/tools/hdslice.py) tilted, with the bitten apple tucked under its right edge, away from the text. No motion, by request
+- **Section joins (Rivian as the reference):** the 3D scan arrives as a rounded card and opens to full screen. Sections meet at clean edges: the user tried and rejected blending one background into the next
+- Doctors section: plain green band from the business card. A whole watermelon rolls from it down to booking and opens there
+- $99 fine print is 14 px by request (the brand notes ask for 18 px or larger)
+- `home/site/index.html` is the new page (`src/start.html`, `start.css`, `start.js`). The older lamp page is `home-lamp.html`
+- The text in sections 2 to 6 is temporary; the project owner is writing the final text
+- **Treatment pages** (`src/open-*.html`, `src/drawings.mjs`, `treat.css`): one drawing explains each idea. Crowns: the cap comes down, the crack runs deeper. Aligners: crowded teeth move into line, a day with trays. Night guards: teeth wear flat and stay flat, beside a guard. Cleanings: the gap a toothbrush misses. Emergencies: no pictures, 911 line first, numbered steps, open or closed in Texas time
+- Supplied treatment words are unchanged; our own draft lines sit under "added" in `src/treatments.json` until a dentist approves them
+- **Private preview:** `home/tools/pack-preview.mjs dist` makes a flat copy with the films as MP4 for a claude.ai artifact
 - Not done: real phone and Safari tests, screen readers, speed test, own font files (Google Fonts are temporary), password-protected hosting, booking system
 - Doctors still need to approve all new wording, above all the emergency advice
 - The two source PDFs ("What the doctors asked for" and "Website handoff") are not in this repository

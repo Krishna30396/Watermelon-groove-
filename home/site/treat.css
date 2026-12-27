@@ -1,0 +1,63 @@
+/* Treatment pages below the opening: every section explains one thing with one drawing. Clean edges, no blending. */
+.body{fill:#fffdf9}.gum{fill:var(--blush)}.shine{fill:none;stroke:var(--light);stroke-width:7;stroke-linecap:round;opacity:.75}.line{fill:none;stroke:var(--red);stroke-width:6;stroke-linejoin:round;stroke-linecap:round}.fill{fill:var(--sage)}.canal{fill:var(--pink)}
+.mid-t{font:400 clamp(25px,2.35vw,38px)/1.2 var(--serif);letter-spacing:-.02em;text-wrap:pretty}.inner svg{display:block;width:100%;height:auto;overflow:visible}
+.inner :is(.show,.signs,.day,.snore,.bite,.moves) h2{font-size:clamp(40px,5vw,76px)}
+/* Drawing beside words */
+.show{background:var(--pale);padding:var(--gap) var(--m);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,7vw,120px);align-items:center}.show.flip{background:var(--cream)}.show.flip .pic{order:2}
+.show .txt{display:grid;gap:22px;max-width:620px}.show .mid-t+h2{margin-top:clamp(20px,3vw,44px)}.show .txt>p:not(.mid-t){max-width:46ch}
+.show .pic{justify-self:center;width:100%}.d-cap{max-height:78svh}.d-deep{max-height:68svh}.note{font-size:18px;text-align:center;margin-top:18px}
+/* Crowns: the lid comes down as you scroll; the crack runs deeper as you scroll */
+.lid{transform:translateY(calc((1 - clamp(0,(var(--v,1) - .3)*4.6,1))*-112px))}.flip .body{stroke:var(--leaf);stroke-width:2.5}.lid .body{fill:#fff6ea}
+.deep{background:var(--leaf);color:var(--cream)}.grow{stroke-dasharray:1;stroke-dashoffset:calc(1 - clamp(.18,(var(--v,1) - .22)*2.6,1))}
+.signs{background:var(--pale);padding:var(--gap) var(--m)}.signs h2{margin-bottom:22px}.inner .signs h2{letter-spacing:-.035em}.inner .signs .big{max-width:25ch}.p-night-guards .signs{background:var(--cream)}.signs .lead{margin-top:28px;max-width:52ch}
+.signs ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,4vw,64px);margin-top:clamp(36px,5vw,72px);text-align:center}.signs li svg{max-height:46svh}.signs li span{display:block;margin-top:18px;font:400 clamp(20px,2vw,30px)/1.15 var(--serif);letter-spacing:-.015em}
+/* Aligners */
+.moves{padding:var(--gap) var(--m)}.moves ol{list-style:none;counter-reset:n;padding:0;margin-top:clamp(28px,4vw,60px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,3vw,52px)}.moves li{counter-increment:n}.moves li p{margin-top:22px;font-size:clamp(19px,1.45vw,22px);line-height:1.42}.moves li p::before{content:counter(n) ". ";font-weight:600}
+.d-arch .body{stroke:var(--leaf);stroke-width:2.5;transform:translate(calc(var(--x)*var(--k,1)*1px),calc(var(--y)*var(--k,1)*1px)) rotate(calc(var(--r)*var(--k,1)*1deg))}.a3{--k:.45}.a4{--k:0}.move{--k:calc(1 - clamp(0,(var(--v,1) - .28)*2.7,1))}
+.scan{stroke:var(--pink);stroke-width:9;stroke-linecap:round}.ghost rect{fill:none;stroke:var(--red);stroke-width:3;stroke-dasharray:6 6}.wire{fill:none;stroke:var(--pink);stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.tray-band{fill:none;stroke:var(--light);stroke-width:82;stroke-linecap:round;stroke-linejoin:round}.move .tray-band{stroke:#fef7f1a6}
+.day{background:var(--leaf);color:var(--cream);padding:var(--gap) var(--m)}.band{display:flex;gap:6px;margin:clamp(36px,5vw,72px) 0 74px;height:clamp(56px,8vw,120px)}.band i{background:var(--light);color:var(--leaf);border-radius:14px;display:grid;place-items:center;font-style:normal;font-weight:600;text-align:center;line-height:1.15}.band i:first-child{border-radius:99px 14px 14px 99px}.band i:last-child{border-radius:14px 99px 99px 14px}.band b{flex:.42;position:relative;font-weight:600}.band b span{position:absolute;left:50%;top:calc(100% + 14px);transform:translateX(-50%);white-space:nowrap}
+.cols{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px clamp(32px,7vw,120px)}.cols p:not(.mid-t){max-width:52ch}
+/* Night guards */
+.morning{padding:var(--gap) var(--m)}
+.bite{background:var(--pale)}.teeth{position:relative}.was{fill:none;stroke:var(--red);stroke-width:3;stroke-dasharray:8 8}.lost{clip-path:inset(0 -4px calc(clamp(0,(var(--v,1) - .16)*3.4,1)*34%) -4px)}.bite .body{stroke:none}.guard-band{fill:#c9d4b599;stroke:var(--leaf);stroke-width:2.5}
+.lab{display:grid;grid-template-columns:1fr 1fr;text-align:center;font-weight:600;font-size:clamp(18px,1.5vw,22px);margin-top:16px}.bite .txt{padding:clamp(40px,5vw,72px) var(--m) var(--gap)}.bite h2{margin-bottom:22px}.inner .bite .big{max-width:26ch}
+.snore{background:var(--leaf);color:var(--cream);padding:var(--gap) var(--m);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px clamp(32px,7vw,120px);align-items:start}
+/* Cleanings: the part a toothbrush misses goes away as you scroll */
+.gap{padding-block:0;padding-left:0;overflow:hidden}.gap .pic{align-self:end;justify-self:start}.gap .txt{padding-block:var(--gap)}.tartar{fill:var(--sage);opacity:calc(1 - clamp(0,(var(--v,1) - .42)*5,1))}
+.photo{margin:clamp(28px,4vw,56px) 0 0;aspect-ratio:21/9;max-height:62svh;width:100%;border:2px dashed var(--sage);border-radius:28px;background:var(--pale);display:grid;place-items:center;padding:20px;text-align:center}
+/* Cost: three plain rows, honest about what is not known yet */
+.cost dl{margin-top:clamp(28px,3.4vw,52px)}.cost dl div{display:flex;justify-content:space-between;align-items:center;gap:16px;border-top:1px solid var(--sage);min-height:72px}.cost dl div:last-child{border-bottom:1px solid var(--sage)}.cost dt{font:400 clamp(22px,2vw,30px)/1.2 var(--serif);letter-spacing:-.015em}.cost dd{margin:0}
+/* Emergencies: nothing moves and nothing is drawn */
+.urgent{padding-top:96px;gap:clamp(16px,1.8vw,26px)}.first{font-weight:400}.first>p{font-weight:600}.first summary{cursor:pointer;min-height:44px;display:inline-flex;align-items:center;font-size:19px;text-decoration:underline;text-underline-offset:.25em}.first summary::-webkit-details-marker{display:none}.first summary{list-style:none}.first summary::after{content:"+";margin-left:10px;font-size:26px;text-decoration:none;display:inline-block}.first [open] summary::after{content:"\2212"}.first ul{padding-left:22px;font-size:20px;columns:2;column-gap:48px}.first li{padding:3px 0;break-inside:avoid}
+.ring{display:flex;flex-wrap:wrap;align-items:center;gap:10px clamp(24px,4vw,64px)}.urgent .dial{font-size:min(10.4vw,164px);line-height:1}.status{font-weight:600;font-size:clamp(20px,1.6vw,24px);line-height:1.35;max-width:25ch}
+.jump h2{font-size:clamp(24px,2vw,30px);letter-spacing:-.02em;margin-bottom:12px}.jump ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.jump a{display:grid;align-items:center;height:100%;min-height:64px;padding:14px 20px;border-radius:18px;background:var(--leaf);color:var(--cream);text-decoration:none;font-weight:600;font-size:20px;line-height:1.2}.jump a:hover{background:var(--night)}
+.aid article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:14px clamp(32px,6vw,100px);padding:clamp(28px,3.4vw,52px) 0;border-top:1px solid var(--sage)}.aid article:first-child{border:0}.aid article>div{display:grid;gap:14px}.inner .aid h2{font-size:clamp(34px,4.2vw,66px)}.aid :is(p,li){font-size:clamp(20px,1.55vw,24px);line-height:1.45;max-width:48ch}
+.aid ol{padding:0;list-style:none;counter-reset:n}.aid ol li{display:grid;grid-template-columns:52px 1fr;padding:14px 0;border-top:1px solid var(--sage);counter-increment:n;column-gap:0;gap:0;align-items:baseline;max-width:none}.aid ol li::before{content:counter(n);font:400 38px/1 var(--serif);color:var(--leaf)}.aid ol li span{grid-column:2}.tag{font-weight:600;color:var(--seed)}.stop{font-weight:600;border-left:4px solid var(--red);padding-left:18px}
+.where{background:var(--light)}.where .cols{margin-top:clamp(28px,3.4vw,52px);grid-template-columns:1fr 1fr}
+@media(max-width:800px),(max-aspect-ratio:1/1){
+ .show,.snore,.cols,.where .cols{grid-template-columns:minmax(0,1fr)}.show.flip .pic{order:0}.show .pic svg{max-height:52svh}.gap{padding-right:0}.gap .txt{padding:36px var(--m) var(--gap)}.gap .pic{order:-1}
+ .moves ol{grid-template-columns:minmax(0,1fr);gap:26px}.moves li{display:grid;grid-template-columns:minmax(0,38%) 1fr;gap:20px;align-items:center}.moves li p{margin:0}
+ .signs ul{gap:10px}.signs li span{font-size:19px}.photo{aspect-ratio:4/3}.band{margin-bottom:60px;gap:4px}.band b{flex:.9}.band i{border-radius:8px}
+ .first ul{columns:1;font-size:19px}.urgent .dial{font-size:14.6vw}.jump ul{grid-template-columns:1fr 1fr;gap:10px}.jump a{padding:12px 14px;font-size:19px}.aid article{grid-template-columns:minmax(0,1fr)}.cost dl div{flex-wrap:wrap;padding:12px 0}}
+/* The tray keeps clear of its headline and words on wide screens */
+@media(min-width:801px) and (min-aspect-ratio:1/1){.inner .tray{grid-template-columns:24vw 1fr min(23vw,310px)}.inner .tray h1{grid-column:1;align-self:end;grid-row:1/3;font-size:4.7vw;line-height:.98;padding-bottom:22svh}.inner .tray .aside{grid-column:3;grid-row:1/3;align-self:end;padding-bottom:4svh}.inner .tray .lead{font-size:clamp(18px,1.55vw,23px)}.tray .slide{grid-row:3}}
+@media(max-width:800px),(max-aspect-ratio:1/1){.band i:first-child{flex:2!important}.band i{font-size:18px;padding:0 4px}.band b span{font-size:18px}}
+@media(max-height:700px) and (min-width:801px){.signs li svg{max-height:38svh}.signs ul{margin-top:28px}}
+/* Squarer screens (tablets on their side): the tray sits above its words */
+@media(min-width:801px) and (min-aspect-ratio:1/1) and (max-aspect-ratio:8/5){.inner .tray{grid-template-columns:1fr minmax(0,360px);grid-template-rows:1fr auto auto;min-height:760px;gap:0 40px}.inner .tray>:is(canvas,.still){height:64%;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}.inner .tray h1{grid-row:2;padding-bottom:0;align-self:center;font-size:5.4vw}.inner .tray .aside{grid-column:2;grid-row:2;padding-bottom:0}}
+.top nav a{min-width:44px;justify-content:center}.top .menu nav a{justify-content:flex-start}
+/* After the reviews */
+.inner svg.w4{display:none}@media(max-width:800px),(max-aspect-ratio:1/1){.inner svg.w4{display:block}.inner svg.w8{display:none}}
+.canal{fill:var(--sage)}.plain li::before{color:var(--leaf)!important}.photo{aspect-ratio:auto!important;height:clamp(180px,30svh,320px)}
+.gap .note{margin:0;text-align:left}.from{display:block;font:600 clamp(20px,1.7vw,26px)/1.3 var(--sans);letter-spacing:0;margin-top:22px}
+.morning ol{counter-reset:m}.morning li{counter-increment:m;display:flex;gap:.45em}.morning li::before{content:counter(m)}
+/* Not open, or closed: what to do now is the big text, and our own number steps back */
+.urgent:is([data-now=before],[data-now=closed]) .ring{display:grid;gap:8px}.urgent:is([data-now=before],[data-now=closed]) .status{order:-1;font:400 clamp(32px,4.4vw,66px)/1.06 var(--serif);letter-spacing:-.03em;max-width:24ch;color:var(--red)}.urgent:is([data-now=before],[data-now=closed]) .dial{font:600 22px/1.3 var(--sans);letter-spacing:0;color:var(--leaf);min-height:44px;display:inline-flex;align-items:center;justify-self:start;text-decoration:underline}.urgent:is([data-now=before],[data-now=closed]) h1{font-size:clamp(28px,2.6vw,40px)}
+.dial b{font-weight:inherit}.dial span:last-child{display:block;font:600 22px/1.4 var(--sans);letter-spacing:0;color:var(--leaf)}.urgent:is([data-now=before],[data-now=closed]) .dial span:last-child{display:inline;margin-left:.4em}
+/* Cleanings: the first screen keeps a marked space for the real photo */
+.inner .dull{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:center;align-content:stretch;padding-bottom:clamp(28px,5svh,56px)}.inner .dull h1{font-size:clamp(48px,min(6.4vw,14svh),112px);line-height:.94}.inner .dull .photo{height:100%!important;max-height:none;margin:0;background:var(--pale)}
+@media(max-width:800px),(max-aspect-ratio:1/1){.inner .dull{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}.inner .dull h1{font-size:min(14vw,104px)}}
+@media(min-width:801px) and (min-aspect-ratio:1/1){.gap .txt{padding-bottom:calc(var(--gap) + 9vw);position:relative}}
+@media(min-width:601px) and (max-width:800px),(min-width:601px) and (max-aspect-ratio:1/1){.inner .tray h1{font-size:6.4vw}}
+@media(max-width:800px),(max-aspect-ratio:1/1){.tray>:is(canvas,.still){-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}.cost dt{font-size:21px}}

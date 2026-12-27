@@ -1,11 +1,11 @@
 ---
 name: hero-line-apple
-description: Home hero line is being reopened; user liked "Eat the apple. See the dentist anyway." then asked for watermelon and sarcastic versions
+description: Home hero line is "Eat the apple. Visit the dentist anyway."; user writes the section text; buttons 44px, WCAG 2.2
 metadata:
   type: project
 ---
 
-On 2026-12-25 the user chose "Eat the apple. See the dentist anyway.", then asked whether the fruit should be watermelon, since the practice is Watermelon Grove Dental. They asked for more sarcastic lines and have not picked one yet.
+On 2026-12-27 the user approved the six-section home page, set the hero line to "Eat the apple. Visit the dentist anyway.", and said they will supply the final section text. Buttons must be 44px tall, not bigger, and the site must meet WCAG 2.2.
 
-**Why:** they want a twist on "an apple a day" that still tells people to visit and fits the brand.
-**How to apply:** don't treat the apple line as final. Suggested pick: "Apples keep the doctor away. So we picked watermelon." Five visual drafts are in home/site/apple.html; apple pictures come from home/tools/apple. Follows [[hero-about-visitor-problem]].
+**Why:** they found earlier sections and text weak, and earlier buttons too big.
+**How to apply:** treat current text in sections 2-6 as temporary. The hero is a still close-up of the apple and watermelon; the user asked for no motion there. The user also wants the watermelon brand present, not only apple. Follows [[hero-about-visitor-problem]].

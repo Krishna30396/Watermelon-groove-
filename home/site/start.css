@@ -1,0 +1,61 @@
+/* Home: six sections, one question each */
+.go{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px}.hurt{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+/* 1. Hero: a still picture, the whole slice in view. Nothing moves here */
+.hero{position:relative;height:100svh;min-height:600px;max-height:1200px;overflow:hidden;isolation:isolate;background:var(--blush);color:var(--seed)}
+.words{position:relative;z-index:4;height:100%;width:45vw;padding:88px 0 24px var(--m);display:grid;align-content:center;gap:clamp(14px,2.6svh,26px)}.hero h1{font-size:clamp(42px,min(5.2vw,11.6svh),112px);line-height:.98;text-wrap:wrap}.hero .lead{max-width:30ch}.hero .btn{background:var(--leaf);color:var(--cream)}.hero .btn:hover{background:var(--night)}
+.scene{--u:min(1vw,1.75svh);--b:0;--s:calc((100vw - 100*var(--u))*-.4);position:absolute;inset:0;z-index:0}.scene>*{position:absolute;max-width:none}.table{inset:66% 0 0;background:linear-gradient(#fbdcd6,#fef0e6)}
+.sunlight{right:6vw;top:-8%;width:36vw;height:58svh;transform:skew(-16deg,5deg);filter:blur(7px);opacity:.62;background:linear-gradient(#fff4dc,#fff4dc) 0 0/46% 47%,linear-gradient(#fff4dc,#fff4dc) 100% 0/46% 47%,linear-gradient(#fff4dc,#fff4dc) 0 100%/46% 47%,linear-gradient(#fff4dc,#fff4dc) 100% 100%/46% 47%;background-repeat:no-repeat}
+/* The slice leans right and the apple sits under its edge, so no fruit is ever beside the buttons. --b lowers the group */
+:is(.melon,.apple,.sliceshade){translate:var(--s) 0}
+.melon{width:calc(42*var(--u));height:auto;right:calc(13*var(--u));bottom:calc((11.1 - var(--b))*var(--u));transform:rotate(22deg)}.sliceshade{right:calc(17*var(--u));bottom:calc((8.7 - var(--b))*var(--u));width:calc(26*var(--u));height:calc(3.4*var(--u));border-radius:50%;background:#6b2c24;opacity:.4;filter:blur(12px)}
+.apple{width:calc(38*var(--u));height:auto;right:calc(-7.6*var(--u));bottom:calc((-.8 - var(--b))*var(--u))}
+/* 2. What's going on? Four doors; one is always open */
+.what{padding:var(--gap) 0;background:var(--cream)}.what>h2,.also{padding-inline:var(--m)}.what h2{font-size:clamp(46px,7vw,112px)}.panels{display:flex;gap:10px;height:min(66svh,620px);margin-top:clamp(24px,3.4vw,52px);padding-inline:var(--m)}
+.pl{position:relative;flex:1 1 0;min-width:0;border-radius:28px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;isolation:isolate;transition:flex-grow .8s cubic-bezier(.16,1,.3,1);color:var(--leaf);background:var(--pale)}.pl:has([aria-expanded=true]){flex-grow:2.7}
+.pl h3{font-size:clamp(28px,2.6vw,46px);line-height:1.04;transition:font-size .5s cubic-bezier(.16,1,.3,1)}.pl:has([aria-expanded=true]) h3{font-size:clamp(38px,4.6vw,80px)}.pl button{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;padding:26px 24px;text-align:left;width:100%;min-height:44px;cursor:pointer}.pl button::after{content:'';position:absolute;inset:0;z-index:1}.pl button:focus-visible{outline-offset:-8px;border-radius:28px}.pl button:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.16em}.pl button[aria-expanded=true]{text-decoration:none;cursor:default}
+.ans{position:relative;z-index:2;padding:0 24px 26px;display:grid;gap:18px;justify-items:start;width:min(100%,560px)}.ans p{max-width:44ch}.pl:has([aria-expanded=false]) .ans{display:none}
+.pl:has([aria-expanded=true]) .ans{animation:arrive2 .7s .12s backwards}@keyframes arrive2{from{opacity:0;transform:translateY(14px)}}
+.hurts{background:var(--red);color:var(--cream)}.hurts .btn{background:var(--cream);color:var(--night)}.years{background:var(--night);color:var(--cream)}.years::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(#0a100cd9,#0a100c40 45%,#0a100ce6 78%),url(img/lamp-wide.webp) 23% 50%/auto 128%}.looks{background:#b9c8b2}.looks::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(#c9d4b5e6 10%,#c9d4b500 40%,#c9d4b500 52%,#c9d4b5f2 78%),url(../films/still-aligner.webp) 58% 0/auto 150%}.check::before{content:'';position:absolute;inset:16% -30% auto;height:62%;z-index:-1;background:url(img/slice-big.webp) 50% 55%/min(400px,62%) auto no-repeat}
+.also{margin-top:26px;display:flex;flex-wrap:wrap;gap:0 24px;align-items:center;font-size:19px}.also a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+/* 3. You see it */
+.see h3{font-size:clamp(38px,4.6vw,80px)}.crown.see .left{width:27vw;right:auto}.crown.see .left h2{font-size:clamp(38px,4.3vw,76px)}.calmlamp{position:absolute;inset:0 auto auto -17%;width:117%;height:100%;max-width:none;object-fit:cover;object-position:0 40%;opacity:clamp(0,(var(--p,0) - .72)*9,1)}.crown.see .far{left:52vw;right:var(--m)}html:not(.motion) .calmlamp{display:none}
+/* 4. $99: the number, four things in serif, then the small print */
+.cost99{background:var(--blush);color:var(--seed);padding:var(--gap) var(--m) clamp(56px,6vw,90px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(28px,4vw,60px) clamp(40px,8vw,140px);align-items:center}.cost99 h2 span{display:block}.cost99 h2 .n{font-size:min(22vw,350px,42svh);line-height:.8;margin-left:-.03em}.cost99 h2 span+span{font:500 clamp(22px,1.9vw,30px)/1.3 var(--sans);letter-spacing:0;margin-top:.9em}
+.gets{list-style:none;margin:0;padding:0;font:400 clamp(32px,3.7vw,60px)/1.06 var(--serif);letter-spacing:-.03em}.gets li{padding:.3em 0}.gets li+li{border-top:1px solid #6b2c2455}
+.fine99{grid-column:1/-1}.fine99 .terms{max-width:none;display:grid;grid-template-columns:1fr 1fr;gap:14px clamp(28px,4vw,60px);font-size:18px;line-height:1.45}.fine99 .terms p{margin:0;max-width:62ch}.fine99 .terms p:last-child{grid-column:1/-1}
+/* 5. Two dentists */
+/* 6. Book */
+.end h2{font-size:clamp(44px,7.4vw,118px)}.end .slice{width:min(74vw,860px)}
+@media(max-width:800px),(max-aspect-ratio:1/1){
+ .hero{height:auto;min-height:100svh;max-height:none;display:flex;flex-direction:column}.words{order:-1;width:auto;height:auto;padding:88px 20px 0;gap:12px}.hero h1{font-size:min(11.4vw,84px,8svh)}.hero .lead{font-size:19px;line-height:1.4}
+ .scene{--u:1.76vw;--b:4;--s:0px;position:relative;inset:auto;flex:1;min-height:66vw;margin-top:8px}.table{inset:auto 0 0;height:34vw}.sunlight{width:64vw;height:84vw;top:-14vw;right:0}
+ .panels{flex-direction:column;height:auto;padding-inline:12px}.pl,.pl:has([aria-expanded=true]){flex:none}.pl button{padding:20px}.pl:has([aria-expanded=true]){min-height:330px}.ans{padding:0 20px 22px}.check::before{height:46%;inset:20% -10% auto}.check:has([aria-expanded=false])::before{display:none}.pl:has([aria-expanded=false])::before{display:none}.pl:has([aria-expanded=true]) h3{font-size:36px}.looks,.years,.check{--pic:210px}.pl:is(.looks,.years,.check):has([aria-expanded=true]) .ans{padding-top:var(--pic)}.years::before{inset:64px 0 auto;height:220px;background:linear-gradient(var(--night),transparent 25% 75%,var(--night)),url(img/lamp-wide.webp) 24% 42%/auto 150%}.looks{--pic:225px}.looks::before{inset:104px 0 auto;height:215px;background:linear-gradient(#b9c8b2,transparent 20% 80%,#b9c8b2),url(../films/still-aligner.webp) 50% 62%/auto 150%}.check::before{inset:70px 0 auto!important;height:210px!important;background-size:min(270px,80%) auto}
+ .crown.see :is(.far,.left){left:20px;right:20px;width:auto}.see .cap h2{font-size:min(11vw,64px)}.calmlamp{inset:auto auto 0 -30vw;width:190vw;height:70%;object-position:0 50%}.see .cap{text-shadow:0 0 18px #0a100c}
+ .cost99{grid-template-columns:minmax(0,1fr)}.cost99 h2 .n{font-size:38vw}.fine99 .terms{grid-template-columns:minmax(0,1fr)}}
+
+.home .btn{min-height:44px;padding:0 22px;font-size:18px}
+.hero .hurt{justify-content:flex-start;width:auto}
+/* Dark backing so captions stay readable over the bright corner of the film */
+.motion .crown.see .left::before{content:'';position:absolute;z-index:-1;inset:0 -14vw 0 calc(-1*var(--m));background:linear-gradient(90deg,#060a08eb 45%,#060a0800)}
+@media(max-width:800px),(max-aspect-ratio:1/1){.motion .crown.see .cap::before{content:'';position:absolute;z-index:-1;inset:0 -20px auto;height:46svh;background:linear-gradient(#060a08 55%,#060a0800)}}
+@media(min-width:801px) and (max-height:760px){.what{padding-top:92px}.what h2{font-size:min(6.4vw,11svh)}.panels{margin-top:18px}}
+.top nav a{min-width:44px;justify-content:center;text-align:center}
+/* 5. Two dentists behind the green band */
+.who5 h2{font-size:clamp(40px,min(4.7vw,10.6svh),92px)}.who5.meet{position:relative;z-index:3;height:auto;min-height:min(100svh,900px);max-height:none;grid-template-rows:1fr auto;overflow:visible;overflow-x:clip}.who5 .facts{font-size:18px;line-height:1.4}
+.who5 .duo{--k:min(70svh,37vw);height:var(--k);margin:92px 0 -.4vw;padding:0;justify-content:flex-start}.who5 .duo img{height:112%;clip-path:inset(0 0 10.7% 0);-webkit-mask:linear-gradient(90deg,transparent,#000 12% 92%,transparent);mask:linear-gradient(90deg,transparent,#000 12% 92%,transparent)}.who5 .duo img+img{margin-left:calc(var(--k)*-.5)}.who5 .duo img:first-child{margin-left:-3vw}
+.who5 .band{padding-top:clamp(18px,2vw,34px);padding-bottom:clamp(34px,4.6svh,52px)}
+.motion .who5 .band p{opacity:0;transform:translateY(12px);transition:opacity .7s .2s,transform .8s .2s cubic-bezier(.16,1,.3,1)}.motion .who5 .band .who+.who{transition-delay:.35s}.motion .who5.in .band p{opacity:1;transform:none}
+/* 6. The watermelon arrives. --t goes 0 to 1 with the scroll */
+.end{grid-template-rows:auto auto 1fr;padding-bottom:0}.end .place{grid-column:1;align-self:start;display:grid;gap:12px;padding-bottom:var(--gap)}.end .call{align-self:start}
+.carry{--t:1;--fall:0px;--s:min(34vw,56svh,520px);position:relative;z-index:0;grid-column:2;grid-row:3;justify-self:center;width:var(--s);height:var(--s);margin-top:12px}.carry>*{position:absolute}.whole,.whole img,.lid{width:100%;height:100%;inset:0}.whole img,.lid{position:absolute}.whole{transform:translate(calc(6vw*(1 - var(--t))),calc(-1*var(--fall))) rotate(calc(-420deg*(1 - var(--t))))}
+.ground{left:6%;right:2%;bottom:-14px;height:30px;border-radius:50%;background:#1e3c29;opacity:calc(.42*var(--t)*var(--t)*var(--t)*var(--t));filter:blur(9px)}.gloss{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 34% 26%,#ffffff70,#ffffff00 32%),radial-gradient(circle at 40% 34%,#0000 48%,#07140cb8);transform:rotate(calc(420deg*(1 - var(--t))))}
+.lid{transition:transform 1.1s cubic-bezier(.5,0,.2,1),opacity .35s .75s}.open .lid{transform:translateX(105%) rotate(150deg);opacity:0}.face{transform:scale(.985)}
+html:not(.motion) .lid{display:none}
+@media(max-width:800px),(max-aspect-ratio:1/1){.who5.meet{min-height:0}.who5 .txt{padding-top:var(--gap)}.who5 .duo{--k:min(66vw,50svh);margin:28px 0 -.5vw;justify-content:center}.who5 .duo img:first-child{margin-left:0}.who5 .duo img{height:106%;clip-path:inset(0 0 5.6% 0)}.who5 .duo img+img{margin-left:calc(var(--k)*-.36)}.who5 .band{padding-top:22px;padding-bottom:32px}
+.end .place{padding-bottom:0}.carry{--s:min(74vw,46svh);grid-column:1;grid-row:auto;margin-top:18px}.whole{transform:translate(calc(90vw*(1 - var(--t))),0) rotate(calc(260deg*(1 - var(--t))))}.gloss{transform:rotate(calc(-260deg*(1 - var(--t))))}}
+/* Fine print stays small and quiet, beside the price it belongs to */
+.fine99 .terms,.fine99 .terms .tbc{font-size:14px;line-height:1.5}.fine99 .terms{gap:10px clamp(28px,4vw,60px)}.fine99 .terms .tbc{padding:3px 10px}
+/* The scan opens from a rounded card to the full screen (--o goes 0 to 1). Sections meet at clean edges */
+.motion .see{background:var(--cream)}.motion .see .stick{--o:1;background:#060a08;transform-origin:50% 0;transform:scale(calc(.74 + .26*var(--o)));border-radius:calc(56px*(1 - var(--o)))}
+@media(max-width:800px),(max-aspect-ratio:1/1){.motion .see .stick{transform:scale(calc(.84 + .16*var(--o)));border-radius:calc(36px*(1 - var(--o)))}}
+html:not(.motion) .crown.see .stick :is(.left,.far){width:auto;max-width:none;left:auto;right:auto}html:not(.motion) .crown.see .cap .lead{max-width:44ch}

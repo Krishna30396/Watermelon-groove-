@@ -1,5 +1,5 @@
 # Hero lines
-Status: none chosen yet. All wording needs the doctors' approval.
+Status: **"Eat the apple. Visit the dentist anyway."** is in the draft (chosen December 27, 2026). All wording needs the doctors' approval.
 
 ## Apple and watermelon
 1. Apples keep the doctor away. So we picked watermelon. **(suggested)**

@@ -31,7 +31,11 @@
    }
   ],
   "file": "crowns",
-  "say": "“Hi, I’m a new patient. I think I need a crown. Can I come in on Sunday?”"
+  "added": {
+   "tooth": "The root and the middle of your tooth stay. First we numb it. Then your dentist shapes the outside, so the crown has room to fit.",
+   "tooth2": "That part cannot be undone, so we talk it through with you first. You still brush and floss the tooth, because it can still get a cavity.",
+   "say": "“Hi, I’m a new patient. I think I need a crown. Can I book a visit?”"
+  }
  },
  {
   "page": "/treatments/aligners",
@@ -65,7 +69,12 @@
    }
   ],
   "file": "aligners",
-  "say": "“Hi, I’m a new patient. My teeth have moved. Can I come in on Sunday?”"
+  "added": {
+   "day": "In most of the day and all night. Out to eat, and for any drink but water.",
+   "feel": "You may feel pressure when you start a new set. It usually eases in a few days. If you feel sharp pain, or a tray does not fit, call us.",
+   "drawing": "A drawing of how teeth move. Not a patient, and not a promise.",
+   "say": "“Hi, I’m a new patient. My teeth have moved. Can I book a visit?”"
+  }
  },
  {
   "page": "/treatments/night-guards",
@@ -98,7 +107,12 @@
    }
   ],
   "file": "night-guards",
-  "say": "“Hi, I’m a new patient. I grind my teeth at night. Can I come in on Sunday?”"
+  "added": {
+   "signs": "Most people who grind in their sleep do not know it. These signs can have other causes too, so we take a look first.",
+   "snore": "Some people who grind also have a sleep problem called sleep apnea. A night guard does not treat it. If you snore, stop breathing in your sleep or wake up very tired, you may need to see a doctor about your sleep first.",
+   "drawing": "Dotted line: the tooth before grinding. A drawing, not a promise.",
+   "say": "“Hi, I’m a new patient. I grind my teeth at night. Can I book a visit?”"
+  }
  },
  {
   "page": "/treatments/cleanings",
@@ -132,7 +146,12 @@
    }
   ],
   "file": "cleanings",
-  "say": "“Hi, I’m a new patient. I’d like a cleaning. Can I come in on Sunday?”"
+  "added": {
+   "bleed": "Do your gums bleed? That is a good reason to come in. Early gum trouble can often be turned around.",
+   "while": "You can say “I’m nervous” or “I’m embarrassed” when you call. Tell us if you want to stop at any time.",
+   "drawing": "The drawing shows the gap a toothbrush can’t reach.",
+   "say": "“Hi, I’m a new patient. I’d like a cleaning. Can I book a visit?”"
+  }
  },
  {
   "page": "/treatments/emergencies",
@@ -148,7 +167,7 @@
    "Toothache: rinse with warm salt water and floss gently around it. Don’t put aspirin on the gum."
   ],
   "whyTitle": "When to reach us",
-  "why": "We open February 14, 2027. From then, Saturday and Sunday, 8 to 3. If we’re closed or not open yet, don’t wait for a call back. For a knocked-out tooth, a swollen face or pain that wakes you, find an open dentist today. If you can’t, go to an emergency room.",
+  "why": "We are open Saturday and Sunday, 8 to 3, when many offices are closed. Outside our hours, leave a message.",
   "ifItWaits": "A knocked-out tooth can’t wait: the first half hour matters most. Pain that wakes you, or a swollen face, should be seen the same day.",
   "visits_TO_CONFIRM": "We see you first, then plan",
   "questions": [
@@ -166,6 +185,34 @@
    }
   ],
   "file": "emergencies",
-  "say": "“Hi. Something hurts. How soon can I be seen?”"
+  "added": {
+   "er": [
+    "A swollen face with a fever",
+    "Swelling near your eye, tongue or neck",
+    "Trouble speaking, or a mouth that will not open properly",
+    "Bleeding that will not stop after 15 minutes of firm pressure",
+    "A hard hit to the head, a blackout or confusion",
+    "A tooth or crown you may have breathed in"
+   ],
+   "closed": "We open February 14, 2027. From then, Saturday and Sunday, 8 to 3.",
+   "statusBefore": "We are not open yet, so we can’t see you today. Call any dentist who is open now.",
+   "statusClosed": "We are closed right now. Call any dentist who is open now.",
+   "statusOpen": "We are open until 3 today. Call now and tell us what happened.",
+   "dentistOrEr": "A dentist can fix the tooth. An emergency room can help with swelling, infection, bleeding and strong pain, but it does not do fillings or crowns. If you go there, see a dentist after.",
+   "tooth": [
+    "Do this before you call.",
+    "Don’t scrub it, dry it or keep it in water.",
+    "Go even if more time has passed."
+   ],
+   "baby": "A baby tooth? Never put it back. It can hurt the adult tooth underneath. Not sure which it is? Keep it in milk and go.",
+   "drowsy": "Don’t put a tooth back if the person is drowsy or has passed out. Call 911.",
+   "broken": "Put the pieces in milk. Call a dentist today.",
+   "lost": "Don’t use super glue.",
+   "ache": "If flossing hurts, stop. Call a dentist, even if the pain stops.",
+   "back": "Face it the right way and don’t force it. Bite gently on a clean cloth.",
+   "noMilk": "No milk? Use your own spit in a cup.",
+   "say": "“Hi. Something hurts. How soon can I be seen?”",
+   "why": "We open February 14, 2027. From then, Saturday and Sunday, 8 to 3. If we’re closed or not open yet, don’t wait for a call back. For a knocked-out tooth, a swollen face or pain that wakes you, find an open dentist today. If you can’t, go to an emergency room."
+  }
  }
 ]
