@@ -1,0 +1,12 @@
+:root{
+  /* page and large areas */
+  --cream:#FEF7F1; --sage-page:#E2EAD3; --sage-light:#C9D4B5; --sage:#809761; --blush:#F8C1C3;
+  /* text and dark scenes */
+  --leaf:#2F4A3B; --night:#121B14; --brown:#4A3530; --seed:#6B2C24;
+  /* the Book button, and one small detail per screen */
+  --pink:#ED757E;
+  /* small red words on sage or cream */
+  --red-text:#B93A47;
+  --serif:Fraunces,'Noto Serif Tamil','Noto Naskh Arabic',Georgia,serif;
+  --sans:'DM Sans',system-ui,sans-serif;
+}

@@ -1,0 +1,158 @@
+{
+  "_note": "Every word on the home page lives here. Source: Website handoff, sections 2 and 6. Run: node home/build.mjs",
+  "title": "Watermelon Grove Dental | Dentists in Sugar Land, Texas",
+  "description": "Watermelon Grove Dental opens in Sugar Land, Texas on February 14, 2027. Two dentists, a calm visit and care explained in plain words.",
+  "lamp": {
+    "h": "Take a breath.",
+    "p": "Watermelon Grove Dental. Opening in Sugar Land on February 14, 2027."
+  },
+  "water": {
+    "h": "A crown, for one tooth. Yours.",
+    "p": ""
+  },
+  "scan": {
+    "h": "First, light.",
+    "p": "We scan it, then we draw it."
+  },
+  "block": {
+    "h": "One block of ceramic.",
+    "p": "Shaped from one solid block."
+  },
+  "glove": {
+    "h": "The edge is everything.",
+    "p": "It should meet your tooth all the way round. We check before it stays."
+  },
+  "clinic": {
+    "h": "There’s a lake outside.",
+    "p": "You can see it from the chair.",
+    "label": "Reserved for our clinic video",
+    "tbc": "Lake or river: to be confirmed"
+  },
+  "doctors": {
+    "h": "Two dentists. They’re also married.",
+    "people": [
+      {
+        "name": "Dr. Jude Roy",
+        "degrees": "BDS, DDS",
+        "speaks": "Speaks English and Tamil",
+        "photo": "jude.jpg",
+        "alt": "Portrait of Dr. Jude Roy, smiling, in a white coat"
+      },
+      {
+        "name": "Dr. Karmen Battikha",
+        "degrees": "DDS",
+        "speaks": "Speaks English and Arabic",
+        "photo": "karmen.jpg",
+        "alt": "Portrait of Dr. Karmen Battikha, smiling, in a white coat"
+      }
+    ]
+  },
+  "aligner": {
+    "h": "Barely there.",
+    "p": "Clear aligners. You take them out to eat."
+  },
+  "guard": {
+    "h": "Sleep isn’t a contact sport.",
+    "h2": "If you grind, let this take it.",
+    "p": "A night guard, made to fit your teeth."
+  },
+  "slice": {
+    "h": "Go on. Bite.",
+    "p": ""
+  },
+  "offer": {
+    "price": "$99",
+    "terms1": "Limited-time special. $99 for our first 500 new adult patients paying without insurance. Includes one comprehensive exam, a full-mouth X-ray series when clinically indicated, one 3D scan and one routine cleaning (prophylaxis).",
+    "terms2": "Minimum fee. Charges may increase depending on the treatment required. Not included: additional X-rays, periodontal treatment (including scaling and root planing) and any other services. We explain them and their cost before any charge.",
+    "tbc": "Regular fee and offer dates: to be confirmed"
+  },
+  "end": {
+    "h": "Come and sit by the lake.",
+    "tbc": "Lake or river: to be confirmed"
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "menu": {
+    "items": [
+      [
+        "/your-visit",
+        "Your visit"
+      ],
+      [
+        "/treatments",
+        "Treatments"
+      ],
+      [
+        "/doctors",
+        "The doctors"
+      ],
+      [
+        "/membership",
+        "Membership"
+      ],
+      [
+        "/new-patients",
+        "New patients"
+      ]
+    ],
+    "open": "Menu",
+    "skip": "Skip to the text",
+    "label": "Main",
+    "smallLabel": "Main, small screens"
+  },
+  "book": "Book",
+  "practice": {
+    "name": "Watermelon Grove Dental",
+    "phone": "281-71-MELON",
+    "digits": "281-716-3566",
+    "call": "Call",
+    "street": "7215 New Territory Blvd, Suite 200",
+    "city": "Sugar Land, TX 77479",
+    "hours": "Saturday and Sunday, 8 to 3",
+    "kind": "General Dentistry"
+  },
+  "footer": {
+    "office": "The office",
+    "map": "Open in maps",
+    "hoursTbc": "Weekday hours: to be confirmed",
+    "doctors": "The doctors",
+    "ownerTbc": "License numbers and owner: to be confirmed",
+    "treatments": "Treatments",
+    "list": [
+      [
+        "/treatments/crowns",
+        "Crowns"
+      ],
+      [
+        "/treatments/aligners",
+        "Clear aligners"
+      ],
+      [
+        "/treatments/night-guards",
+        "Night guards"
+      ],
+      [
+        "/treatments/cleanings",
+        "Cleanings and check-ups"
+      ],
+      [
+        "/treatments/emergencies",
+        "Emergencies"
+      ]
+    ],
+    "films": "The films on this site are computer-made pictures.",
+    "privacy": "Privacy policy",
+    "accessibility": "Accessibility statement"
+  },
+  "stills": {
+    "lamp": "A glowing salt lamp in a dark room",
+    "water": "A finished ceramic crown resting on dark water",
+    "scan": "The crown drawn as a glowing net of light",
+    "block": "The glowing crown inside one block of ceramic",
+    "glove": "A black glove holding the finished crown",
+    "aligner": "A clear aligner against pale sage",
+    "moon": "A crescent moon over a dark lake",
+    "guard": "A clear night guard above dark water",
+    "slice": "A slice of watermelon on pale sage"
+  }
+}

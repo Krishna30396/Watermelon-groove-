@@ -1,0 +1,4 @@
+- [Design must be original](design-must-be-original.md) — research first, few purposeful assets, clear variations, not a prototype rebuild
+- [Home direction D](home-direction-d.md) — user chose the personalized page; continue in home/site
+- [Hero is about the visitor's problem](hero-about-visitor-problem.md) — not doctors, not a tooth-as-watermelon lesson; offer many ideas first
+- [Hero line still open](hero-line-apple.md) — liked the apple twist, now wants watermelon and sarcasm

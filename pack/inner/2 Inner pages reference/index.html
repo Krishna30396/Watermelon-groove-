@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Watermelon Grove Dental</title>
+<meta name="claude:search" content="Website design preview for Watermelon Grove Dental, a general dentist in Sugar Land, Texas. Scrolling walks the visitor from the lake into the clinic, then shows a ceramic crown emerging from a clear block, an aligner and a night guard as scroll-driven films. Also has pages for treatments, the two dentists, membership, new patients and a booking form that sends nothing. Sage green, blush pink and cream.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Noto+Serif+Tamil:wght@500&family=Noto+Naskh+Arabic:wght@500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#book">Skip to booking</a>
+<header id="top">
+  <a class="brand" href="#home" aria-label="Watermelon Grove Dental, home"><img src="img/icon.png" alt=""><span>Watermelon Grove <b>Dental</b></span></a>
+  <nav id="nav" aria-label="Main">
+    <a href="#visit" data-t="n1">Your visit</a><a href="#treatments" data-t="n2">Treatments</a><a href="#doctors" data-t="n3">The doctors</a><a href="#membership" data-t="n4">Membership</a><a href="#new-patients" data-t="n5">New patients</a>
+    <div class="langs" role="group" aria-label="Language"><button data-lang="en">English</button><button data-lang="es" lang="es">Español</button><button data-lang="ta" lang="ta">தமிழ்</button><button data-lang="ar" lang="ar">العربية</button></div>
+  </nav>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <a class="btn" href="#book" data-t="book">Book</a>
+</header>
+
+<main>
+<!-- HOME -->
+<div class="view" id="v-home">
+  <section class="stage" id="walk" aria-label="Walk in">
+    <div class="pin">
+      <img class="shot" src="img/arrive.jpg" alt="A low red brick building beside a still lake at dawn, its windows lit">
+      <img class="shot" src="img/reception.jpg" alt="The reception desk with the clinic logo on a sage green wall and a small salt lamp">
+      <img class="shot" src="img/lamp.jpg" alt="A glowing pink salt lamp on the white stone counter">
+      <img class="shot" src="img/lounge.jpg" alt="The lounge, with a sage sofa, blush chairs and tall windows onto the lake">
+      <img class="shot" src="img/window.jpg" alt="The view from the treatment chair: a blush blanket, then a wall of glass, lawn, oak trees and the lake">
+      <div class="shade"></div>
+      <div class="cap hero" data-a="-1" data-b=".085"><h1 data-t="h1">Take a breath.<br> You’re at the dentist.</h1><p data-t="p1">A general dental office beside the lake in Sugar Land. Opening Sunday, February 14, 2027.</p></div>
+      <div class="cap" data-a=".235" data-b=".345"><h2 data-t="h2">Come in.</h2></div>
+      <div class="cap" data-a=".44" data-b=".70"><h2 data-t="h3">Nothing here is in a hurry.</h2><p data-t="p3">Sit down. Someone will come and find you.</p></div>
+      <div class="cap" data-a=".80" data-b="2"><h2 data-t="h4">Some rooms have a view. Ask for one.</h2><a class="more light" href="#visit" data-t="l4">See how a visit goes</a></div>
+      <a class="cue" href="#crown" data-t="cue">Scroll to walk in</a>
+    </div>
+  </section>
+
+  <section class="say" id="say"><p class="wrap" data-t="s0">Most people brace themselves in the waiting room. So we began there. Soft light. A lake outside. Two dentists who tell you what they are about to do, and what it costs, before they do it.</p></section>
+
+  <section class="stage" id="crown" aria-label="How a crown is made">
+    <div class="pin"><div class="glow"></div>
+      <img class="poster" src="img/crown.webp" alt="A finished ceramic crown">
+      <canvas id="c-crown" role="img" aria-label="A plain ceramic block turns clear, showing a crown inside. The block falls away, the crown becomes glossy, and it settles onto a prepared tooth."></canvas>
+      <div class="cap mid" data-a="-1" data-b=".12"><h2 data-t="c0">Made for one tooth. Yours.</h2><p data-t="q0">A crown covers a tooth that is cracked, worn or mostly filling. It starts as a plain block of ceramic.</p></div>
+      <div class="cap mid" data-a=".17" data-b=".32"><h2 data-t="c1">Your crown is already in there.</h2><p data-t="q1">We scan your tooth with a small camera. No tray of putty.</p></div>
+      <div class="cap mid" data-a=".34" data-b=".44"><h2 data-t="c2">Drawn to fit your bite.</h2><p data-t="q2">Your dentist shapes it on screen, against the teeth above and beside it.</p></div>
+      <div class="cap mid" data-a=".46" data-b=".60"><h2 data-t="c4">Everything that isn’t your tooth comes away.</h2></div>
+      <div class="cap mid" data-a=".63" data-b=".74"><h2 data-t="c3">Then it catches the light.</h2><p data-t="q3">Colored to match the teeth on either side.</p></div>
+      <div class="cap mid" data-a=".80" data-b="2"><h2 data-t="c5">The edge is what matters.</h2><p data-t="q5">It should meet your tooth all the way round. We check it before it stays.</p><a class="more light" href="#crowns" data-t="l5">About crowns</a></div>
+    </div>
+  </section>
+
+  <section class="full"><img src="img/palm.jpg" alt="A single ceramic crown resting in an open palm"><div class="wrap"><h2 data-t="z1">About the size of a blueberry.</h2><p data-t="z2">Small enough to lose in your hand. Important enough to get right.</p></div></section>
+
+  <section class="stage tray sage" id="s-aligner"><a class="pin" href="#aligners"><b class="big" data-t="d1">Straighter.</b><img class="poster" src="img/aligner.webp" alt="A clear aligner seated over a row of teeth"><canvas id="c-aligner" role="img" aria-label="A clear aligner lowers onto a row of teeth and almost disappears"></canvas><span class="sub"><span data-t="e1">Clear aligners, for moving teeth a little at a time.</span></span></a></section>
+  <section class="stage tray blush" id="s-guard"><a class="pin" href="#night-guards"><b class="big" data-t="d2">Quieter.</b><img class="poster" src="img/guard.webp" alt="A night guard seated over a row of teeth"><canvas id="c-guard" role="img" aria-label="A night guard lowers onto a row of teeth"></canvas><span class="sub"><span data-t="e2">Night guards, for people who grind in their sleep.</span></span></a></section>
+
+  <section class="bento wrap" aria-label="What to expect">
+    <h2 data-t="b0">The small things, thought through.</h2>
+    <a class="tile t-view" href="#visit"><img src="img/window.jpg" alt="The lake and oak trees seen from the treatment chair"><h3 data-t="b1">A park, from the chair.</h3></a>
+    <div class="tile t-week"><h3 data-t="w1">Saturday and Sunday, 8 to 3.</h3><ol class="week" id="week"></ol><p data-t="w2">Weekday hours will be posted before we open.</p></div>
+    <div class="tile t-price"><h3 data-t="b2">The price comes first. In writing.</h3></div>
+    <div class="tile t-lang"><p lang="en">Hello</p><p lang="ta">வணக்கம்</p><p lang="ar">مرحبا</p><h3 data-t="b3">Say it in your own words.</h3></div>
+    <a class="tile t-lounge" href="#visit"><img src="img/lounge.jpg" alt="The lounge with a sage sofa and lake view"><h3 data-t="b4">Come early. You may want to.</h3></a>
+  </section>
+
+  <section class="docs">
+    <div class="wrap head"><h2 data-t="t1">Two dentists. They’re also married.</h2><p data-t="t2">One of them will see you, every time.</p></div>
+    <div class="pair">
+      <a href="#doctors" class="face sage2"><img src="img/jude.jpg" alt="Dr. Jude Roy"><span><strong>Dr. Jude Roy</strong>BDS, DDS. General Dentistry<em>English, <i lang="ta">தமிழ்</i></em></span></a>
+      <a href="#doctors" class="face blush2"><img src="img/karmen.jpg" alt="Dr. Karmen Battikha"><span><strong>Dr. Karmen Battikha</strong>DDS. General Dentistry<em>English, <i lang="ar">العربية</i></em></span></a>
+    </div>
+  </section>
+
+  <section class="offer"><div class="wrap">
+    <div><p class="lim" data-t="o0">Limited-time special, for our first 500 new patients</p><h2 data-t="o1">Your first visit is $99.</h2><p data-t="o2">An exam, full-mouth X-rays when they are clinically indicated, a 3D scan and a routine cleaning.</p>
+      <a class="btn big" href="#book" data-t="o3">Book the $99 visit</a></div>
+    <div class="terms"><p>For the first 500 new patients. $99 covers one comprehensive exam, a full-mouth X-ray series when clinically indicated, one 3D scan and one routine cleaning (prophylaxis).</p><p>Not included, and may cost extra: scaling and root planing (deep cleaning), other gum treatment, fillings and any further care. The dentist decides which cleaning is right for you at the exam.</p><p>Regular fee and offer dates: <span class="tbc">to be confirmed by the doctors</span></p></div>
+  </div></section>
+
+  <section class="find"><div class="wrap">
+    <div><h2 data-t="f1">Beside the lake, off New Territory Boulevard.</h2><address>7215 New Territory Blvd, Suite 200<br>Sugar Land, TX 77479</address><p><a href="tel:+12817163566">281-71-MELON</a> (281-716-3566)</p><a class="more" href="https://www.google.com/maps/search/?api=1&query=7215+New+Territory+Blvd+Suite+200+Sugar+Land+TX+77479" data-t="f2">Open in Google Maps</a></div>
+    <svg viewBox="0 0 640 420" role="img" aria-label="Map: the clinic is on New Territory Boulevard, just west of University Boulevard, beside the lake">
+      <rect width="640" height="420" fill="#E4EBD6"/>
+      <path d="M196 -10C176 60 226 96 214 160S236 226 226 262 250 330 300 352 380 330 420 356 540 372 660 352" fill="none" stroke="#B9D3D6" stroke-width="44" stroke-linecap="round"/>
+      <path d="M-10 262C100 258 170 206 286 200S400 202 650 202" fill="none" stroke="#fff" stroke-width="16"/><path d="M430 -10V430" stroke="#fff" stroke-width="16"/><path d="M650 250L470 430" stroke="#F6D9A8" stroke-width="20"/>
+      <g font-family="DM Sans,sans-serif" font-size="17" fill="#4A3530"><text x="462" y="190">New Territory Blvd</text><text x="444" y="62">University Blvd</text><text x="556" y="392">US 59</text><text x="78" y="82" fill="#3F6469">The lake</text></g>
+      <circle cx="282" cy="168" r="17" fill="#ED757E"/><circle cx="282" cy="168" r="6" fill="#fff"/><text x="308" y="160" font-family="Fraunces,serif" font-size="21" fill="#2F4A3B">Suite 200</text>
+    </svg>
+  </div></section>
+</div>
+
+<!-- YOUR VISIT -->
+<div class="view" id="v-visit">
+  <div class="top photo"><img src="img/lounge.jpg" alt="The lounge with a sage sofa, blush chairs and lake view"><h1>What happens when you walk in.</h1></div>
+  <ol class="steps wrap">
+    <li><img src="img/reception.jpg" alt="Reception"><div><h2>You are expected.</h2><p>Your forms are done at home, on your phone. At the desk you give your name and sit down.</p></div></li>
+    <li><img src="img/consult.jpg" alt="The consultation room"><div><h2>We talk first.</h2><p>Before anyone looks in your mouth, one of the doctors sits with you and asks what brought you in, and what you would rather avoid.</p></div></li>
+    <li><img src="img/imaging.jpg" alt="The imaging room"><div><h2>Pictures, if you need them.</h2><p>X-rays are taken when there is a reason to. The 3D scan is a small camera that moves over your teeth.</p></div></li>
+    <li><img src="img/window.jpg" alt="The view of the park from the treatment chair"><div><h2>A chair by the window.</h2><p>Some rooms look onto the lawn and the lake. Ask for one when you book. If you want a break, raise a hand and we stop.</p></div></li>
+    <li><img src="img/hallway.jpg" alt="The hallway"><div><h2>You leave with a plan and a price.</h2><p>What we found, what can wait and what it costs, in writing. Nothing has to be decided in the chair.</p></div></li>
+  </ol>
+  <section class="band"><div class="wrap"><h2>Nervous? Tell us when you book.</h2><p>There is a box for it on the form. We will leave more time, explain each step before it happens, and start with something small.</p><a class="btn big" href="#book">Book a visit</a></div></section>
+</div>
+
+<!-- TREATMENTS -->
+<div class="view" id="v-treatments">
+  <div class="top plain"><div class="wrap"><h1>What do you need done?</h1><p>Five to start with. If yours isn’t here, call and ask.</p></div></div>
+  <div class="menu wrap" id="tlist"></div>
+</div>
+<div id="tpages"></div>
+
+<!-- DOCTORS -->
+<div class="view" id="v-doctors">
+  <div class="top plain"><div class="wrap"><h1>Two dentists. They’re also married.</h1><p>Both are general dentists. Either can look after you, and they talk to each other.</p></div></div>
+  <section class="bio sage2"><div class="wrap"><img src="img/jude.jpg" alt="Dr. Jude Roy"><div><h2>Dr. Jude Roy, BDS, DDS</h2><p class="role">General Dentistry</p><p>Dr. Roy trained as a dentist twice: first for his BDS, then for his DDS at Loma Linda University. He speaks English and Tamil.</p></div></div></section>
+  <section class="bio blush2"><div class="wrap"><img src="img/karmen.jpg" alt="Dr. Karmen Battikha"><div><h2>Dr. Karmen Battikha, DDS</h2><p class="role">General Dentistry</p><p>Dr. Battikha studied dentistry at the University of Jordan, then earned her DDS at Loma Linda University in 2024. She speaks English and Arabic.</p><p>Away from the office she plays the piano.</p></div></div></section>
+  <section class="band"><div class="wrap"><h2>Who owns this practice</h2><p>Watermelon Grove Dental is owned by Dr. Roy and Dr. Battikha, who are licensed to practice dentistry in Texas. <span class="tbc">Ownership wording and Texas license numbers to be confirmed</span></p></div></section>
+</div>
+
+<!-- MEMBERSHIP -->
+<div class="view" id="v-membership">
+  <div class="top plain"><div class="wrap"><h1>No insurance? Join instead.</h1><p>One yearly price covers the routine visits, and other treatment costs less. Tap any row to see what it means.</p></div></div>
+  <div class="wrap plans"><div class="cols" id="plans"></div><div id="planrows"></div><p class="note"><span class="tbc">Sample plans.</span> What is covered, the discount and every price still need the doctors’ decision. A membership is not insurance.</p></div>
+  <section class="band"><div class="wrap"><h2>Have insurance?</h2><p>We are joining major PPO networks. Out-of-network benefits and our membership plan are available from day one. Send us your card when you book and we will tell you what your plan pays before you come in.</p><a class="btn big" href="#book">Book a visit</a></div></section>
+</div>
+
+<!-- NEW PATIENTS -->
+<div class="view" id="v-new-patients">
+  <div class="top photo"><img src="img/reception.jpg" alt="The reception desk"><h1>New here? So are we.</h1></div>
+  <section class="wrap qa">
+    <div><h2>Your first visit</h2><p>Plan on about an hour. <span class="tbc">to confirm</span> You will have an exam, X-rays when they are needed, a 3D scan and a routine cleaning. For the first 500 new patients it is $99, and the <a href="#home-offer">full terms are on the home page</a>.</p></div>
+    <div><h2>What to bring</h2><p>A photo ID, your insurance card if you have one, and a list of the medicines you take. If another office has recent X-rays, ask them to email the files.</p></div>
+    <div><h2>Children</h2><p>We see children from age 10. A parent or guardian comes to the first visit.</p></div>
+    <div><h2>Parking and getting in</h2><p>Park in front of the building. Suite 200 has its own door, under the black lanterns, with no steps. <span class="tbc">Step-free entry to confirm</span></p></div>
+    <div><h2>Languages</h2><p>English, Tamil and Arabic, with the doctors themselves. <span lang="ta">தமிழில் பேசலாம்.</span> <span lang="ar" dir="rtl">نتحدث العربية.</span></p></div>
+    <div><h2>If something hurts now</h2><p>Read the <a href="#emergencies">emergencies page</a>, or call. If you have trouble breathing or swallowing, or swelling that is spreading, call 911.</p></div>
+  </section>
+  <section class="band"><div class="wrap"><h2>Two minutes to book.</h2><a class="btn big" href="#book">Pick a time</a></div></section>
+</div>
+
+<!-- BOOK -->
+<div class="view" id="v-book">
+  <div class="bookgrid">
+    <form id="form" novalidate>
+      <h1>When suits you?</h1>
+      <fieldset><legend>What is it for?</legend><div class="chips" id="why"></div></fieldset>
+      <fieldset><legend>Day</legend><div class="chips days" id="day"></div></fieldset>
+      <fieldset><legend>Time</legend><div class="chips" id="time"></div></fieldset>
+      <fieldset><legend>Dentist</legend><div class="chips" id="who"></div></fieldset>
+      <div class="two"><label>Name<input id="f-name" autocomplete="name"></label><label>Mobile number<input id="f-phone" type="tel" autocomplete="tel"></label></div>
+      <label class="tick"><input type="checkbox" id="f-view">A room with a view, if one is free</label>
+      <label class="tick"><input type="checkbox" id="f-nerv">I am nervous about dentists</label>
+      <p id="err" role="alert"></p>
+      <button class="btn big" type="submit">Request this time</button>
+      <p class="note">Design preview. This form does not send or save anything yet, and the times are samples.</p>
+    </form>
+    <div id="done" hidden tabindex="-1"><h1>That is how it will look.</h1><p id="sum"></p><p>On the live site you would get a text to confirm. Nothing was sent just now.</p><button class="btn big" id="again" type="button">Start over</button></div>
+    <aside><img src="img/window.jpg" alt="A treatment room facing the lake"><div><p><strong>Prefer to call?</strong><br><a href="tel:+12817163566">281-71-MELON</a><br>(281-716-3566)</p><p>7215 New Territory Blvd, Suite 200<br>Sugar Land, TX 77479</p></div></aside>
+  </div>
+</div>
+</main>
+
+<footer><div class="wrap">
+  <img src="img/logo-dark.png" alt="Watermelon Grove Dental">
+  <div><p>7215 New Territory Blvd, Suite 200<br>Sugar Land, TX 77479<br>281-71-MELON (281-716-3566)</p></div>
+  <div class="fl"><a href="#visit">Your visit</a><a href="#treatments">Treatments</a><a href="#doctors">The doctors</a><a href="#membership">Membership</a><a href="#new-patients">New patients</a><a href="#book">Book</a></div>
+  <p class="legal">Dr. Jude Roy, BDS, DDS and Dr. Karmen Battikha, DDS. General Dentistry. Design preview, December 2026: the building and room pictures are computer-made previews of the plan, not photographs, and the crown, aligner and night guard are illustrations. Underlined notes mark details the doctors still need to confirm. Spanish, Tamil and Arabic text needs a check by a fluent reader.</p>
+</div></footer>
+<a class="btn float" href="#book" data-t="book2">Book a visit</a>
+<script type="module" src="app.js"></script>
+</body>
+</html>

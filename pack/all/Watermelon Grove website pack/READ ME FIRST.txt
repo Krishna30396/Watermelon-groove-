@@ -1,0 +1,22 @@
+WATERMELON GROVE DENTAL: WEBSITE PACK (23 December 2026)
+
+1. Read the two PDFs attached to Vignesh's email.
+2. Watch the two home page videos in "8 Videos".
+3. Download and unzip the numbered files.
+
+RUN THE HOME PAGE
+1. Unzip "1 Home page prototype.zip" and "1b Home page prototype - more film files.zip".
+2. Move every file from 1b into the "seq" folder inside "1 Home page prototype".
+3. Open a terminal in "1 Home page prototype" and run:  python3 -m http.server 8000   (or: npx serve)
+4. Open http://localhost:8000
+Double-clicking index.html will not work, because the films load as separate files.
+
+WHAT IS HERE
+1 and 1b   The working home page. Match its look, words and movement.
+2          Structure and words of the other pages ONLY. Its older films were left out.
+           Its room and building pictures are computer-made and must NOT be used.
+3a and 3b  The six films as numbered pictures, 1280 x 716.
+4 to 7     The logo, the doctors' photos, page copy, and colors and fonts as CSS.
+8 Videos   The home page on a laptop and a phone, and the six films.
+
+Never redraw or recolor the logo. Keep this folder private: nothing in it is public yet.
