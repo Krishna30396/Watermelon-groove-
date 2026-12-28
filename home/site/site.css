@@ -23,7 +23,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:none}.motion can
 footer{background:var(--pale);color:var(--leaf);padding:56px var(--m) 48px;display:flex;flex-wrap:wrap;gap:20px 56px;align-items:center;font-size:18px}footer img{height:96px;width:auto}footer .fine{flex-basis:100%}
 
 footer{padding-bottom:88px}p{text-wrap:pretty}
-.menu{display:none}@media(max-width:900px){.top>nav{display:none}.top{gap:8px}.menu{display:block;position:relative}.menu summary{list-style:none;cursor:pointer;min-height:46px;padding:0 14px;display:flex;align-items:center;font-weight:600;font-size:18px}.menu summary::-webkit-details-marker{display:none}.top .menu nav{display:grid;gap:0;position:absolute;right:-60px;top:54px;background:var(--cream);color:var(--leaf);border-radius:20px;padding:10px 0;min-width:230px;box-shadow:0 14px 40px #121b1440}.top .menu nav a{min-height:52px;padding:0 24px;font-size:20px}.top .logo img{height:54px;width:75px}}
+/* the menu lives in header.css */
 
 .btn:focus-visible{outline:3px solid var(--night);outline-offset:0;box-shadow:0 0 0 6px var(--cream)}
 /* No motion: the glove photo first, then every caption as plain text below it */

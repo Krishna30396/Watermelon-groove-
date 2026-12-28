@@ -1,0 +1,284 @@
+[
+ {
+  "id": "treatments",
+  "goes": "treatments",
+  "name": "What’s going on?",
+  "cards": [
+   {
+    "name": "Crowns",
+    "text": "A new outside for a tooth that is cracked or worn.",
+    "href": "crowns.html",
+    "pic": "crowns",
+    "color": "#C1A190"
+   },
+   {
+    "name": "Clear aligners",
+    "text": "Move teeth a little at a time.",
+    "href": "aligners.html",
+    "pic": "aligners",
+    "color": "#9DB1B7"
+   },
+   {
+    "name": "Night guards",
+    "text": "For people who grind in their sleep.",
+    "href": "night-guards.html",
+    "pic": "guards",
+    "color": "#192443",
+    "ink": "#FBF6EE"
+   },
+   {
+    "name": "Cleanings",
+    "text": "The visit that keeps the others short.",
+    "href": "cleanings.html",
+    "pic": "cleanings",
+    "color": "#CEB083"
+   }
+  ],
+  "aside": {
+   "name": "In pain?",
+   "links": [
+    [
+     "Toothache",
+     "emergencies.html#ache"
+    ],
+    [
+     "Broken tooth",
+     "emergencies.html#broken"
+    ],
+    [
+     "Knocked‑out tooth",
+     "emergencies.html#tooth"
+    ],
+    [
+     "Lost crown or filling",
+     "emergencies.html#lost"
+    ],
+    [
+     "All emergencies",
+     "emergencies.html"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "visit",
+  "goes": "visit",
+  "name": "Your visit",
+  "cards": [
+   {
+    "name": "We look",
+    "text": "At your pace. X‑rays only when there is a reason to take them.",
+    "href": "#visit",
+    "pic": "look",
+    "color": "#B2B7B8"
+   },
+   {
+    "name": "We show you",
+    "text": "We scan your teeth with a small camera, then show you the picture.",
+    "href": "#visit",
+    "pic": "show",
+    "color": "#072A30",
+    "ink": "#FBF6EE"
+   },
+   {
+    "name": "You decide",
+    "text": "We explain any treatment, and its cost. You can go home and think about it.",
+    "href": "#visit",
+    "pic": "decide",
+    "color": "#C6A18A"
+   },
+   {
+    "name": "You can say stop",
+    "text": "Before we begin, we agree how you’ll tell us to stop.",
+    "href": "#visit",
+    "pic": "stop",
+    "color": "#CCBDAA"
+   }
+  ],
+  "aside": {
+   "name": "What brings you in?",
+   "links": [
+    [
+     "It hurts",
+     "emergencies.html"
+    ],
+    [
+     "It’s been years",
+     "cleanings.html"
+    ],
+    [
+     "I don’t like how it looks",
+     "aligners.html"
+    ],
+    [
+     "Just a checkup",
+     "cleanings.html"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "price",
+  "goes": "price",
+  "name": "Cost",
+  "cards": [
+   {
+    "name": "First visit",
+    "text": "An exam, X‑rays if you need them, a 3D scan and a cleaning. See the price and full terms.",
+    "href": "#price",
+    "pic": "firstvisit",
+    "color": "#CEB99C"
+   },
+   {
+    "name": "Before you pay",
+    "text": "We look first. Then we explain what you need, and its cost.",
+    "href": "#price",
+    "pic": "before",
+    "color": "#A1B1B5"
+   },
+   {
+    "name": "Insurance",
+    "href": "#price",
+    "pic": "insurance",
+    "color": "#C8B5A9",
+    "open": "Plans we accept: to be confirmed"
+   },
+   {
+    "name": "Membership",
+    "href": "#price",
+    "pic": "membership",
+    "color": "#C9A995",
+    "open": "Plans and prices: to be confirmed"
+   }
+  ],
+  "aside": {
+   "name": "Costs by treatment",
+   "links": [
+    [
+     "Crowns",
+     "crowns.html#cost"
+    ],
+    [
+     "Clear aligners",
+     "aligners.html#cost"
+    ],
+    [
+     "Night guards",
+     "night-guards.html#cost"
+    ],
+    [
+     "Cleanings",
+     "cleanings.html#cost"
+    ],
+    [
+     "Emergency exam",
+     "emergencies.html#cost"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "doctors",
+  "goes": "doctors",
+  "name": "Who we are",
+  "cards": [
+   {
+    "name": "Dr. Roy",
+    "text": "Jude Roy, BDS, DDS, General Dentistry. Speaks English and Tamil.",
+    "href": "#doctors",
+    "color": "#FFFFFF",
+    "photo": "../img/jude.jpg"
+   },
+   {
+    "name": "Dr. Battikha",
+    "text": "Karmen Battikha, DDS, General Dentistry. Speaks English and Arabic.",
+    "href": "#doctors",
+    "color": "#FFFFFF",
+    "photo": "../img/karmen.jpg"
+   },
+   {
+    "name": "Three languages",
+    "text": "You can talk to us in English, Tamil or Arabic.",
+    "href": "#doctors",
+    "pic": "languages",
+    "color": "#CBB495"
+   },
+   {
+    "name": "Two of us",
+    "text": "We’re also married to each other.",
+    "href": "#doctors",
+    "pic": "married",
+    "color": "#B19EA7"
+   }
+  ],
+  "aside": {
+   "name": "Say hello",
+   "links": [
+    [
+     "Meet the doctors",
+     "#doctors"
+    ],
+    [
+     "Your first visit",
+     "#visit"
+    ],
+    [
+     "Where to find us",
+     "#when"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "when",
+  "goes": "when",
+  "name": "Hours",
+  "cards": [
+   {
+    "name": "Weekends",
+    "text": "Saturday and Sunday, 8&nbsp;to&nbsp;3.",
+    "href": "#when",
+    "pic": "weekend",
+    "color": "#AAB7BA"
+   },
+   {
+    "name": "Weekdays",
+    "href": "#when",
+    "pic": "weekdays",
+    "color": "#C7BAAF",
+    "open": "Hours: to be confirmed"
+   },
+   {
+    "name": "Opening day",
+    "text": "Sunday, February&nbsp;14,&nbsp;2027.",
+    "href": "#when",
+    "pic": "opening",
+    "color": "#CEB491"
+   },
+   {
+    "name": "Find us",
+    "text": "7215 New Territory Blvd, Suite 200. Sugar Land, TX&nbsp;77479.",
+    "href": "https://www.google.com/maps/search/?api=1&amp;query=7215+New+Territory+Blvd+Suite+200+Sugar+Land+TX+77479",
+    "pic": "findus",
+    "color": "#92A9A7"
+   }
+  ],
+  "aside": {
+   "name": "Which day?",
+   "links": [
+    [
+     "Pick Saturday or Sunday",
+     "#when"
+    ],
+    [
+     "What to say when you call",
+     "#book"
+    ],
+    [
+     "Something hurts now",
+     "emergencies.html"
+    ]
+   ]
+  }
+ }
+]

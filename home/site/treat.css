@@ -46,7 +46,7 @@
 @media(max-height:700px) and (min-width:801px){.signs li svg{max-height:38svh}.signs ul{margin-top:28px}}
 /* Squarer screens (tablets on their side): the tray sits above its words */
 @media(min-width:801px) and (min-aspect-ratio:1/1) and (max-aspect-ratio:8/5){.inner .tray{grid-template-columns:1fr minmax(0,360px);grid-template-rows:1fr auto auto;min-height:760px;gap:0 40px}.inner .tray>:is(canvas,.still){height:64%;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}.inner .tray h1{grid-row:2;padding-bottom:0;align-self:center;font-size:5.4vw}.inner .tray .aside{grid-column:2;grid-row:2;padding-bottom:0}}
-.top nav a{min-width:44px;justify-content:center}.top .menu nav a{justify-content:flex-start}
+
 /* After the reviews */
 .inner svg.w4{display:none}@media(max-width:800px),(max-aspect-ratio:1/1){.inner svg.w4{display:block}.inner svg.w8{display:none}}
 .canal{fill:var(--sage)}.plain li::before{color:var(--leaf)!important}.photo{aspect-ratio:auto!important;height:clamp(180px,30svh,320px)}

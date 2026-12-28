@@ -14,7 +14,7 @@ A website for Watermelon Grove Dental, a new office in Sugar Land, Texas, run by
 - 281-71-MELON, 281-716-3566 (`tel:+12817163566`)
 - 7215 New Territory Blvd, Suite 200, Sugar Land, TX 77479
 - Saturday and Sunday, 8 to 3. Weekday hours are not confirmed
-- $99 special: its full terms must be on the same screen as the price. Regular fee and offer dates are still missing
+- $99 special: its full terms must be on the same screen as the price. Regular fee and offer dates are still missing. Sri Krishna removed the "to be confirmed" box from the page (Dec 28, 2026), so this is tracked here and in `questions-for-vignesh.md` (question 10)
 
 Anything not listed as confirmed is shown on the page as "to be confirmed", never guessed.
 
@@ -57,3 +57,36 @@ Anything not listed as confirmed is shown on the page as "to be confirmed", neve
 - Not done: real phone and Safari tests, screen readers, speed test, own font files (Google Fonts are temporary), password-protected hosting, booking system
 - Doctors still need to approve all new wording, above all the emergency advice
 - The two source PDFs ("What the doctors asked for" and "Website handoff") are not in this repository
+
+## Header panels and tooth film (Dec 28, 2026)
+- Header: headings centred; each opens its own panel in one sheet. Words in `home/site/src/panels.json`, styles in `home/site/header.css`, script in `core.js`. One-line titles, two sentences at most
+- Card pictures: `home/crown-film/cards.py` (Blender), then `python home/tools/cards.py <PNG folder>`. One object and one colour per card
+- The $99 is not shown in the Cost panel, because its full terms must sit beside it
+- The Blender tooth film (`home/crown-film/film.py`) was rejected by Sri Krishna: no Blender from now on. The header card pictures were made with it before that
+- Vercel: `vercel.json` builds and serves only the six finished pages
+
+## Tooth and map sections (Dec 28, 2026)
+- Tooth: `home/site/tooth3d.js` draws it live in the browser (still, blueprint, enamel, slow turn) with no background. Transparent copies are in `home/tooth/`
+- Map: `home/tools/map.py` makes `img/map.svg` and `src/map.json` from OpenStreetMap files; `map.css` and `map.js` run it. The credit link must stay
+- Each day shows only offices whose listed hours include it. Of 46 offices, 11 list hours, 4 list Saturday and none lists Sunday. Never write that the others are closed until someone has checked
+- To be confirmed: other offices’ hours, our exact pin (placed by house numbers), all words in both sections
+
+## "You see it" section: one circle, four things (Dec 28, 2026)
+- Sri Krishna picked idea 1 of 4: hand mirror, 3D scan, cup of tea, stop button. It is one live 3D shape that keeps changing with the scroll (`home/site/round.js`, `round.css`), with layers in front and behind moving at different speeds. After "stop" nothing moves
+- It replaced the dark crown film and its card-to-full-screen opening on the home page. The film files stay, because the crowns page uses them
+- Words are unchanged. Four stills (`img/round-1..4.webp`) show when motion is off or 3D is not available
+- Check page: `home/tools/round.html?p=.1,.5`
+
+## Removed: 3D tooth section and changing circle (Dec 28, 2026)
+- Sri Krishna removed both: "it looks childish". The files are in `home/set-aside/` and are not part of the site
+- The realistic crown film is back in "You see it". Avoid toy-like 3D from now on
+
+## Map scroll and four visit cards (Dec 28, 2026)
+- Map: starts full screen with every marker, shrinks to the right with the scroll, then the question "But are they open when you need them?" shows on the left. Markers leave (Saturday, then Sunday) and the answer is "We’re open Saturday and Sunday. 8 to 3, on New Territory Blvd." DRAFT WORDS. Code: `home/site/map.js`, `map.css`
+- "You see it. Then you decide." is now a dark row of four cards (class `visit4`), layout idea from Sri Krishna: words on top, picture growing out of the bottom edge. Pictures are the realistic stills we already had: tooth in water, scan, moon, salt lamp. Phones swipe sideways
+- Words are the same as before; the first sentence was split into a card title and a line. The crown film is no longer on the home page, only on the crowns page
+- Sri Krishna may supply their own card pictures with seamless backgrounds. Card colour #101814, section #060A08
+
+## Map text and card drawings (Dec 28, 2026)
+- Map: no Saturday/Sunday bar. Big text on exactly two lines, details small (18px), source note 14px
+- The four visit cards will get drawn illustrations (idea B) instead of the photos. Sample of card 1 (eye and magnifying glass) is in `home/drawings/`, view page `home/tools/card-sample.html`. Waiting for Sri Krishna’s OK before the other three: phone with a tooth, two doors, raised hand

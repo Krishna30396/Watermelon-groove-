@@ -1,0 +1,21 @@
+/* One circle, four things. The object is drawn by round.js; the layers around it move at their own speeds */
+.round{background:#DFE8E8;color:#2B3A38}.round .stick{background:#DFE8E8}.round h2,.round h3{font-size:clamp(40px,4.9vw,84px)}
+.round canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1}.far-layer,.near-layer{position:absolute;inset:0;overflow:hidden;pointer-events:none}.near-layer{z-index:2}
+.round .cap{z-index:4;inset:0 auto 0 var(--m);width:min(34vw,540px);display:grid;gap:18px;align-content:center;justify-items:start}
+.lay{position:absolute;left:calc(var(--x)*1%);top:calc(var(--y)*1%);width:calc(var(--z)*1vw);height:calc(var(--z)*1vw);margin:calc(var(--z)*-.5vw);will-change:transform;visibility:hidden}
+.disc{border-radius:50%;background:radial-gradient(circle at 40% 34%,#ffffff8c,#ffffff24 68%)}
+.drop{border-radius:50%;background:radial-gradient(circle at 31% 26%,#fff 0 7%,#ffffffb8 11%,#fff0 20%),radial-gradient(circle at 66% 76%,#ffffffd9,#fff0 42%),radial-gradient(circle at 50% 46%,#c9dfe24d 46%,#8fb4bca8 74%,#dcebed 100%);box-shadow:0 1.2vw 2vw #3f626a2e}
+.dot{border-radius:50%;background:radial-gradient(circle at 34% 28%,#fff,#9fd3cc 38%,#4f9a97);box-shadow:0 .5vw 1vw #2c55542e}
+.note{height:calc(var(--z)*1.2vw);border-radius:.7vw;background:linear-gradient(#0000 0 24%,#dcc9b4 24% 25.200%,#0000 25.200% 40%,#dcc9b4 40% 41.200%,#0000 41.200% 56%,#dcc9b4 56% 57.200%,#0000 57.200%) 50% 0/68% 100% no-repeat,linear-gradient(160deg,#fffdf8,#f8eddd);box-shadow:0 1.4vw 2.400vw #7a4a2a33,0 .2vw .4vw #7a4a2a1f;rotate:-9deg}
+.pearl{border-radius:50%;background:radial-gradient(circle at 34% 28%,#fff,#f3dcc6 45%,#cfa587);box-shadow:0 .6vw 1.2vw #7a4a2a33}
+.stone{height:calc(var(--z)*.66vw);border-radius:52% 48% 50% 50%/60% 58% 42% 40%;background:radial-gradient(circle at 36% 22%,#fff,#eadfce 45%,#cfbfa8);box-shadow:0 1vw 1.400vw #6b4c2f38}.stone.two{background:radial-gradient(circle at 36% 22%,#fff,#d9e2dc 45%,#b3c3bb)}
+.flat{display:none}
+/* Without motion, or without 3D: four still pictures beside the same words */
+html:not(.motion) .round :is(canvas,.far-layer,.near-layer){display:none}html:not(.motion) .round .stick{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;padding:104px var(--m) var(--gap)}html:not(.motion) .round .cap{position:static;width:auto;align-content:start;gap:12px}html:not(.motion) .round .cap :is(h2,h3){font-size:clamp(28px,2.5vw,40px)}html:not(.motion) .round .flat{display:block;order:-1;width:100%;height:auto}
+.motion .nogl canvas{display:none}.motion .nogl .flat{display:block;position:absolute;left:calc(100% + 6vw);top:50%;translate:0 -50%;width:min(44vw,70vh);height:auto}
+@media(max-width:800px),(max-aspect-ratio:1/1){
+ .round :is(h2,h3){font-size:min(10.4vw,60px)}.round .cap{inset:0 20px auto;width:auto;align-content:start;gap:12px;padding-top:88px}.round .lead{font-size:19px;line-height:1.4}
+ .lay{--w:1.75vw;left:calc((var(--x) - 46)*1.9%);top:calc(38% + var(--y)*.58%);width:calc(var(--z)*var(--w));height:calc(var(--z)*var(--w));margin:calc(var(--z)*var(--w)*-.5)}.note{height:calc(var(--z)*2.1vw)}.stone{height:calc(var(--z)*1.150vw)}
+ .motion .nogl .flat{left:50%;top:auto;translate:-50% 0;margin-top:38svh;width:72vw}
+ html:not(.motion) .round .stick{grid-template-columns:1fr 1fr;padding:88px 20px 56px}}
+@media(max-width:600px){html:not(.motion) .round .stick{grid-template-columns:1fr;gap:44px}html:not(.motion) .round .flat{width:min(70vw,300px)}}

@@ -13,11 +13,13 @@
   </div>
   <p class="also">Know what you need? <a href="crowns.html">Crowns</a> <a href="aligners.html">Clear aligners</a> <a href="night-guards.html">Night guards</a> <a href="cleanings.html">Cleanings</a> <a href="emergencies.html">Emergencies</a></p></section>
 <!-- 3. What will you do to me? -->
-<section class="pin crown see" id="visit" data-tone="dark" style="--len:380vh"><div class="stick"><img class="still" src="../films/still-scan.webp" alt="A 3D scan of a tooth"><canvas data-film="crown" data-keys="0:153,.2:156,.44:194,1:196" aria-hidden="true"></canvas><img class="calmlamp" src="img/lamp-wide.webp" alt="" width="1160" height="716" loading="lazy">
-  <div class="cap side left" data-in="-1,0,.17,.22"><h2>You see it.<br>Then you decide.</h2><p class="lead">We look, at your pace. X-rays only when there is a reason to take them.</p></div>
-  <div class="cap side left" data-in=".26,.32,.44,.49"><h3>We show you.</h3><p class="lead">We scan your teeth with a small camera, then show you the picture.</p></div>
-  <div class="cap side left" data-in=".52,.58,.68,.73"><h3>You decide.</h3><p class="lead">We explain any treatment, and its cost, before any charge. You can go home and think about it.</p></div>
-  <div class="cap side far" data-in=".82,.89,2,2"><h3>You can say stop.</h3><p class="lead">Before we begin, we agree how you’ll tell us to stop.</p></div></div></section>
+<section class="visit4" id="visit" data-tone="dark" data-bar="#060A08"><h2>You see it.<br>Then you decide.</h2>
+  <ul tabindex="0" aria-label="What happens at your visit">
+    <li><h3>We look, at your pace.</h3><p>X-rays only when there is a reason to take them.</p><img class="v-water" src="../films/still-water-phone.webp" alt="A tooth standing in still, dark water" loading="lazy"></li>
+    <li><h3>We show you.</h3><p>We scan your teeth with a small camera, then show you the picture.</p><img class="v-scan" src="../films/still-scan-phone.webp" alt="A 3D scan of a tooth, drawn in glowing lines" loading="lazy"></li>
+    <li><h3>You decide.</h3><p>We explain any treatment, and its cost, before any charge. You can go home and think about it.</p><img class="v-moon" src="../films/still-moon-phone.webp" alt="A thin moon over a quiet lake at night" loading="lazy"></li>
+    <li><h3>You can say stop.</h3><p>Before we begin, we agree how you’ll tell us to stop.</p><img class="v-lamp" src="../films/still-lamp-phone.webp" alt="A salt lamp glowing in a dark room" loading="lazy"></li>
+  </ul></section>
 <!-- 4. What will it cost? The full terms must stay on the same screen as the price -->
 <section class="cost99" id="price" data-tone="light" data-bar="#F8C1C3"><h2><span class="n">$99</span> <span>for your first visit</span></h2>
   <ul class="gets"><li>An exam</li><li>X-rays, if you need them</li><li>A 3D scan</li><li>A cleaning</li></ul>
@@ -26,6 +28,12 @@
 <section class="h meet who5" id="doctors" data-tone="light" data-bar="#FEF7F1"><div class="txt"><h2>Two dentists. Three languages.</h2><p class="lead">You can talk to us in English, Tamil or Arabic. We’re also married to each other.</p></div>
   <div class="duo"><img src="../img/jude.jpg" alt="Dr. Jude Roy, smiling, in a white coat" width="700" height="700" loading="lazy"><img src="../img/karmen.jpg" alt="Dr. Karmen Battikha, smiling, in a white coat" width="700" height="700" loading="lazy"></div>
   <div class="band">{{CURVE}}<p class="facts"><span>General Dentistry</span><span>Sugar&nbsp;Land, Texas</span></p><p class="who"><b>Dr. Jude Roy, BDS, DDS</b><span>English and Tamil</span><span lang="ta">வணக்கம்</span></p><p class="who"><b>Dr. Karmen Battikha, DDS</b><span>English and Arabic</span><span lang="ar">أهلاً</span></p></div></section>
+<!-- 5b. Who is open when I am free? Map: tools/map.py. Each step shows only offices whose listed hours include that day. DRAFT WORDS -->
+<section class="pin near" id="map" data-tone="light" data-bar="#FEF7F1" data-day="2" style="--len:520vh"><div class="stick">
+  <div class="say3"><div class="step"><h2>But are they open<br>when you need them?</h2></div>
+  <div class="step"><h3>We’re open Saturday<br>and Sunday.</h3><p class="small">8 to 3, on New Territory Blvd.</p></div></div>
+  {{MAP}}
+  <p class="fine">Each day shows only offices that list hours for it on OpenStreetMap, December 2026. Many list no hours. We open February&nbsp;14,&nbsp;2027. <span class="tbc">Other offices’ hours and our exact pin: to be confirmed</span></p></div></section>
 <!-- 6. How do I book? -->
 <section class="end" id="when" data-tone="light" data-bar="#C9D4B5" data-view><h2>Saturday or Sunday?</h2>
   <fieldset class="days"><legend class="skiptext">Which day suits you?</legend><label><input type="radio" name="day" value="Saturday"><span>Saturday<b>8 to 3</b></span></label><label><input type="radio" name="day" value="Sunday" checked><span>Sunday<b>8 to 3</b></span></label></fieldset>

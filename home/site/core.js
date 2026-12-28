@@ -64,7 +64,23 @@ addEventListener('scroll', ask, { passive: true }); addEventListener('resize', a
 // Direction A: the picture beside the steps follows the step nearest the middle of the screen
 const look = document.querySelector('.look'), steps = all('.steps li');
 if (look) window.onpaint = () => { const mid = innerHeight * (innerWidth > 800 && innerWidth > innerHeight ? .55 : .75); let n = 1; steps.forEach((s, i) => { if (s.getBoundingClientRect().top < mid) n = i + 1; }); if (look.dataset.step !== String(n)) look.dataset.step = n; };
-const menu = document.querySelector('.menu'); menu.addEventListener('click', e => { if (e.target.closest('a')) menu.open = false; }); addEventListener('keydown', e => { if (e.key === 'Escape' && menu.open) { menu.open = false; menu.firstElementChild.focus(); } });
+// The header sheet: every heading opens its own panel in the same sheet, by click or when a mouse rests on it. Escape, a click outside or leaving it closes it. Without this script the headings are ordinary links.
+const sheet = document.querySelector('.sheet'), panels = all('.panel'), openers = all('[data-sheet]').map(a => { const b = document.createElement('button'); b.type = 'button'; b.className = a.className; b.textContent = a.textContent; b.dataset.sheet = a.dataset.sheet; b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-controls', a.dataset.sheet ? 'p-' + a.dataset.sheet : 'sheet'); a.replaceWith(b); return b; });
+const pictures = () => all('[data-src]', sheet).forEach(i => { i.src = i.dataset.src; i.removeAttribute('data-src'); }); addEventListener('load', () => setTimeout(pictures, 1200)); // after the page itself
+let wait, hovered = 0, at = null; const size = () => { const h = at ? panels.find(p => p.id === 'p-' + at).offsetHeight : 0; sheet.style.height = h ? Math.min(innerHeight, h) + 'px' : ''; sheet.style.overflowY = h && h <= innerHeight ? 'hidden' : ''; };
+const show = id => { // id: a panel, '' for the phone menu with all of them, or null to close
+  clearTimeout(wait); if (at === id) return; if (id !== null) { pictures(); sheet.scrollTop = 0; } const swap = at !== null && id !== null; at = id; top.classList.toggle('open', id !== null); top.classList.toggle('swap', swap);
+  if (id !== null) { sheet.classList.toggle('list', !id); panels.forEach(p => p.classList.toggle('on', p.id === 'p-' + id)); size(); } openers.forEach(b => b.setAttribute('aria-expanded', id !== null && b.dataset.sheet === id)); };
+const later = (id, ms) => { clearTimeout(wait); wait = setTimeout(() => { if (id !== null) hovered = Date.now(); show(id); }, ms); };
+for (const b of openers) { b.addEventListener('click', () => { if (Date.now() - hovered > 600 || at !== b.dataset.sheet) show(at === b.dataset.sheet ? null : b.dataset.sheet); });
+  if (b.dataset.sheet) { b.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') later(b.dataset.sheet, at === null ? 120 : 90); }); b.addEventListener('pointerleave', () => clearTimeout(wait)); } }
+const veil = document.querySelector('.veil'); veil.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') later(null, 260); }); veil.addEventListener('pointerleave', () => clearTimeout(wait)); veil.addEventListener('click', () => show(null));
+// On a phone the panels are a list: one opens at a time
+const fold = all('.phone button'); for (const b of fold) b.addEventListener('click', () => { const on = b.getAttribute('aria-expanded') !== 'true'; fold.forEach(x => { x.setAttribute('aria-expanded', on && x === b); x.closest('.panel').classList.toggle('unfold', on && x === b); }); });
+fold[0].click(); // the first one starts open
+top.addEventListener('click', e => { if (e.target.closest('a')) show(null); }); top.addEventListener('focusout', e => { if (e.relatedTarget && !top.contains(e.relatedTarget)) show(null); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && at !== null) { const b = openers.find(b => b.dataset.sheet === at), inside = sheet.contains(document.activeElement); show(null); if (inside) b.focus(); } });
+matchMedia('(max-width:1000px)').addEventListener('change', () => show(null)); addEventListener('resize', size);
 
 // Emergencies: say whether anyone is there now, in Texas time. Without this script the page shows the hours instead.
 const status = document.querySelector('[data-status]');

@@ -20,9 +20,9 @@
 /* 3. You see it */
 .see h3{font-size:clamp(38px,4.6vw,80px)}.crown.see .left{width:27vw;right:auto}.crown.see .left h2{font-size:clamp(38px,4.3vw,76px)}.calmlamp{position:absolute;inset:0 auto auto -17%;width:117%;height:100%;max-width:none;object-fit:cover;object-position:0 40%;opacity:clamp(0,(var(--p,0) - .72)*9,1)}.crown.see .far{left:52vw;right:var(--m)}html:not(.motion) .calmlamp{display:none}
 /* 4. $99: the number, four things in serif, then the small print */
-.cost99{background:var(--blush);color:var(--seed);padding:var(--gap) var(--m) clamp(56px,6vw,90px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(28px,4vw,60px) clamp(40px,8vw,140px);align-items:center}.cost99 h2 span{display:block}.cost99 h2 .n{font-size:min(22vw,350px,42svh);line-height:.8;margin-left:-.03em}.cost99 h2 span+span{font:500 clamp(22px,1.9vw,30px)/1.3 var(--sans);letter-spacing:0;margin-top:.9em}
+.cost99{background:var(--blush);color:var(--seed);padding:var(--gap) var(--m) clamp(56px,6vw,90px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,60px);align-items:center}.cost99 h2 span{display:block}.cost99 h2 .n{font-size:min(22vw,350px,42svh);line-height:.8;margin-left:-.03em}.cost99 h2 span+span{font:500 clamp(22px,1.9vw,30px)/1.3 var(--sans);letter-spacing:0;margin-top:.9em}
 .gets{list-style:none;margin:0;padding:0;font:400 clamp(32px,3.7vw,60px)/1.06 var(--serif);letter-spacing:-.03em}.gets li{padding:.3em 0}.gets li+li{border-top:1px solid #6b2c2455}
-.fine99{grid-column:1/-1}.fine99 .terms{max-width:none;display:grid;grid-template-columns:1fr 1fr;gap:14px clamp(28px,4vw,60px);font-size:18px;line-height:1.45}.fine99 .terms p{margin:0;max-width:62ch}.fine99 .terms p:last-child{grid-column:1/-1}
+.fine99{grid-column:1/-1}.fine99 .terms{max-width:none;display:grid;grid-template-columns:1fr 1fr;gap:14px clamp(28px,4vw,60px);font-size:18px;line-height:1.45}.fine99 .terms p{margin:0;max-width:62ch}
 /* 5. Two dentists */
 /* 6. Book */
 .end h2{font-size:clamp(44px,7.4vw,118px)}.end .slice{width:min(74vw,860px)}
@@ -39,7 +39,7 @@
 .motion .crown.see .left::before{content:'';position:absolute;z-index:-1;inset:0 -14vw 0 calc(-1*var(--m));background:linear-gradient(90deg,#060a08eb 45%,#060a0800)}
 @media(max-width:800px),(max-aspect-ratio:1/1){.motion .crown.see .cap::before{content:'';position:absolute;z-index:-1;inset:0 -20px auto;height:46svh;background:linear-gradient(#060a08 55%,#060a0800)}}
 @media(min-width:801px) and (max-height:760px){.what{padding-top:92px}.what h2{font-size:min(6.4vw,11svh)}.panels{margin-top:18px}}
-.top nav a{min-width:44px;justify-content:center;text-align:center}
+
 /* 5. Two dentists behind the green band */
 .who5 h2{font-size:clamp(40px,min(4.7vw,10.6svh),92px)}.who5.meet{position:relative;z-index:3;height:auto;min-height:min(100svh,900px);max-height:none;grid-template-rows:1fr auto;overflow:visible;overflow-x:clip}.who5 .facts{font-size:18px;line-height:1.4}
 .who5 .duo{--k:min(70svh,37vw);height:var(--k);margin:92px 0 -.4vw;padding:0;justify-content:flex-start}.who5 .duo img{height:112%;clip-path:inset(0 0 10.7% 0);-webkit-mask:linear-gradient(90deg,transparent,#000 12% 92%,transparent);mask:linear-gradient(90deg,transparent,#000 12% 92%,transparent)}.who5 .duo img+img{margin-left:calc(var(--k)*-.5)}.who5 .duo img:first-child{margin-left:-3vw}
@@ -59,3 +59,16 @@ html:not(.motion) .lid{display:none}
 .motion .see{background:var(--cream)}.motion .see .stick{--o:1;background:#060a08;transform-origin:50% 0;transform:scale(calc(.74 + .26*var(--o)));border-radius:calc(56px*(1 - var(--o)))}
 @media(max-width:800px),(max-aspect-ratio:1/1){.motion .see .stick{transform:scale(calc(.84 + .16*var(--o)));border-radius:calc(36px*(1 - var(--o)))}}
 html:not(.motion) .crown.see .stick :is(.left,.far){width:auto;max-width:none;left:auto;right:auto}html:not(.motion) .crown.see .cap .lead{max-width:44ch}
+/* The visit in four cards: words on top, a real-looking picture growing out of the bottom edge with no visible border */
+section.visit4{display:block;min-height:0}.visit4 ul{width:auto;max-width:none}.visit4{background:#060A08;color:var(--cream);padding:clamp(96px,11vw,170px) var(--m) clamp(80px,9vw,140px)}.visit4 h2{font-size:clamp(40px,4.6vw,80px);margin:0 0 clamp(32px,3.6vw,60px)}
+.visit4 ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,1.6vw,28px)}
+.visit4 li{position:relative;overflow:hidden;border-radius:28px;background:#101814;min-height:clamp(500px,40vw,680px);padding:32px 22px 0;text-align:center;display:flex;flex-direction:column;align-items:center}
+.visit4 h3{font-size:clamp(25px,2vw,36px);line-height:1.12;margin:0 0 10px;text-wrap:balance}.visit4 p{font-size:18px;line-height:1.4;margin:0;max-width:28ch;text-wrap:balance;color:#FEF7F1d9}.visit4 li>:not(img){position:relative;z-index:1}
+.visit4 img{position:absolute;left:0;bottom:0;width:100%;height:66%;object-fit:cover;object-position:50% 100%;-webkit-mask-image:linear-gradient(transparent,#000 42%);mask-image:linear-gradient(transparent,#000 42%)}
+.visit4 .v-moon{height:74%;-webkit-mask-image:linear-gradient(transparent,#000 20%);mask-image:linear-gradient(transparent,#000 20%)}
+.visit4.wait li{opacity:0;translate:0 36px}.visit4.wait.shown li{opacity:1;translate:0 0;transition:opacity .8s var(--ease),translate 1s var(--ease)}.visit4.shown li:nth-child(2){transition-delay:.09s}.visit4.shown li:nth-child(3){transition-delay:.18s}.visit4.shown li:nth-child(4){transition-delay:.27s}
+.visit4 .v-moon{object-position:50% 0}
+@media(max-width:1100px){.visit4 li{padding-inline:14px}.visit4 h3{font-size:24px}.visit4 .v-moon{height:56%}}
+@media(max-width:899px){.visit4 ul{grid-template-columns:1fr 1fr}.visit4 li{min-height:520px}.visit4 .v-moon{height:74%}}
+@media(max-width:800px),(max-aspect-ratio:1/1){.visit4{padding-inline:20px}}
+@media(max-width:640px){.visit4{padding-inline:0}.visit4 h2{margin-inline:20px}.visit4 ul{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px;padding:4px 20px 14px;gap:12px}.visit4 li{flex:0 0 80%;scroll-snap-align:start;min-height:500px}}
