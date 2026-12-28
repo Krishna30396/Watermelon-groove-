@@ -3,7 +3,7 @@ import math, os
 ink='#2A1512'
 eye='M-172 26C-112 -26 -40 -50 30 -47C100 -44 150 -18 184 8C138 62 66 90 -8 88C-82 86 -136 62 -172 26Z'
 fl=''.join(f'M{8+math.cos(a)*46:.1f} {8+math.sin(a)*46:.1f}L{8+math.cos(a)*(60+8*(k%2)):.1f} {8+math.sin(a)*(60+8*(k%2)):.1f}' for k in range(24) for a in[(k+.5)*2*math.pi/24])
-svg=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+svg=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 130 800 870">
 <defs><clipPath id="g"><circle r="246"/></clipPath><clipPath id="r"><circle r="282"/></clipPath><clipPath id="e"><path d="{eye}"/></clipPath></defs>
 <g transform="translate(386 548) scale(1.19)">
 <g transform="rotate(48)"><path d="M262 -22H322V22H262Z" fill="#E2EAD3"/><path d="M262 4H322V22H262Z" fill="#B9C6A4"/>

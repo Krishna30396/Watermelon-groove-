@@ -90,3 +90,8 @@ Anything not listed as confirmed is shown on the page as "to be confirmed", neve
 ## Map text and card drawings (Dec 28, 2026)
 - Map: no Saturday/Sunday bar. Big text on exactly two lines, details small (18px), source note 14px
 - The four visit cards will get drawn illustrations (idea B) instead of the photos. Sample of card 1 (eye and magnifying glass) is in `home/drawings/`, view page `home/tools/card-sample.html`. Waiting for Sri Krishna’s OK before the other three: phone with a tooth, two doors, raised hand
+
+## Old-file mix-up fixed, card drawings in place (Dec 28, 2026)
+- Sri Krishna saw the new page with old style files. `pack-preview.mjs` now puts a content code in every CSS and JS file name, so old and new can’t mix
+- The dentists’ photos were squeezed because the header used the class name `in`. It is now `.panel .in`. Don’t use short class names like `in` or `four`
+- The four visit cards use drawings: eye, phone with tooth, two doors, raised hand. Sources: `home/drawings/look.py` and `draw.py`; copies in `home/site/img/draw-*.svg`
