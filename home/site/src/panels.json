@@ -141,14 +141,14 @@
     "href": "#price",
     "pic": "insurance",
     "color": "#C8B5A9",
-    "open": "Plans we accept: to be confirmed"
+    "text": "We explain any treatment, and its cost, before any charge."
    },
    {
     "name": "Membership",
     "href": "#price",
     "pic": "membership",
     "color": "#C9A995",
-    "open": "Plans and prices: to be confirmed"
+    "text": "Call us to ask."
    }
   ],
   "aside": {
@@ -246,7 +246,7 @@
     "href": "#when",
     "pic": "weekdays",
     "color": "#C7BAAF",
-    "open": "Hours: to be confirmed"
+    "text": "Call us to ask."
    },
    {
     "name": "Opening day",

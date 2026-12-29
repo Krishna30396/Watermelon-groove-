@@ -1,9 +1,9 @@
-// Shared by the three directions: scroll values as CSS variables, captions, header color, and one film player.
+// Shared by the three directions: scroll values as CSS variables, captions, and one film player.
 const motion = document.documentElement.classList.contains('motion');
 const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 const sm = (a, b, v) => { const t = clamp((v - a) / (b - a)); return t * t * (3 - 2 * t); };
 const all = (s, r = document) => [...r.querySelectorAll(s)];
-const pins = all('.pin'), views = all('[data-view]'), toned = all('[data-tone]:not(.top)'), top = document.querySelector('.top');
+const pins = all('.pin'), views = all('[data-view]'), top = document.querySelector('.top');
 const phone = Math.min(screen.width, screen.height) < 600;
 let queued = false; const ask = () => { if (!queued) { queued = true; requestAnimationFrame(frame); } };
 
@@ -53,9 +53,6 @@ function frame() {
     const clean = document.querySelector('.clean'); if (clean) clean.style.visibility = clean.closest('.pin').p < .12 ? 'hidden' : 'visible';
     for (const f of films) { const r = f.box.getBoundingClientRect(); if (r.height && r.top < vh * 1.3 && r.bottom > -vh * .3) f.draw(f.hand ? f.hand.value / 100 : f.box.p); }
   }
-  let u = toned[0]; for (const e of toned) if (e.offsetHeight && e.getBoundingClientRect().top <= 44) u = e;
-  let tone = u.dataset.picked ? 'light' : u.dataset.tone, bar = u.dataset.picked ? '#FEF7F1' : u.dataset.bar || ''; if (motion && u.dataset.flip && u.p > +u.dataset.flip) { tone = u.dataset.then; bar = u.dataset.thenbar || ''; } if (motion && u.dataset.flip2 && u.p > +u.dataset.flip2) { tone = u.dataset.then2; bar = u.dataset.thenbar2; }
-  top.dataset.tone = tone; top.classList.toggle('solid', !!bar); top.style.setProperty('--bar', bar || 'transparent');
   window.onpaint?.();
 }
 // Words that light up as you scroll: <p data-words>
@@ -67,7 +64,7 @@ if (look) window.onpaint = () => { const mid = innerHeight * (innerWidth > 800 &
 // The header sheet: every heading opens its own panel in the same sheet, by click or when a mouse rests on it. Escape, a click outside or leaving it closes it. Without this script the headings are ordinary links.
 const sheet = document.querySelector('.sheet'), panels = all('.panel'), openers = all('[data-sheet]').map(a => { const b = document.createElement('button'); b.type = 'button'; b.className = a.className; b.textContent = a.textContent; b.dataset.sheet = a.dataset.sheet; b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-controls', a.dataset.sheet ? 'p-' + a.dataset.sheet : 'sheet'); a.replaceWith(b); return b; });
 const pictures = () => all('[data-src]', sheet).forEach(i => { i.src = i.dataset.src; i.removeAttribute('data-src'); }); addEventListener('load', () => setTimeout(pictures, 1200)); // after the page itself
-let wait, hovered = 0, at = null; const size = () => { const h = at ? panels.find(p => p.id === 'p-' + at).offsetHeight : 0; sheet.style.height = h ? Math.min(innerHeight, h) + 'px' : ''; sheet.style.overflowY = h && h <= innerHeight ? 'hidden' : ''; };
+let wait, hovered = 0, at = null; const size = () => { const h = at ? panels.find(p => p.id === 'p-' + at).offsetHeight : 0; sheet.style.height = h ? Math.min(innerHeight - 16, h) + 'px' : ''; sheet.style.overflowY = h && h <= innerHeight - 16 ? 'hidden' : ''; };
 const show = id => { // id: a panel, '' for the phone menu with all of them, or null to close
   clearTimeout(wait); if (at === id) return; if (id !== null) { pictures(); sheet.scrollTop = 0; } const swap = at !== null && id !== null; at = id; top.classList.toggle('open', id !== null); top.classList.toggle('swap', swap);
   if (id !== null) { sheet.classList.toggle('list', !id); panels.forEach(p => p.classList.toggle('on', p.id === 'p-' + id)); size(); } openers.forEach(b => b.setAttribute('aria-expanded', id !== null && b.dataset.sheet === id)); };

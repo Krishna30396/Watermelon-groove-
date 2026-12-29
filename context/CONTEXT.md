@@ -95,3 +95,8 @@ Anything not listed as confirmed is shown on the page as "to be confirmed", neve
 - Sri Krishna saw the new page with old style files. `pack-preview.mjs` now puts a content code in every CSS and JS file name, so old and new can’t mix
 - The dentists’ photos were squeezed because the header used the class name `in`. It is now `.panel .in`. Don’t use short class names like `in` or `four`
 - The four visit cards use drawings: eye, phone with tooth, two doors, raised hand. Sources: `home/drawings/look.py` and `draw.py`; copies in `home/site/img/draw-*.svg`
+
+## White header, names, no "to be confirmed" notes (Dec 29, 2026)
+- The header is a white rounded bar, 8px from the edges, that never changes colour or hides. Page openings start at least 104px down
+- Each dentist’s name is centred under their own photo: one line for the name, one for the languages (phones break the name in two)
+- Sri Krishna asked for all "to be confirmed" notes to go. Missing facts live only in `questions-for-vignesh.md`; still never guess them

@@ -23,7 +23,7 @@ Hi Vignesh, the home page has moved to a new direction, and these are my questio
 **Facts still missing**
 
 12. Weekday hours, license numbers, the owner's legal name and the privacy policy
-13. The price, time in the chair and number of visits for a crown, aligners, a night guard and a cleaning. Nervous patients ask for these most, and each page has a marked space for them
+13. The price, time in the chair and number of visits for a crown, aligners, a night guard and a cleaning. Nervous patients ask for these most, and the pages leave them out until you send them
 14. The booking system
 15. Is the water behind the office a lake or a river?
 16. Larger portraits (ours are 700 px), and whether the university crest on the coats may be shown
@@ -79,3 +79,12 @@ The supplied steps, reasons and answers are on the pages word for word, with thr
 46. What wording and place do the owner's name and license numbers need?
 47. Do the good faith estimate and privacy (HIPAA) notices belong on this site?
 48. Must computer-made pictures be labelled beside the picture, or is the footer enough?
+
+**Taken off the pages on December 29, 2026, still needed**
+
+Sri Krishna removed every "to be confirmed" note from the pages. Nothing was guessed in its place.
+
+49. The exact map pin (ours is placed by house numbers) and the other offices’ listed hours
+50. A real photo of the office for the cleanings page
+51. Membership plans and prices. The menu card says "Call us to ask." for now, and so does the weekday hours card. Will someone answer?
+52. License numbers, the owner’s name, the privacy policy and the accessibility statement for the footer, before the site goes live
