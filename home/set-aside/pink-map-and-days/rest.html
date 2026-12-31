@@ -1,0 +1,40 @@
+<!-- The rest of the pink page. Same words as start.html, new look (pink.css, pink.js) -->
+<!-- 2. Is this for my problem? -->
+<section class="k doors" id="treatments"><h2>What’s going on?</h2>
+  <div class="panels">
+    <div class="pl d1"><h3><button type="button" aria-expanded="true" aria-controls="a1">It hurts</button></h3><div class="ans" id="a1"><p>If you have trouble breathing or swallowing, or swelling that is spreading, call 911 or go to an emergency room. For a knocked-out tooth, a swollen face or pain that wakes you, find an open dentist today.</p><a class="go5" href="emergencies.html">What to do right now</a></div></div>
+    <div class="pl d2"><h3><button type="button" aria-expanded="false" aria-controls="a2">It’s been years</button></h3><div class="ans" id="a2"><p>Then we start where you are. Nobody will tell you off. We clean, look at everything, and tell you what we see.</p><a class="go5" href="cleanings.html">See a first visit</a></div></div>
+    <div class="pl d3"><h3><button type="button" aria-expanded="false" aria-controls="a3">I don’t like how it looks</button></h3><div class="ans" id="a3"><p>If your teeth have moved, thin, clear trays can nudge them, a little at a time. Some bites need braces or a specialist. If yours does, we will say so.</p><a class="go5" href="aligners.html">See clear aligners</a></div></div>
+    <div class="pl d4"><h3><button type="button" aria-expanded="false" aria-controls="a4">Just a checkup</button></h3><div class="ans" id="a4"><p>The visit that keeps the others short. We clean what a toothbrush can’t reach, look at everything, and tell you what we see.</p><a class="go5" href="cleanings.html">See what’s included</a></div></div>
+  </div>
+  <p class="also">Know what you need? <a href="crowns.html">Crowns</a> <a href="aligners.html">Clear aligners</a> <a href="night-guards.html">Night guards</a> <a href="cleanings.html">Cleanings</a> <a href="emergencies.html">Emergencies</a></p></section>
+<!-- 3. What will you do to me? -->
+<section class="k" id="visit"><div class="sheetw"><h2>You see it.<br>Then you decide.</h2>
+  <ul class="four" tabindex="0" aria-label="What happens at your visit">
+    <li><h3>We look, at your pace.</h3><p>X-rays only when there is a reason to take them.</p><img src="img/draw-look.svg" alt="A calm eye looking through a magnifying glass" width="800" height="870" loading="lazy"></li>
+    <li><h3>We show you.</h3><p>We scan your teeth with a small camera, then show you the picture.</p><img src="img/draw-show.svg" alt="A phone showing a tooth, half real and half scan" width="800" height="870" loading="lazy"></li>
+    <li><h3>You decide.</h3><p>We explain any treatment, and its cost, before any charge. You can go home and think about it.</p><img src="img/draw-decide.svg" alt="Two doors, one closed and one open with warm light behind it" width="800" height="870" loading="lazy"></li>
+    <li><h3>You can say stop.</h3><p>Before we begin, we agree how you’ll tell us to stop.</p><img src="img/draw-stop.svg" alt="An open hand, raised to say stop" width="800" height="870" loading="lazy"></li>
+  </ul></div></section>
+<!-- 4. What will it cost? The full terms must stay on the same screen as the price -->
+<section class="k" id="price"><div class="sheetw price5"><h2><span class="n5">$99</span> <span>for your first visit</span></h2>
+  <ul class="gets5"><li>An exam</li><li>X-rays, if you need them</li><li>A 3D scan</li><li>A cleaning</li></ul>
+  <div class="fine5">{{TERMS}}</div></div></section>
+<!-- 5. Who are you? Each name sits inside its own dentist's card -->
+<section class="k" id="doctors"><div class="sheetw two5"><div class="txt5"><h2>Two dentists. Three languages.</h2><p>You can talk to us in English, Tamil or Arabic. We’re also married to each other.</p><p class="gen"><b>General Dentistry</b><br>Sugar&nbsp;Land, Texas</p></div>
+  <figure class="doc5"><img src="img/hero-jude.webp" alt="Dr. Jude Roy, smiling, in a white coat" width="700" height="700" loading="lazy"><figcaption><b>Dr. Jude Roy, BDS, DDS</b><span>English and Tamil <i lang="ta">வணக்கம்</i></span></figcaption></figure>
+  <figure class="doc5 gr"><img src="img/hero-cheer.webp" alt="Dr. Karmen Battikha, smiling, in a white coat" width="700" height="700" loading="lazy"><figcaption><b>Dr. Karmen Battikha, DDS</b><span>English and Arabic <i lang="ar">أهلاً</i></span></figcaption></figure></div></section>
+<!-- 5b. Who is open when I am free? The map shrinks into the right side; map.js moves it. DRAFT WORDS -->
+<section class="pin near" id="map" data-day="2" style="--len:520vh"><div class="stick"><i class="plate"></i>
+  <div class="say3"><div class="step"><h2>But are they <br class="w">open <br class="s">when you <br class="w">need them?</h2></div>
+  <div class="step"><h3>We’re open <br class="w">Saturday <br>and Sunday.</h3><p>8 to 3, on New Territory Blvd.<br>We open February&nbsp;14,&nbsp;2027.</p></div></div>
+  <div class="tiles"><div class="hours5"><h3>Opening hours</h3><dl><dt>Saturday</dt><dd>8 to 3</dd><dt>Sunday</dt><dd>8 to 3</dd></dl></div>
+  <p class="now5" id="now" hidden>Today <b></b></p>
+  <a class="book5" href="#book"><i><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M10 18l8-8M11 10h7v7"/></svg></i>Book a visit</a></div>
+  {{MAP}}
+  <p class="fine">Each day shows only offices that list hours for it on OpenStreetMap, December 2026. Many list no hours.</p></div></section>
+<!-- 6. How do I book? -->
+<section class="k" id="when"><div class="sheetw end5"><h2>Saturday or Sunday?</h2>
+  <div class="left5"><fieldset class="days5"><legend class="skiptext">Which day suits you?</legend><label><input type="radio" name="day" value="Saturday"><span>Saturday<b>8 to 3</b></span></label><label><input type="radio" name="day" value="Sunday" checked><span>Sunday<b>8 to 3</b></span></label></fieldset>
+  <address>7215 New Territory Blvd, Suite 200<br>Sugar Land, TX 77479</address><p>We open Sunday, February&nbsp;14,&nbsp;2027.</p></div>
+  <div class="call5" id="book"><p>Call us and say:</p><blockquote id="speech" aria-live="polite">“Hi, I’m a new patient. Can I come in on Sunday?”</blockquote><div class="acts">{{CALL}}</div></div></div></section>

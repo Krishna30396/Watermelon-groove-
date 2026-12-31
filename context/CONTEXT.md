@@ -100,3 +100,33 @@ Anything not listed as confirmed is shown on the page as "to be confirmed", neve
 - The header is a white rounded bar, 8px from the edges, that never changes colour or hides. Page openings start at least 104px down
 - Each dentist’s name is centred under their own photo: one line for the name, one for the languages (phones break the name in two)
 - Sri Krishna asked for all "to be confirmed" notes to go. Missing facts live only in `questions-for-vignesh.md`; still never guess them
+
+## New pink opening (Dec 30, 2026)
+- Sri Krishna’s higher-up rejected the site’s colours and pictures. New direction, from a reference: pink card, huge white sans headline, giant glossy tooth with a tiny crew using soft tools, a happy person with a board at bottom left, a round button on the bottom edge
+- Built as a separate page, `home/site/smile.html` (`src/smile.html`, `smile.css`, `smile.js`). `index.html` is unchanged. The header is clear at the top and becomes the white bar on scroll
+- Pictures: instructions in `home/tools/hero-pictures.md`; save as `home/site/img/hero-tooth.webp` and `hero-cheer.webp`. Computer-made people are a DRAFT to show Vignesh, not approved
+- The reference’s “98%” and “+2k” were not copied: no invented numbers. The headline and small text are drafts
+
+### Pictures of the pink opening (Dec 30)
+- Google/Gemini is not used. The giant tooth, crew and tools are modelled from scratch in `home/hero-scene/` (`scene.py`, `stage.py`; saved clothes in `cloth/`; `sim.sh` re-dresses the crew, `test.sh` makes quick looks). Result: `home/site/img/hero-tooth.webp`.
+- Wide screens show the real portraits of both dentists behind the board, with only the white background removed (`portrait.py`, `portrait-jude.py`). Nothing on either person was changed. Phones and upright tablets show the small circles by the headline instead, never both (user's choice). Results: `hero-cheer.webp`, `hero-jude.webp`.
+- Second colour on the pink page is our own green #2F4A3B with cream on it (buttons, arrow). The user rejected the yellow-lime. The portraits are square photos: keep width and height equal.
+- `smile.html` is separate; `index.html` still has the old opening, and the packed online version does not include the pink page yet.
+- Vignesh needs to approve: the computer-made crew, using the portrait this way, and the headline.
+- Treatments section (`src/care.html`, styles in `smile.css`): five cards that widen on hover or keyboard focus, in the pink colours; pictures from `home/hero-scene/care.py` (`care.sh` renders all five). Heading "What we can do for you" is a draft.
+
+### Pink page, rest of the sections (December 30)
+- `src/rest.html`, `pink.css`, `pink.js` hold everything below the five cards. The words match `start.html` except small labels in the map section. The pink page no longer loads hero.css, start.css or map.css; `index.html` still does.
+- Map section follows the user's reference: big bold words top left, opening hours + live Sugar Land time + green "Book a visit" tile below, map on the right. The full-screen-to-right scroll motion stays (`map.js`). `img/map-rose.svg` is made by the build from `map.svg`.
+- Left out on purpose: the old photos in "What's going on?" and the rolling watermelon in booking (old look, rejected by the higher-up). The header's drop-down menus still use the old pictures.
+- LATER THE SAME DAY: the user had both the map section and "Saturday or Sunday?" removed from the pink page. Copies: `home/set-aside/pink-map-and-days` (plus `map.js`, still used by index.html). Book buttons and "Hours" now lead to the page end (`#book` phone button, `#when` footer).
+- Booking page `book.html` (`src/book.html`, `book.css`, `book.js`), after the user's calendar reference. Only Saturdays and Sundays from February 14, 2027 can be picked, 8 to 3. One-hour steps are an assumption to confirm. It sends and stores nothing: it ends in a phone call until Vignesh picks a booking system. Every Book button on the pink page opens it.
+- Header menus on the pink page use rose glass pictures: `hero-scene/menu.py` + `menu.sh` -> `img/menu-*.webp`; the four treatments reuse `care-*.webp`.
+
+### Pink page changes (December 31)
+- Hero: no box. The pink is the page background and fades into the next section's colour. The doctors' photos are out of the hero for now ("let's just see without it"); they stay in the doctors section and the menu.
+- Hero: headline on two lines ("Be Kind To / Your Smile"), small text 18px white, header words white on the pink and black once the bar is white (all the user's choice). OPEN: white on rose is 3.1:1, below WCAG 2.2 AA (4.5:1) for text this small; a deeper rose would fix it, user to decide.
+- Green is now `#3B7A4A` (hover `#2F653C`); the user found `#2F4A3B` too dark.
+- The map section is back at the end of `src/rest.html` with new DRAFT words: "Where do you go on a Sunday?" then "Find us in Sugar Land." The user had wanted new words, not the map gone. "Saturday or Sunday?" stays out.
+- Order (user's choice): hero, "What's going on?", "You see it. Then you decide.", treatments (five cards), $99, dentists, map. The treatments section is plain white edge to edge, not a box.
+- Header: one layout for both states; only colours change, all over `--turn` (.75s). Never let the logo or Book button move or resize.
