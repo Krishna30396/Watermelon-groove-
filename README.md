@@ -4,7 +4,9 @@
 
 | Folder or file | What it is |
 |---|---|
-| `home/site/` | The current site: home page, five treatment pages and hero drafts |
+| `home/site/` | The current site: pink home page, booking page, five treatment pages and hero drafts |
+| `home/site/home-fruit.html` | The earlier fruit home page, kept for reference |
+| `home/hero-scene/` | The Blender scenes behind the home page pictures |
 | `home/site/hero-1..3.html` | Three earlier hero drafts (not chosen) |
 | `home/site/apple.html` | Five visual settings for the apple line |
 | `home/tools/apple/` | The renderer that makes our own apple pictures |

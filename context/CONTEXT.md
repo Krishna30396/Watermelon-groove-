@@ -130,3 +130,6 @@ Anything not listed as confirmed is shown on the page as "to be confirmed", neve
 - The map section is back at the end of `src/rest.html` with new DRAFT words: "Where do you go on a Sunday?" then "Find us in Sugar Land." The user had wanted new words, not the map gone. "Saturday or Sunday?" stays out.
 - Order (user's choice): hero, "What's going on?", "You see it. Then you decide.", treatments (five cards), $99, dentists, map. The treatments section is plain white edge to edge, not a box.
 - Header: one layout for both states; only colours change, all over `--turn` (.75s). Never let the logo or Book button move or resize.
+- The pink page is now the main home page: `index.html` (built from `src/smile.html`, `care.html`, `rest.html`). The fruit home page moved to `home-fruit.html`. `smile.html` only forwards to `index.html`. `pack-preview.mjs` packs index, book and the five treatment pages.
+- Header Book button: white with a green circle on the pink, green with a white circle on the white bar. The "Book a visit" button under the treatments is pink `#C7325F` (white text needs this deeper pink to be readable).
+- Header Book on the treatment pages opens `book.html`, except on emergencies, where it stays on the page.
