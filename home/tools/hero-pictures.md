@@ -14,16 +14,22 @@ Background: perfectly flat, seamless, evenly lit solid pink, colour hex #E4698A,
 Composition: square frame, straight-on camera at mid height, 85mm lens, everything sharp. Tooth centred slightly right of the middle, spanning about 62 percent of frame width; the scaffold is on the left with its left edge at least 4 percent inside the frame; heads of the top workers have about 6 percent empty pink above; clear pink at the right edge. Nothing touches the left, right or top edge. No text, no logo, no watermark. Hyper detailed, photorealistic, crisp.
 ```
 
-## 2. Happy person
+## 2. Girl in the pink dress (Sri Krishna supplies this picture, January 2027)
+
+The board is not in the picture: the page draws it behind her, so the date stays real text.
 
 ```
-Ultra high-end commercial studio photograph of one joyful adult woman in her early thirties, fictional, South Asian, wavy shoulder-length dark brown hair, eyes softly closed in a big genuine laugh with natural realistic healthy teeth, natural skin texture. She wears a chunky ribbed knit sweater in raspberry-rose pink and cream trousers. She is seen from the hips up, body facing us, head tilted slightly to her right shoulder.
-Pose: both arms are raised in happy celebration. Her arm on the LEFT side of the picture goes out to the left and bends up at the elbow, with a loosely closed fist at the height of her shoulder far out at the left. Her arm on the RIGHT side of the picture is raised high, elbow bent, closed fist above the height of her head. Correct anatomy, five fingers per hand.
-Both fists are fully inside the frame with space around. The picture crops her at the hips at the bottom edge. Bright soft even studio light, crisp focus, 85mm lens.
-Background: perfectly flat uniform pure chroma key green, hex #00B140, no shadows, no gradient, no green spill on her. No text, no props, no board, no jewellery, no logo, no watermark. Square frame. Photorealistic, hyper detailed.
+Ultra realistic commercial studio photograph of one joyful adult woman, about 28 years old, fictional, with wavy shoulder-length dark brown hair. Head tilted slightly, eyes softly closed, big genuine open-mouth laugh, natural white teeth, natural skin texture.
+She wears a modest rose-pink knitted dress with long sleeves and a round neck, colour close to #E4698A but slightly lighter, soft ribbed texture, no pattern.
+Framing: seen from the hips up, facing the camera, her body slightly right of the middle. The bottom edge of the picture cuts her at the hips.
+Arm on the LEFT side of the picture: reaches out and down to the left, elbow bent, hand at waist height near the left edge, fingers curled and thumb on top, as if gripping the lower corner of a sign. The hand is empty.
+Arm on the RIGHT side of the picture: raised high in celebration, elbow bent, loose closed fist a little above the top of her head.
+Leave clear empty background between her head and the left edge, above the lower hand.
+Both hands and all her hair are fully inside the picture with space around them. Correct anatomy, five fingers on each hand.
+Bright, soft, even studio light from the front, 85mm lens, everything sharp.
+Background: perfectly flat plain green, #00B140, no shadow, no gradient, no green light on her.
+No sign, no board, no text, no props, no jewellery, no logo, no watermark. Square picture, photorealistic, highest detail.
 ```
-
-The green background is on purpose: it lets the person be cut out cleanly and stand in front of the white board.
 
 ## Check before choosing
 

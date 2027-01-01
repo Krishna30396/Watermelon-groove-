@@ -2,25 +2,25 @@
  {
   "id": "treatments",
   "goes": "treatments",
-  "name": "What’s going on?",
+  "name": "Treatments",
   "cards": [
    {
     "name": "Crowns",
-    "text": "A new outside for a tooth that is cracked or worn.",
+    "text": "Restores a cracked or worn tooth.",
     "href": "crowns.html",
     "pic": "crowns",
     "color": "#C1A190"
    },
    {
     "name": "Clear aligners",
-    "text": "Move teeth a little at a time.",
+    "text": "Straighter teeth, step by step.",
     "href": "aligners.html",
     "pic": "aligners",
     "color": "#9DB1B7"
    },
    {
     "name": "Night guards",
-    "text": "For people who grind in their sleep.",
+    "text": "Protection while you sleep.",
     "href": "night-guards.html",
     "pic": "guards",
     "color": "#192443",
@@ -28,7 +28,7 @@
    },
    {
     "name": "Cleanings",
-    "text": "The visit that keeps the others short.",
+    "text": "A careful clean and a full check.",
     "href": "cleanings.html",
     "pic": "cleanings",
     "color": "#CEB083"
@@ -66,30 +66,30 @@
   "name": "Your visit",
   "cards": [
    {
-    "name": "We look",
-    "text": "At your pace. X‑rays only when there is a reason to take them.",
+    "name": "Your exam",
+    "text": "X‑rays only when there is a reason.",
     "href": "#visit",
     "pic": "look",
     "color": "#B2B7B8"
    },
    {
-    "name": "We show you",
-    "text": "We scan your teeth with a small camera, then show you the picture.",
+    "name": "Your scan",
+    "text": "We take you through what it shows.",
     "href": "#visit",
     "pic": "show",
     "color": "#072A30",
     "ink": "#FBF6EE"
    },
    {
-    "name": "You decide",
-    "text": "We explain any treatment, and its cost. You can go home and think about it.",
+    "name": "Your choice",
+    "text": "Costs explained first. You decide.",
     "href": "#visit",
     "pic": "decide",
     "color": "#C6A18A"
    },
    {
-    "name": "You can say stop",
-    "text": "Before we begin, we agree how you’ll tell us to stop.",
+    "name": "Your comfort",
+    "text": "One signal from you, and we stop.",
     "href": "#visit",
     "pic": "stop",
     "color": "#CCBDAA"
@@ -99,19 +99,19 @@
    "name": "What brings you in?",
    "links": [
     [
-     "It hurts",
+     "Something hurts",
      "emergencies.html"
     ],
     [
-     "It’s been years",
+     "It has been a while",
      "cleanings.html"
     ],
     [
-     "I don’t like how it looks",
+     "I’d like straighter teeth",
      "aligners.html"
     ],
     [
-     "Just a checkup",
+     "A routine checkup",
      "cleanings.html"
     ]
    ]
@@ -120,18 +120,18 @@
  {
   "id": "price",
   "goes": "price",
-  "name": "Cost",
+  "name": "Fees",
   "cards": [
    {
     "name": "First visit",
-    "text": "An exam, X‑rays if you need them, a 3D scan and a cleaning. See the price and full terms.",
+    "text": "What is included, with full terms.",
     "href": "#price",
     "pic": "firstvisit",
     "color": "#CEB99C"
    },
    {
-    "name": "Before you pay",
-    "text": "We look first. Then we explain what you need, and its cost.",
+    "name": "Your plan",
+    "text": "What you need, and its cost.",
     "href": "#price",
     "pic": "before",
     "color": "#A1B1B5"
@@ -141,18 +141,18 @@
     "href": "#price",
     "pic": "insurance",
     "color": "#C8B5A9",
-    "text": "We explain any treatment, and its cost, before any charge."
+    "text": "Your cost, before any charge."
    },
    {
     "name": "Membership",
     "href": "#price",
     "pic": "membership",
     "color": "#C9A995",
-    "text": "Call us to ask."
+    "text": "Please call to ask."
    }
   ],
   "aside": {
-   "name": "Costs by treatment",
+   "name": "Fees by treatment",
    "links": [
     [
      "Crowns",
@@ -180,42 +180,42 @@
  {
   "id": "doctors",
   "goes": "doctors",
-  "name": "Who we are",
+  "name": "Our dentists",
   "cards": [
    {
     "name": "Dr. Roy",
-    "text": "Jude Roy, BDS, DDS, General Dentistry. Speaks English and Tamil.",
+    "text": "Jude Roy, BDS, DDS<br>General Dentistry",
     "href": "#doctors",
     "color": "#FFFFFF",
     "photo": "../img/jude.jpg"
    },
    {
     "name": "Dr. Battikha",
-    "text": "Karmen Battikha, DDS, General Dentistry. Speaks English and Arabic.",
+    "text": "Karmen Battikha, DDS<br>General Dentistry",
     "href": "#doctors",
     "color": "#FFFFFF",
     "photo": "../img/karmen.jpg"
    },
    {
-    "name": "Three languages",
-    "text": "You can talk to us in English, Tamil or Arabic.",
+    "name": "3 languages",
+    "text": "English, Tamil or Arabic.",
     "href": "#doctors",
     "pic": "languages",
     "color": "#CBB495"
    },
    {
-    "name": "Two of us",
-    "text": "We’re also married to each other.",
+    "name": "Side by side",
+    "text": "Married to each other, too.",
     "href": "#doctors",
     "pic": "married",
     "color": "#B19EA7"
    }
   ],
   "aside": {
-   "name": "Say hello",
+   "name": "Get to know us",
    "links": [
     [
-     "Meet the doctors",
+     "Meet the dentists",
      "#doctors"
     ],
     [
@@ -246,7 +246,7 @@
     "href": "#when",
     "pic": "weekdays",
     "color": "#C7BAAF",
-    "text": "Call us to ask."
+    "text": "Please call to ask."
    },
    {
     "name": "Opening day",
@@ -257,14 +257,14 @@
    },
    {
     "name": "Find us",
-    "text": "7215 New Territory Blvd, Suite 200. Sugar Land, TX&nbsp;77479.",
+    "text": "7215 New Territory Blvd, Sugar&nbsp;Land.",
     "href": "https://www.google.com/maps/search/?api=1&amp;query=7215+New+Territory+Blvd+Suite+200+Sugar+Land+TX+77479",
     "pic": "findus",
     "color": "#92A9A7"
    }
   ],
   "aside": {
-   "name": "Which day?",
+   "name": "Plan your visit",
    "links": [
     [
      "Pick Saturday or Sunday",

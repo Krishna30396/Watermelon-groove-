@@ -2,99 +2,99 @@
  {
   "page": "/treatments/crowns",
   "name": "Crowns",
-  "short": "A new outside for a tooth that is cracked or worn.",
-  "headline": "A new outside for a tired tooth.",
-  "intro": "A crown is a cap, shaped like your tooth, that fits over what is left of it and takes the load when you bite.",
+  "short": "Restores a tooth that is cracked or worn.",
+  "headline": "A tired tooth, restored.",
+  "intro": "A crown is a cap, shaped like your own tooth, that fits over what remains and takes the load when you bite.",
   "stepsTitle": "How it goes",
   "steps": [
-   "We scan the tooth with a small camera.",
-   "Your dentist draws the crown on screen, against your own bite.",
+   "We begin by scanning the tooth with a small camera.",
+   "Your dentist designs the crown on screen, around your own bite.",
    "It is shaped from one solid block of dental ceramic.",
-   "We check the edge all the way round before it is fixed in place."
+   "We check the edge all the way around before the crown is fixed in place."
   ],
   "whyTitle": "Why you might need it",
-  "why": "You may need one when a tooth has cracked, when a filling has grown bigger than the tooth around it, or after a root canal.",
-  "ifItWaits": "A crack can go quiet for months and still be getting deeper. Sooner usually means more of your own tooth stays. We will show you a picture and tell you honestly if it can wait.",
+  "why": "A crown may be right for you when a tooth has cracked, when a filling has outgrown the tooth around it, or after a root canal.",
+  "ifItWaits": "A crack can go quiet for months and still be getting deeper. Sooner usually means more of your own tooth stays. We will show you a picture, and tell you honestly if it can wait.",
   "visits_TO_CONFIRM": "One or two",
   "questions": [
    {
     "q": "Will I feel it?",
-    "a": "The tooth is numbed first. Afterwards it can be tender for a few days. If it is more than that, call us."
+    "a": "We numb the tooth first. It can be tender for a few days afterward. If it is more than that, please call us."
    },
    {
-    "q": "How long does it last?",
-    "a": "It depends on your bite, your cleaning and whether you grind. We will talk about your own case."
+    "q": "How long will it last?",
+    "a": "That depends on your bite, your cleaning at home and whether you grind. We will talk through your own case."
    },
    {
-    "q": "Will it match?",
+    "q": "Will it match my other teeth?",
     "a": "We match the shade to the teeth beside it before the crown is made."
    }
   ],
   "file": "crowns",
   "added": {
-   "tooth": "The root and the middle of your tooth stay. First we numb it. Then your dentist shapes the outside, so the crown has room to fit.",
-   "tooth2": "That part cannot be undone, so we talk it through with you first. You still brush and floss the tooth, because it can still get a cavity.",
-   "say": "“Hi, I’m a new patient. I think I need a crown. Can I book a visit?”"
+   "tooth": "The root and the middle of your tooth stay in place. We numb the tooth first, then your dentist shapes the outside so the crown has room to fit.",
+   "tooth2": "Shaping cannot be undone, so we talk it through with you first. You will still brush and floss the tooth, because it can still get a cavity.",
+   "say": "“Hello, I’m a new patient. I may need a crown, and I’d like to book a visit.”"
   }
  },
  {
   "page": "/treatments/aligners",
   "name": "Clear aligners",
-  "short": "Move teeth a little at a time.",
+  "short": "Clear trays that guide your teeth, a little at a time.",
   "headline": "Straighter, a little at a time.",
-  "intro": "A set of thin, clear trays, each slightly different from the last. You wear them, they nudge, you change to the next.",
+  "intro": "A series of thin, clear trays, each slightly different from the last. Wear one set, let it guide your teeth, then move on to the next.",
   "stepsTitle": "How it goes",
   "steps": [
-   "We scan your teeth in 3D.",
+   "We begin with a 3D scan of your teeth.",
    "Your dentist plans the movement and shows you the expected end point.",
    "You wear each set as directed, usually taking them out only to eat and brush.",
    "We check in along the way, and finish with a retainer."
   ],
   "whyTitle": "Why you might need it",
-  "why": "For crowding, gaps, or teeth that have drifted since you stopped wearing a retainer.",
-  "ifItWaits": "Often, nothing urgent. Crowded teeth are harder to clean, so we will tell you if that is starting to cause trouble.",
+  "why": "Aligners may be right for crowding, gaps, or teeth that have drifted since you stopped wearing a retainer.",
+  "ifItWaits": "Often, there is no urgency. Crowded teeth are harder to clean, so we will tell you if that is starting to cause trouble.",
   "visits_TO_CONFIRM": "A check every few weeks",
   "questions": [
    {
-    "q": "Can everyone have them?",
-    "a": "No. Some bites need braces or a specialist. If yours does, we will say so."
+    "q": "Are aligners right for everyone?",
+    "a": "No. Some bites need braces or a specialist. If yours does, we will tell you."
    },
    {
-    "q": "Do I need a retainer after?",
+    "q": "Will I need a retainer afterward?",
     "a": "Yes. Teeth tend to move back without one."
    },
    {
     "q": "Can I drink coffee with them in?",
-    "a": "Take them out first. Heat can warp them and coffee stains them."
+    "a": "Please take them out first. Heat can warp them, and coffee stains them."
    }
   ],
   "file": "aligners",
   "added": {
-   "day": "In most of the day and all night. Out to eat, and for any drink but water.",
-   "feel": "You may feel pressure when you start a new set. It usually eases in a few days. If you feel sharp pain, or a tray does not fit, call us.",
+   "day": "Worn most of the day and all night. Taken out to eat, and for any drink but water.",
+   "feel": "You may feel pressure when you start a new set. It usually eases in a few days. If you feel sharp pain, or a tray does not fit, please call us.",
    "drawing": "A drawing of how teeth move. Not a patient, and not a promise.",
-   "say": "“Hi, I’m a new patient. My teeth have moved. Can I book a visit?”"
+   "say": "“Hello, I’m a new patient. My teeth have moved, and I’d like to book a visit.”"
   }
  },
  {
   "page": "/treatments/night-guards",
   "name": "Night guards",
-  "short": "For people who grind in their sleep.",
+  "short": "Protection for teeth that grind at night.",
   "headline": "Quieter nights for your teeth.",
-  "intro": "A smooth guard, made to your own bite, that sits between your teeth while you sleep.",
+  "intro": "A smooth guard, made to your own bite, that rests between your teeth while you sleep.",
   "stepsTitle": "How it goes",
   "steps": [
-   "We scan your teeth.",
-   "The guard is made to fit your bite.",
-   "You try it in and we adjust it until it feels even."
+   "We begin with a scan of your teeth.",
+   "Your guard is made to fit your bite.",
+   "You try it in, and we adjust it until it feels even."
   ],
   "whyTitle": "Why you might need it",
-  "why": "For worn or chipped edges, a sore jaw in the morning, or a partner who can hear you grinding.",
-  "ifItWaits": "Tooth worn away does not grow back. A guard does not stop you grinding. It takes the wear so your teeth do not.",
+  "why": "A guard may be right for you if you notice worn or chipped edges, a sore jaw in the morning, or a partner who can hear you grinding.",
+  "ifItWaits": "Tooth worn away does not grow back. A guard does not stop you grinding. It takes the wear, so your teeth do not.",
   "visits_TO_CONFIRM": "Two short ones",
   "questions": [
    {
-    "q": "Is it like one from the drugstore?",
+    "q": "How is it different from one at the drugstore?",
     "a": "The idea is the same. Ours is made from a scan of your teeth, so the fit is your own."
    },
    {
@@ -102,61 +102,61 @@
     "a": "Most people need a few nights to get used to one."
    },
    {
-    "q": "How do I clean it?",
-    "a": "Cool water and a soft brush. Bring it to your check-ups."
+    "q": "How do I care for it?",
+    "a": "Cool water and a soft brush. Please bring it to your checkups."
    }
   ],
   "file": "night-guards",
   "added": {
-   "signs": "Most people who grind in their sleep do not know it. These signs can have other causes too, so we take a look first.",
+   "signs": "Most people who grind in their sleep do not know it. These signs can have other causes too, so we look first.",
    "snore": "Some people who grind also have a sleep problem called sleep apnea. A night guard does not treat it. If you snore, stop breathing in your sleep or wake up very tired, you may need to see a doctor about your sleep first.",
    "drawing": "Dotted line: the tooth before grinding. A drawing, not a promise.",
-   "say": "“Hi, I’m a new patient. I grind my teeth at night. Can I book a visit?”"
+   "say": "“Hello, I’m a new patient. I grind my teeth at night, and I’d like to book a visit.”"
   }
  },
  {
   "page": "/treatments/cleanings",
   "name": "Cleanings and check-ups",
-  "short": "The visit that keeps the others short.",
-  "headline": "The visit that keeps the others short.",
-  "intro": "We clean what a toothbrush can’t reach, look at everything, and tell you what we see.",
+  "short": "A careful cleaning and a full check.",
+  "headline": "Good care starts early.",
+  "intro": "We clean what a toothbrush can’t reach, look at everything, and share what we see.",
   "stepsTitle": "How it goes",
   "steps": [
-   "We ask what has changed since last time.",
-   "X-rays only when there is a reason to take them.",
-   "A cleaning, at your pace.",
+   "We begin by asking what has changed since your last visit.",
+   "X-rays, only when there is a reason to take them.",
+   "A careful cleaning, at your pace.",
    "Your dentist checks your teeth, gums, bite and the soft parts of your mouth."
   ],
   "whyTitle": "Why you might need it",
-  "why": "Small problems rarely hurt. This is how they get found.",
-  "ifItWaits": "Tartar can’t be brushed away once it has set. If gums stay inflamed, they can start to pull back from the teeth, and that needs a different, deeper cleaning.",
+  "why": "Small problems rarely hurt. A regular visit is how they are found.",
+  "ifItWaits": "Tartar can’t be brushed away once it has set. If gums stay inflamed, they can start to pull back from the teeth, and that calls for a different, deeper cleaning.",
   "visits_TO_CONFIRM": "One",
   "questions": [
    {
-    "q": "How often?",
-    "a": "It depends on your mouth. For many people it is twice a year. We will suggest a gap that suits you."
+    "q": "How often should I come in?",
+    "a": "It depends on your mouth. For many people it is twice a year. We will suggest a schedule that suits you."
    },
    {
-    "q": "What if I haven’t been in years?",
-    "a": "Then we start where you are. Nobody will tell you off."
+    "q": "What if it has been years?",
+    "a": "You are welcome here, without judgment. We start where you are."
    },
    {
     "q": "Is a deep cleaning the same thing?",
-    "a": "No. That treats gum disease and is priced separately. We would explain why before doing it."
+    "a": "No. That treats gum disease and is priced separately. We explain why before we begin."
    }
   ],
   "file": "cleanings",
   "added": {
    "bleed": "Do your gums bleed? That is a good reason to come in. Early gum trouble can often be turned around.",
-   "while": "You can say “I’m nervous” or “I’m embarrassed” when you call. Tell us if you want to stop at any time.",
+   "while": "If you feel nervous or embarrassed, you are welcome to say so when you call. And if you want to stop at any time, tell us.",
    "drawing": "The drawing shows the gap a toothbrush can’t reach.",
-   "say": "“Hi, I’m a new patient. I’d like a cleaning. Can I book a visit?”"
+   "say": "“Hello, I’m a new patient. I’d like to book a cleaning.”"
   }
  },
  {
   "page": "/treatments/emergencies",
   "name": "Emergencies",
-  "short": "Something hurts, broke or fell out.",
+  "short": "Clear steps when something hurts, breaks or falls out.",
   "headline": "Call us. Then do this.",
   "intro": "Call 281-71-MELON (281-716-3566). If you have trouble breathing or swallowing, or swelling that is spreading, call 911 or go to an emergency room.",
   "stepsTitle": "What to do first",

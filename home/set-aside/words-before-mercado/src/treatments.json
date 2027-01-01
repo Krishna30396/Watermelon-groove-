@@ -1,0 +1,218 @@
+[
+ {
+  "page": "/treatments/crowns",
+  "name": "Crowns",
+  "short": "A new outside for a tooth that is cracked or worn.",
+  "headline": "A new outside for a tired tooth.",
+  "intro": "A crown is a cap, shaped like your tooth, that fits over what is left of it and takes the load when you bite.",
+  "stepsTitle": "How it goes",
+  "steps": [
+   "We scan the tooth with a small camera.",
+   "Your dentist draws the crown on screen, against your own bite.",
+   "It is shaped from one solid block of dental ceramic.",
+   "We check the edge all the way round before it is fixed in place."
+  ],
+  "whyTitle": "Why you might need it",
+  "why": "You may need one when a tooth has cracked, when a filling has grown bigger than the tooth around it, or after a root canal.",
+  "ifItWaits": "A crack can go quiet for months and still be getting deeper. Sooner usually means more of your own tooth stays. We will show you a picture and tell you honestly if it can wait.",
+  "visits_TO_CONFIRM": "One or two",
+  "questions": [
+   {
+    "q": "Will I feel it?",
+    "a": "The tooth is numbed first. Afterwards it can be tender for a few days. If it is more than that, call us."
+   },
+   {
+    "q": "How long does it last?",
+    "a": "It depends on your bite, your cleaning and whether you grind. We will talk about your own case."
+   },
+   {
+    "q": "Will it match?",
+    "a": "We match the shade to the teeth beside it before the crown is made."
+   }
+  ],
+  "file": "crowns",
+  "added": {
+   "tooth": "The root and the middle of your tooth stay. First we numb it. Then your dentist shapes the outside, so the crown has room to fit.",
+   "tooth2": "That part cannot be undone, so we talk it through with you first. You still brush and floss the tooth, because it can still get a cavity.",
+   "say": "“Hi, I’m a new patient. I think I need a crown. Can I book a visit?”"
+  }
+ },
+ {
+  "page": "/treatments/aligners",
+  "name": "Clear aligners",
+  "short": "Move teeth a little at a time.",
+  "headline": "Straighter, a little at a time.",
+  "intro": "A set of thin, clear trays, each slightly different from the last. You wear them, they nudge, you change to the next.",
+  "stepsTitle": "How it goes",
+  "steps": [
+   "We scan your teeth in 3D.",
+   "Your dentist plans the movement and shows you the expected end point.",
+   "You wear each set as directed, usually taking them out only to eat and brush.",
+   "We check in along the way, and finish with a retainer."
+  ],
+  "whyTitle": "Why you might need it",
+  "why": "For crowding, gaps, or teeth that have drifted since you stopped wearing a retainer.",
+  "ifItWaits": "Often, nothing urgent. Crowded teeth are harder to clean, so we will tell you if that is starting to cause trouble.",
+  "visits_TO_CONFIRM": "A check every few weeks",
+  "questions": [
+   {
+    "q": "Can everyone have them?",
+    "a": "No. Some bites need braces or a specialist. If yours does, we will say so."
+   },
+   {
+    "q": "Do I need a retainer after?",
+    "a": "Yes. Teeth tend to move back without one."
+   },
+   {
+    "q": "Can I drink coffee with them in?",
+    "a": "Take them out first. Heat can warp them and coffee stains them."
+   }
+  ],
+  "file": "aligners",
+  "added": {
+   "day": "In most of the day and all night. Out to eat, and for any drink but water.",
+   "feel": "You may feel pressure when you start a new set. It usually eases in a few days. If you feel sharp pain, or a tray does not fit, call us.",
+   "drawing": "A drawing of how teeth move. Not a patient, and not a promise.",
+   "say": "“Hi, I’m a new patient. My teeth have moved. Can I book a visit?”"
+  }
+ },
+ {
+  "page": "/treatments/night-guards",
+  "name": "Night guards",
+  "short": "For people who grind in their sleep.",
+  "headline": "Quieter nights for your teeth.",
+  "intro": "A smooth guard, made to your own bite, that sits between your teeth while you sleep.",
+  "stepsTitle": "How it goes",
+  "steps": [
+   "We scan your teeth.",
+   "The guard is made to fit your bite.",
+   "You try it in and we adjust it until it feels even."
+  ],
+  "whyTitle": "Why you might need it",
+  "why": "For worn or chipped edges, a sore jaw in the morning, or a partner who can hear you grinding.",
+  "ifItWaits": "Tooth worn away does not grow back. A guard does not stop you grinding. It takes the wear so your teeth do not.",
+  "visits_TO_CONFIRM": "Two short ones",
+  "questions": [
+   {
+    "q": "Is it like one from the drugstore?",
+    "a": "The idea is the same. Ours is made from a scan of your teeth, so the fit is your own."
+   },
+   {
+    "q": "Will I be able to sleep in it?",
+    "a": "Most people need a few nights to get used to one."
+   },
+   {
+    "q": "How do I clean it?",
+    "a": "Cool water and a soft brush. Bring it to your check-ups."
+   }
+  ],
+  "file": "night-guards",
+  "added": {
+   "signs": "Most people who grind in their sleep do not know it. These signs can have other causes too, so we take a look first.",
+   "snore": "Some people who grind also have a sleep problem called sleep apnea. A night guard does not treat it. If you snore, stop breathing in your sleep or wake up very tired, you may need to see a doctor about your sleep first.",
+   "drawing": "Dotted line: the tooth before grinding. A drawing, not a promise.",
+   "say": "“Hi, I’m a new patient. I grind my teeth at night. Can I book a visit?”"
+  }
+ },
+ {
+  "page": "/treatments/cleanings",
+  "name": "Cleanings and check-ups",
+  "short": "The visit that keeps the others short.",
+  "headline": "The visit that keeps the others short.",
+  "intro": "We clean what a toothbrush can’t reach, look at everything, and tell you what we see.",
+  "stepsTitle": "How it goes",
+  "steps": [
+   "We ask what has changed since last time.",
+   "X-rays only when there is a reason to take them.",
+   "A cleaning, at your pace.",
+   "Your dentist checks your teeth, gums, bite and the soft parts of your mouth."
+  ],
+  "whyTitle": "Why you might need it",
+  "why": "Small problems rarely hurt. This is how they get found.",
+  "ifItWaits": "Tartar can’t be brushed away once it has set. If gums stay inflamed, they can start to pull back from the teeth, and that needs a different, deeper cleaning.",
+  "visits_TO_CONFIRM": "One",
+  "questions": [
+   {
+    "q": "How often?",
+    "a": "It depends on your mouth. For many people it is twice a year. We will suggest a gap that suits you."
+   },
+   {
+    "q": "What if I haven’t been in years?",
+    "a": "Then we start where you are. Nobody will tell you off."
+   },
+   {
+    "q": "Is a deep cleaning the same thing?",
+    "a": "No. That treats gum disease and is priced separately. We would explain why before doing it."
+   }
+  ],
+  "file": "cleanings",
+  "added": {
+   "bleed": "Do your gums bleed? That is a good reason to come in. Early gum trouble can often be turned around.",
+   "while": "You can say “I’m nervous” or “I’m embarrassed” when you call. Tell us if you want to stop at any time.",
+   "drawing": "The drawing shows the gap a toothbrush can’t reach.",
+   "say": "“Hi, I’m a new patient. I’d like a cleaning. Can I book a visit?”"
+  }
+ },
+ {
+  "page": "/treatments/emergencies",
+  "name": "Emergencies",
+  "short": "Something hurts, broke or fell out.",
+  "headline": "Call us. Then do this.",
+  "intro": "Call 281-71-MELON (281-716-3566). If you have trouble breathing or swallowing, or swelling that is spreading, call 911 or go to an emergency room.",
+  "stepsTitle": "What to do first",
+  "steps": [
+   "A knocked-out adult tooth: hold it by the white part, not the root. If it is dirty, rinse it briefly in milk or clean water. Put it back in the socket if you can, or keep it in milk. Get to a dentist straight away.",
+   "A broken tooth: rinse with warm water, save the pieces, and use a cold cloth on the cheek.",
+   "A lost crown or filling: keep the crown, avoid chewing on that side, and call.",
+   "Toothache: rinse with warm salt water and floss gently around it. Don’t put aspirin on the gum."
+  ],
+  "whyTitle": "When to reach us",
+  "why": "We are open Saturday and Sunday, 8 to 3, when many offices are closed. Outside our hours, leave a message.",
+  "ifItWaits": "A knocked-out tooth can’t wait: the first half hour matters most. Pain that wakes you, or a swollen face, should be seen the same day.",
+  "visits_TO_CONFIRM": "We see you first, then plan",
+  "questions": [
+   {
+    "q": "Do I need to be a patient already?",
+    "a": "No."
+   },
+   {
+    "q": "What will it cost?",
+    "a": "We tell you the price of the exam on the phone, and of any treatment before we start."
+   },
+   {
+    "q": "It stopped hurting. Am I fine?",
+    "a": "Not always. A tooth can go quiet because the nerve has died. Have it looked at."
+   }
+  ],
+  "file": "emergencies",
+  "added": {
+   "er": [
+    "A swollen face with a fever",
+    "Swelling near your eye, tongue or neck",
+    "Trouble speaking, or a mouth that will not open properly",
+    "Bleeding that will not stop after 15 minutes of firm pressure",
+    "A hard hit to the head, a blackout or confusion",
+    "A tooth or crown you may have breathed in"
+   ],
+   "closed": "We open February 14, 2027. From then, Saturday and Sunday, 8 to 3.",
+   "statusBefore": "We are not open yet, so we can’t see you today. Call any dentist who is open now.",
+   "statusClosed": "We are closed right now. Call any dentist who is open now.",
+   "statusOpen": "We are open until 3 today. Call now and tell us what happened.",
+   "dentistOrEr": "A dentist can fix the tooth. An emergency room can help with swelling, infection, bleeding and strong pain, but it does not do fillings or crowns. If you go there, see a dentist after.",
+   "tooth": [
+    "Do this before you call.",
+    "Don’t scrub it, dry it or keep it in water.",
+    "Go even if more time has passed."
+   ],
+   "baby": "A baby tooth? Never put it back. It can hurt the adult tooth underneath. Not sure which it is? Keep it in milk and go.",
+   "drowsy": "Don’t put a tooth back if the person is drowsy or has passed out. Call 911.",
+   "broken": "Put the pieces in milk. Call a dentist today.",
+   "lost": "Don’t use super glue.",
+   "ache": "If flossing hurts, stop. Call a dentist, even if the pain stops.",
+   "back": "Face it the right way and don’t force it. Bite gently on a clean cloth.",
+   "noMilk": "No milk? Use your own spit in a cup.",
+   "say": "“Hi. Something hurts. How soon can I be seen?”",
+   "why": "We open February 14, 2027. From then, Saturday and Sunday, 8 to 3. If we’re closed or not open yet, don’t wait for a call back. For a knocked-out tooth, a swollen face or pain that wakes you, find an open dentist today. If you can’t, go to an emergency room."
+  }
+ }
+]

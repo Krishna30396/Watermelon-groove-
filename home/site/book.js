@@ -13,7 +13,7 @@ const draw = () => {
   $('days').replaceChildren(...days);
   $('times').replaceChildren(...HOURS.map((h, i) => tile(`${h12(h)}–${h12(h + 1)}${half(h + 1)}`, `${h12(h)} ${half(h)} to ${h12(h + 1)} ${half(h + 1)}`, !!day && late(day, h), h === hour, () => { hour = h; draw(); $('times').children[i].focus(); })));
   const t = hour === null ? '' : `${h12(hour)} ${half(hour)}`;
-  $('say').textContent = day && t ? `Call us and ask for ${long(day)}, at ${t}.` : day ? `${long(day)}. Now pick a time.` : t ? `${t}. Now pick a day.` : 'Pick a day and a time, then call us.';
+  $('say').textContent = day && t ? `Call to request ${long(day)}, at ${t}.` : day ? `${long(day)}. Now choose a time.` : t ? `${t}. Now choose a day.` : 'Choose a day and a time, then call to confirm.';
   document.querySelector('.done').classList.toggle('ready', !!day && !!t);
 };
 $('prev').onclick = () => { step--; draw(); }; $('next').onclick = () => { step++; draw(); };

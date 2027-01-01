@@ -71,7 +71,10 @@ const show = id => { // id: a panel, '' for the phone menu with all of them, or 
 const later = (id, ms) => { clearTimeout(wait); wait = setTimeout(() => { if (id !== null) hovered = Date.now(); show(id); }, ms); };
 for (const b of openers) { b.addEventListener('click', () => { if (Date.now() - hovered > 600 || at !== b.dataset.sheet) show(at === b.dataset.sheet ? null : b.dataset.sheet); });
   if (b.dataset.sheet) { b.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') later(b.dataset.sheet, at === null ? 120 : 90); }); b.addEventListener('pointerleave', () => clearTimeout(wait)); } }
-const veil = document.querySelector('.veil'); veil.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') later(null, 260); }); veil.addEventListener('pointerleave', () => clearTimeout(wait)); veil.addEventListener('click', () => show(null));
+const veil = document.querySelector('.veil'); let leaving = false; const stay = () => { if (leaving) clearTimeout(wait); leaving = false; };
+// While the sheet is still unrolling, a quick mouse can be on the veil inside the sheet's final area: that is not leaving
+const drift = e => { if (e.pointerType !== 'mouse') return; const r = sheet.getBoundingClientRect(); if (e.clientX >= r.left && e.clientX <= r.right && e.clientY <= r.bottom) stay(); else if (!leaving) { leaving = true; later(null, 260); } };
+veil.addEventListener('pointerenter', e => { leaving = false; drift(e); }); veil.addEventListener('pointermove', drift); veil.addEventListener('pointerleave', stay); veil.addEventListener('click', () => show(null));
 // On a phone the panels are a list: one opens at a time
 const fold = all('.phone button'); for (const b of fold) b.addEventListener('click', () => { const on = b.getAttribute('aria-expanded') !== 'true'; fold.forEach(x => { x.setAttribute('aria-expanded', on && x === b); x.closest('.panel').classList.toggle('unfold', on && x === b); }); });
 fold[0].click(); // the first one starts open

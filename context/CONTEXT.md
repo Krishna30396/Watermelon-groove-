@@ -133,3 +133,13 @@ Anything not listed as confirmed is shown on the page as "to be confirmed", neve
 - The pink page is now the main home page: `index.html` (built from `src/smile.html`, `care.html`, `rest.html`). The fruit home page moved to `home-fruit.html`. `smile.html` only forwards to `index.html`. `pack-preview.mjs` packs index, book and the five treatment pages.
 - Header Book button: white with a green circle on the pink, green with a white circle on the white bar. The "Book a visit" button under the treatments is pink `#C7325F` (white text needs this deeper pink to be readable).
 - Header Book on the treatment pages opens `book.html`, except on emergencies, where it stays on the page.
+- Header menus (user's rule): big one-line titles, small text of two lines at most on every screen from 360px up. Right-side links have no underline; hovering or pressing shows a grey rounded container.
+- Menu cards are light grey `#F2F1F1` with black words; pink fades in on hover, focus and press (user's Rivian reference). Only the two dentists' cards stay rose and green.
+
+### January 1, 2027
+- $99 section: list, lines and "for your first visit" are white; the small legal terms stay dark so they can be read.
+- Hero headline is bigger (118u, still two lines). Next: a girl in a pink dress holding the "Feb 14" board, bottom left, as in the reference. Sri Krishna supplies the picture; the description is in `home/tools/hero-pictures.md`. If she is computer-made, Vignesh must approve.
+- WORDING (user's choice): calm, polished tone like mercadodentalstudio.com. Graceful full sentences, short confident headings, "Book your visit" everywhere, no jokes, no pressure. Their sentences are not copied, and no superiority claims ("best", "exceptional") or facts we don't have.
+- All words on the home, booking and treatment pages and menus were rewritten this way. Unchanged on purpose: the headline, the full $99 terms, and the emergency first-aid, 911 and ER words. Menu names: Treatments, Your visit, Fees, Our dentists, Hours.
+- Old words: `home/set-aside/words-before-mercado`. The handoff says not to rewrite given copy, so Vignesh must approve the new words.
+- Cards in "What Brings You In?" will get background pictures in the card colours, supplied by Sri Krishna. Brief: `home/tools/card-backgrounds.md`.
