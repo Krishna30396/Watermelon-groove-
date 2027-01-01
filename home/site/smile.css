@@ -3,8 +3,8 @@
 .smile{--px:4.25%;position:relative;margin-bottom:-1px;height:100svh;min-height:560px;background:linear-gradient(var(--rose) 68%,#E4698AF0 74%,#E4698ABF 80%,#E4698A7A 87%,#E4698A38 93%,#E4698A10 98%,#E4698A00),var(--glow);font-family:var(--hero);color:#fff}
 /* No box: the pink is the page itself, and it melts into the next section's colour */
 .card1{position:relative;height:100%;overflow:hidden;isolation:isolate}
-.smile h1{position:absolute;z-index:2;left:var(--px);top:calc(118*var(--u));margin-left:calc(-6*var(--u));font:400 calc(118*var(--u))/.907 var(--hero);letter-spacing:-.045em;color:#fff;text-wrap:nowrap}
-.smile .small{position:absolute;z-index:2;left:var(--px);top:calc(362*var(--u));width:max(330px,calc(290*var(--u)));margin:0;font-weight:500;font-size:max(18px,calc(15*var(--u)));line-height:1.35;letter-spacing:-.01em;color:#fff;text-wrap:balance}
+.smile h1{position:absolute;z-index:2;left:var(--px);top:calc(134*var(--u));margin-left:calc(-6*var(--u));font:400 calc(118*var(--u))/.907 var(--hero);letter-spacing:-.045em;color:#fff;text-wrap:nowrap}
+.smile .small{position:absolute;z-index:2;left:var(--px);top:calc(374*var(--u));width:max(296px,calc(262*var(--u)));margin:0;font-weight:400;font-size:max(16px,calc(13.500*var(--u)));line-height:1.35;letter-spacing:-.01em;color:#fff;text-wrap:balance}
 /* The tooth: a square picture, its middle where the reference has it, standing on the bottom edge */
 .tooth1{position:absolute;z-index:1;left:73.5%;bottom:0;width:calc(612*var(--u));height:calc(612*var(--u));transform:translateX(-50%)}.tooth1>*{width:100%;height:100%;display:block;-webkit-mask:linear-gradient(#000 84%,transparent 99%);mask:linear-gradient(#000 84%,transparent 99%)}
 .cheer{position:absolute;z-index:3;left:calc(var(--px) + 46*var(--u));bottom:0;width:calc(270*var(--u));height:calc(270*var(--u))}.cheer>:is(img,.stand){position:absolute;left:0;bottom:0;width:100%;height:100%;display:block}
@@ -27,9 +27,9 @@
 /* The logo's white tile is always there; on the white bar it simply blends in */
 :root:has(.smile) .top .logo::before{content:'';position:absolute;z-index:-1;inset:-6px -14px;border-radius:20px;background:#fff}
 @media(max-width:800px),(max-aspect-ratio:1/1){:root:has(.smile){--u:.256vw;--edge:8px}
- .smile{height:auto;min-height:100svh}.card1{height:auto;min-height:100svh;padding:120px 20px 0;display:flex;flex-direction:column}
+ .smile{height:auto;min-height:100svh}.card1{height:auto;min-height:100svh;padding:134px 20px 0;display:flex;flex-direction:column}
  .smile :is(h1,.small,.tooth1){position:relative;left:auto;top:auto}.smile h1{margin-left:-3px;font-size:calc(80*var(--u))}
- .smile .small{width:auto;max-width:none;font-size:18px;margin-top:20px}.tooth1{align-self:center;width:calc(392*var(--u));height:calc(392*var(--u));margin:auto -20px 0;transform:none}.tooth1::after{content:none}
+ .smile .small{width:auto;max-width:30ch;font-size:16px;margin-top:20px}.tooth1{align-self:center;width:calc(392*var(--u));height:calc(392*var(--u));margin:auto -20px 0;transform:none}.tooth1::after{content:none}
  .cheer{left:calc(40*var(--u));width:calc(205*var(--u));height:calc(205*var(--u))}.sign{left:calc(-32*var(--u));bottom:calc(32*var(--u));width:calc(94*var(--u));height:calc(90*var(--u));font-size:max(12px,calc(12*var(--u)))}.sign b{font-size:calc(24*var(--u))}.round{left:auto;right:28px;transform:none;width:calc(120*var(--u));height:calc(120*var(--u))}
  :root:has(.smile) .top{padding-inline:20px 12px}:root:has(.smile) .top .logo::before{inset:-6px -12px}}
 @media(forced-colors:active){.round,.sign{border:1px solid}}
