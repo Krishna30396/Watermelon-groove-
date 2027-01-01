@@ -86,3 +86,18 @@ matchMedia('(max-width:1000px)').addEventListener('change', () => show(null)); a
 const status = document.querySelector('[data-status]');
 if (status) { const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit', weekday: 'short', hour: '2-digit', hourCycle: 'h23' }).formatToParts(new Date()).map(x => [x.type, x.value]));
   const before = `${p.year}-${p.month}-${p.day}` < '2027-02-14', open = /Sat|Sun/.test(p.weekday) && +p.hour >= 8 && +p.hour < 15; status.textContent = before ? status.dataset.before : open ? status.dataset.open : status.dataset.closed; status.closest('.urgent').dataset.now = before ? 'before' : open ? 'open' : 'closed'; }
+
+// Book: the button's arrow circle grows until the whole screen is white, then the white booking page opens. Ctrl-click, new tabs and reduced motion open it plainly
+if (document.querySelector('.rosy') && !matchMedia('(prefers-reduced-motion:reduce)').matches) { let grow = null;
+  const hint = document.createElement('link'); hint.rel = 'prefetch'; hint.href = 'book.html'; document.head.append(hint);
+  addEventListener('click', e => { const a = e.target.closest?.('a[href="book.html"]'); if (!a || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return; e.preventDefault(); if (grow) return;
+    const i = a.querySelector('i'), r = (i || a).getBoundingClientRect(), pill = a.matches('.top .btn'), size = pill ? 28 : i ? r.width : Math.min(r.width, r.height, 44), x = pill ? r.right - 8 - size / 2 : r.left + r.width / 2, y = r.top + r.height / 2;
+    const full = 2 * Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y)) + 8, clear = pill && a.closest('.clear:not(.open)');
+    grow = document.createElement('div'); grow.setAttribute('aria-hidden', 'true'); grow.style.cssText = 'position:fixed;inset:0;z-index:9999;overflow:hidden';
+    grow.innerHTML = `<div style="position:absolute;left:${x - full / 2}px;top:${y - full / 2}px;width:${full}px;height:${full}px;border-radius:50%;background:#fff;will-change:transform"></div><svg viewBox="0 0 28 28" style="position:absolute;left:${x - size / 2}px;top:${y - size / 2}px;width:${size}px;height:${size}px;fill:none;stroke:${clear ? '#fff' : '#3B7A4A'};stroke-width:1.7"><path d="M10 18l8-8M11 10h7v7"/></svg>`;
+    document.body.append(grow); const [disc, arrow] = grow.children, ease = 'cubic-bezier(.7,0,.2,1)';
+    arrow.animate([{ transform: 'none', opacity: 1, stroke: clear ? '#fff' : '#3B7A4A' }, { transform: 'scale(5)', opacity: 0, stroke: '#3B7A4A' }], { duration: 480, easing: 'cubic-bezier(.5,0,.3,1)', fill: 'forwards' });
+    if (clear) disc.animate([{ background: '#3B7A4A' }, { background: '#fff' }], { duration: 260, easing: 'ease-in', fill: 'forwards' });
+    disc.animate([{ transform: `scale(${size / full})` }, { transform: 'scale(1)' }], { duration: 720, easing: ease, fill: 'forwards' });
+    setTimeout(() => { location.href = a.href; }, 720); });
+  addEventListener('pageshow', () => { grow?.remove(); grow = null; }); } // coming back with the Back button

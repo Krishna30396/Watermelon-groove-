@@ -3,42 +3,30 @@
 .smile{--px:4.25%;position:relative;margin-bottom:-1px;height:100svh;min-height:560px;background:linear-gradient(var(--rose) 68%,#E4698AF0 74%,#E4698ABF 80%,#E4698A7A 87%,#E4698A38 93%,#E4698A10 98%,#E4698A00),var(--glow);font-family:var(--hero);color:#fff}
 /* No box: the pink is the page itself, and it melts into the next section's colour */
 .card1{position:relative;height:100%;overflow:hidden;isolation:isolate}
-.smile h1{position:absolute;z-index:2;left:var(--px);top:calc(134*var(--u));margin-left:calc(-6*var(--u));font:400 calc(118*var(--u))/.907 var(--hero);letter-spacing:-.045em;color:#fff;text-wrap:nowrap}
-.smile .small{position:absolute;z-index:2;left:var(--px);top:calc(374*var(--u));width:max(296px,calc(262*var(--u)));margin:0;font-weight:400;font-size:max(16px,calc(13.500*var(--u)));line-height:1.35;letter-spacing:-.01em;color:#fff;text-wrap:balance}
+.smile h1{position:absolute;z-index:2;left:var(--px);top:calc(150*var(--u));margin-left:calc(-6*var(--u));font:400 calc(118*var(--u))/.907 var(--hero);letter-spacing:-.045em;color:#fff;text-wrap:nowrap}
+.smile .small{position:absolute;z-index:2;left:var(--px);top:calc(394*var(--u));white-space:nowrap;margin:0;font-weight:400;font-size:max(16px,calc(13.500*var(--u)));line-height:1.35;letter-spacing:-.01em;color:#fff;text-wrap:balance}
 /* The tooth: a square picture, its middle where the reference has it, standing on the bottom edge */
 .tooth1{position:absolute;z-index:1;left:73.5%;bottom:0;width:calc(612*var(--u));height:calc(612*var(--u));transform:translateX(-50%)}.tooth1>*{width:100%;height:100%;display:block;-webkit-mask:linear-gradient(#000 84%,transparent 99%);mask:linear-gradient(#000 84%,transparent 99%)}
-.cheer{position:absolute;z-index:3;left:calc(var(--px) + 46*var(--u));bottom:0;width:calc(270*var(--u));height:calc(270*var(--u))}.cheer>:is(img,.stand){position:absolute;left:0;bottom:0;width:100%;height:100%;display:block}
+.cheer{position:absolute;z-index:3;left:calc(var(--px) + 46*var(--u));bottom:0;width:calc(256*var(--u));height:calc(256*var(--u))}.cheer>:is(img,.stand){position:absolute;left:0;bottom:0;width:100%;height:100%;display:block}
 /* The board is behind her: her hand closes over its lower edge. Real text, so the date can change */
 .cheer>img{z-index:2;-webkit-mask:linear-gradient(#000 90%,transparent 99.500%);mask:linear-gradient(#000 90%,transparent 99.500%)}.sign{position:absolute;z-index:1;left:calc(-46*var(--u));bottom:calc(41*var(--u));width:calc(128*var(--u));height:calc(118*var(--u));margin:0;display:grid;align-content:center;justify-items:center;gap:calc(4*var(--u));text-align:center;color:#B3335A;font-size:calc(13*var(--u));line-height:1.15}.sign svg{position:absolute;inset:0;width:100%;height:100%;fill:#fff;z-index:-1}.sign b{font:400 calc(28*var(--u))/1 var(--hero);letter-spacing:-.04em}.sign span{max-width:7.500em}
 .stand text{font:600 15px var(--hero);fill:#fff;text-anchor:middle}
 .round{position:absolute;z-index:4;left:50%;bottom:calc(3*var(--u));width:calc(138*var(--u));height:calc(138*var(--u));transform:translateX(-50%);border-radius:50%;background:var(--green);color:#FEF7F1;transition:background-color .3s,scale .5s cubic-bezier(.2,.8,.2,1)}.round:hover{background:var(--green2);scale:1.04}.round:focus-visible{outline:3px solid var(--berry);outline-offset:4px;border-radius:50%}
 .round svg{width:100%;height:100%;display:block}.round text{font:500 11.500px var(--hero);fill:currentColor;white-space:pre}.arrow{fill:none;stroke:currentColor;stroke-width:1.700}.spin{transform-origin:69px 69px}.motion .spin{animation:spin 38s linear infinite}.round:is(:hover,:focus-visible) .spin{animation-play-state:paused}@keyframes spin{to{transform:rotate(360deg)}}
-/* The header: part of the pink picture at the top, a white bar as soon as you scroll or open a menu */
-/* One header, two colours: place, sizes and spacing are the same in both states, and every part changes over the same --turn */
-:root:has(.smile) .top{--turn:.75s cubic-bezier(.4,0,.2,1);font-family:var(--hero);inset:var(--edge) var(--edge) auto;padding-inline:4.25%;color:#111;transition:color var(--turn),background-color var(--turn),box-shadow var(--turn)}:root:has(.smile) .top.open{--turn:.25s ease-out}
-:root:has(.smile) .top>nav :is(a,button),:root:has(.smile) .menu{font-family:var(--hero);font-weight:500;letter-spacing:-.01em}
-:root:has(.smile) .top .btn{font-family:var(--hero);background:#fff;color:var(--berry);gap:10px;padding:0 8px 0 20px;transition:background-color var(--turn),color var(--turn),transform .25s cubic-bezier(.2,.8,.2,1)}:root:has(.smile) .top .btn{position:relative}:root:has(.smile) .top .btn::after{content:'';width:28px;height:28px;border-radius:50%;background:var(--green);transition:background-color var(--turn)}
-/* The arrow is its own layer, so its colour can change together with the circle's */
-:root:has(.smile) .top .btn::before{content:'';position:absolute;z-index:1;right:8px;top:calc(50% - 14px);width:28px;height:28px;background:#fff;transition:background-color var(--turn);--a:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='none' stroke='%23000' stroke-width='1.700'%3E%3Cpath d='M10 18l8-8M11 10h7v7'/%3E%3C/svg%3E");-webkit-mask:var(--a);mask:var(--a)}
-:root:has(.smile) .top:is(.stuck,.open) .btn{background:var(--green);color:#fff}:root:has(.smile) .top:is(.stuck,.open) .btn:hover{background:var(--green2)}:root:has(.smile) .top:is(.stuck,.open) .btn::after{background:#fff}:root:has(.smile) .top:is(.stuck,.open) .btn::before{background:var(--green)}
-:root:has(.smile) .top.clear:not(.open){background-color:#fff0;box-shadow:0 1px 2px #2b241c00,0 6px 24px #2b241c00;color:#fff}.top.clear:not(.open) .sheet{clip-path:inset(0 0 100% 0 round 20px)}
-/* The words take the bar's own colour: white on the pink, black on the white bar */
-:root:has(.smile) .top>nav>*,:root:has(.smile) .top .menu{color:inherit;transition:background-color .3s}
-/* The logo's white tile is always there; on the white bar it simply blends in */
-:root:has(.smile) .top .logo::before{content:'';position:absolute;z-index:-1;inset:-6px -14px;border-radius:20px;background:#fff}
 @media(max-width:800px),(max-aspect-ratio:1/1){:root:has(.smile){--u:.256vw;--edge:8px}
- .smile{height:auto;min-height:100svh}.card1{height:auto;min-height:100svh;padding:134px 20px 0;display:flex;flex-direction:column}
+ .smile{height:auto;min-height:100svh}.card1{height:auto;min-height:100svh;padding:146px 20px 0;display:flex;flex-direction:column}
  .smile :is(h1,.small,.tooth1){position:relative;left:auto;top:auto}.smile h1{margin-left:-3px;font-size:calc(80*var(--u))}
- .smile .small{width:auto;max-width:30ch;font-size:16px;margin-top:20px}.tooth1{align-self:center;width:calc(392*var(--u));height:calc(392*var(--u));margin:auto -20px 0;transform:none}.tooth1::after{content:none}
+ .smile .small{width:auto;white-space:normal;font-size:16px;margin-top:20px}.tooth1{align-self:center;width:calc(392*var(--u));height:calc(392*var(--u));margin:auto -20px 0;transform:none}.tooth1::after{content:none}
  .cheer{left:calc(40*var(--u));width:calc(205*var(--u));height:calc(205*var(--u))}.sign{left:calc(-32*var(--u));bottom:calc(32*var(--u));width:calc(94*var(--u));height:calc(90*var(--u));font-size:max(12px,calc(12*var(--u)))}.sign b{font-size:calc(24*var(--u))}.round{left:auto;right:28px;transform:none;width:calc(120*var(--u));height:calc(120*var(--u))}
- :root:has(.smile) .top{padding-inline:20px 12px}:root:has(.smile) .top .logo::before{inset:-6px -12px}}
+}
+@media(max-width:500px){.smile .small{max-width:30ch}.smile .small br{display:none}}
 @media(forced-colors:active){.round,.sign{border:1px solid}}
 
 /* The five treatments (src/care.html). Hovering or tabbing to a card widens it; the row keeps its height, so nothing below moves */
 /* Plain white from edge to edge. The page colour melts into it above and below, like the pink opening does */
 .care{--melt:clamp(70px,8vw,130px);padding:0 var(--edge);background:linear-gradient(#fff0,#fff var(--melt),#fff calc(100% - var(--melt)),#fff0),var(--glow);scroll-margin-top:0;font-family:var(--hero);color:var(--berry)}
 .sheet5{padding:clamp(100px,11vw,180px) clamp(16px,3vw,44px) clamp(110px,11vw,180px);display:flex;flex-direction:column;align-items:center;text-align:center}
-.care .over{margin:0;font-size:16px;line-height:1.3;color:#B3335A}.care h2{margin:10px 0 0;font:500 clamp(36px,4.200vw,64px)/1.04 var(--hero);letter-spacing:-.035em;color:var(--berry);text-wrap:balance}.lead5{margin:18px 0 0;font-size:18px;line-height:1.4;max-width:34ch;text-wrap:balance}
+
 .five{list-style:none;margin:clamp(36px,4vw,60px) 0 0;padding:0;width:100%;display:flex;gap:12px}
 .five li{flex:1 1 0;min-width:0;transition:flex-grow .6s cubic-bezier(.2,.8,.2,1)}
 .five a{position:relative;display:block;height:clamp(340px,29vw,480px);border-radius:16px;overflow:hidden;isolation:isolate;color:#fff;text-decoration:none;background:linear-gradient(#A82C55,#BC3A65 55%,#CB4E78)}

@@ -4,6 +4,7 @@ const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: 'Ameri
 const today = new Date(p.year, p.month - 1, p.day), first = today > OPENS ? today : OPENS, from = new Date(first.getFullYear(), first.getMonth(), 1); // the day in Sugar Land, not where the visitor is
 const same = (a, b) => a && b && a.getTime() === b.getTime(), open = d => d >= first && (d.getDay() === 0 || d.getDay() === 6), late = (d, h) => same(d, today) && h <= p.hour;
 const long = d => d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }), h12 = h => h % 12 || 12, half = h => h < 12 ? 'am' : 'pm';
+const opening = $('say').innerHTML;
 let step = 0, day = null, hour = null;
 const tile = (text, label, off, on, go) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = text; b.setAttribute('aria-label', label); b.disabled = off; if (!off) { b.setAttribute('aria-pressed', on); b.onclick = go; } return b; };
 const draw = () => {
@@ -13,8 +14,9 @@ const draw = () => {
   $('days').replaceChildren(...days);
   $('times').replaceChildren(...HOURS.map((h, i) => tile(`${h12(h)}–${h12(h + 1)}${half(h + 1)}`, `${h12(h)} ${half(h)} to ${h12(h + 1)} ${half(h + 1)}`, !!day && late(day, h), h === hour, () => { hour = h; draw(); $('times').children[i].focus(); })));
   const t = hour === null ? '' : `${h12(hour)} ${half(hour)}`;
-  $('say').textContent = day && t ? `Call to request ${long(day)}, at ${t}.` : day ? `${long(day)}. Now choose a time.` : t ? `${t}. Now choose a day.` : 'Choose a day and a time, then call to confirm.';
-  document.querySelector('.done').classList.toggle('ready', !!day && !!t);
+  // What was picked takes the place of the opening line, so the left side stays short. On phones the button itself says it, at the bottom of the screen
+  if (day && t) { $('say').innerText = `${long(day)}, at ${t}.\nYour time is confirmed when you call.`; $('ask').textContent = `Call for ${day.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}, ${t}`; } else $('say').innerHTML = opening;
+  document.body.classList.toggle('ready', !!day && !!t);
 };
 $('prev').onclick = () => { step--; draw(); }; $('next').onclick = () => { step++; draw(); };
 draw(); document.querySelector('.pick').hidden = false;

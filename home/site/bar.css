@@ -1,0 +1,33 @@
+/* The header on the home page and the treatment pages: one look, one file. The header carries the class "rosy" */
+:root:has(.rosy) .top{--rose:#E4698A;--berry:#3D0A1C;--green:#3B7A4A;--green2:#2F653C;--edge:12px;--hero:'Inter Tight','Inter',system-ui,sans-serif;--blush5:#FCE8EC}
+:root:has(.rosy) .top :is(h2,h3,b,button,.btn,.phone button){font-family:var(--hero),'Noto Sans Tamil','Noto Sans Arabic',sans-serif}
+/* The header: part of the pink picture at the top, a white bar as soon as you scroll or open a menu */
+/* One header, two colours: place, sizes and spacing are the same in both states, and every part changes over the same --turn */
+:root:has(.rosy) .top{--turn:.75s cubic-bezier(.4,0,.2,1);font-family:var(--hero);inset:var(--edge) var(--edge) auto;padding-inline:4.25%;color:#111;transition:color var(--turn),background-color var(--turn),box-shadow var(--turn)}:root:has(.rosy) .top.open{--turn:.25s ease-out}
+:root:has(.rosy) .top>nav :is(a,button),:root:has(.rosy) .menu{font-family:var(--hero);font-weight:500;letter-spacing:-.01em}
+:root:has(.rosy) .top .btn{font-family:var(--hero);background:#fff;color:var(--berry);gap:10px;padding:0 8px 0 20px;transition:background-color var(--turn),color var(--turn),transform .25s cubic-bezier(.2,.8,.2,1)}:root:has(.rosy) .top .btn{position:relative}:root:has(.rosy) .top .btn::after{content:'';width:28px;height:28px;border-radius:50%;background:var(--green);transition:background-color var(--turn)}
+/* The arrow is its own layer, so its colour can change together with the circle's */
+:root:has(.rosy) .top .btn::before{content:'';position:absolute;z-index:1;right:8px;top:calc(50% - 14px);width:28px;height:28px;background:#fff;transition:background-color var(--turn);--a:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='none' stroke='%23000' stroke-width='1.700'%3E%3Cpath d='M10 18l8-8M11 10h7v7'/%3E%3C/svg%3E");-webkit-mask:var(--a);mask:var(--a)}
+:root:has(.rosy) .top:is(.stuck,.open) .btn{background:var(--green);color:#fff}:root:has(.rosy) .top:is(.stuck,.open) .btn:hover{background:var(--green2)}:root:has(.rosy) .top:is(.stuck,.open) .btn::after{background:#fff}:root:has(.rosy) .top:is(.stuck,.open) .btn::before{background:var(--green)}
+:root:has(.rosy) .top.clear:not(.open){background-color:#fff0;box-shadow:0 1px 2px #2b241c00,0 6px 24px #2b241c00;color:#fff}.top.clear:not(.open) .sheet{clip-path:inset(0 0 100% 0 round 20px)}
+/* The words take the bar's own colour: white on the pink, black on the white bar */
+:root:has(.rosy) .top>nav>*,:root:has(.rosy) .top .menu{color:inherit;transition:background-color .3s}
+/* The logo's white tile is always there; on the white bar it simply blends in */
+:root:has(.rosy) .top .logo::before{content:'';position:absolute;z-index:-1;inset:-6px -14px;border-radius:20px;background:#fff}
+/* The header menus: same cards and glass pictures as the five treatments (hero-scene/menu.py) */
+:root:has(.rosy) .sheet{color:var(--berry)}:root:has(.rosy) .top.open [aria-expanded=true]{background:var(--blush5)}
+/* Grey at rest with black words; the pink fades in under the pointer, on keyboard focus and while pressed. The dentists keep their own colours */
+:root:has(.rosy) .card{background:#F2F1F1;color:#111;transition:color .4s}
+:root:has(.rosy) .card:not(:has(.photo))::before{content:'';position:absolute;inset:0;z-index:-2;background:linear-gradient(#A82C55,#BC3A65);opacity:0;transition:opacity .4s}
+@media(hover:hover){:root:has(.rosy) .card:not(:has(.photo)):hover{color:#fff}:root:has(.rosy) .card:hover::before{opacity:1}}
+:root:has(.rosy) .card:not(:has(.photo)):is(:focus-visible,:active){color:#fff}:root:has(.rosy) .card:is(:focus-visible,:active)::before{opacity:1}
+:root:has(.rosy) .card b{font-weight:500;letter-spacing:-.03em}
+:root:has(.rosy) .card img{inset:auto 0 0;width:100%;height:auto;aspect-ratio:1;object-fit:contain;padding:0 6% 4%}
+:root:has(.rosy) .card img.photo{mix-blend-mode:normal;padding:0}:root:has(.rosy) .card:has(.photo){background:var(--rose);color:var(--berry)}:root:has(.rosy) .card:has(.photo)+.card:has(.photo){background:#B9C8A2}
+:root:has(.rosy) .aside-list h3{font-weight:500}
+/* Big title, small line under it: never more than two lines, title on one */
+:root:has(.rosy) .card b{font-size:clamp(28px,2.420vw,46px);line-height:1.05;letter-spacing:-.04em;white-space:nowrap}:root:has(.rosy) .card span{font-size:16px;line-height:1.35}
+@media(min-width:701px) and (max-width:1240px){:root:has(.rosy) .card b{font-size:clamp(20px,2.350vw,30px)}:root:has(.rosy) .card span{font-size:15px;hyphens:manual}}
+@media(max-width:700px){:root:has(.rosy) .card{--room:240px}:root:has(.rosy) .card b{font-size:clamp(19px,5.800vw,34px)}:root:has(.rosy) .card span{font-size:15px}}
+@media(max-width:430px){:root:has(.rosy) .card{padding-inline:11px 6px}:root:has(.rosy) .card span{font-size:14px;letter-spacing:-.01em}}
+@media(max-width:800px),(max-aspect-ratio:1/1){:root:has(.rosy) .top{--edge:8px;padding-inline:20px 12px}:root:has(.rosy) .top .logo::before{inset:-6px -12px}}

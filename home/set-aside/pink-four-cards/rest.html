@@ -1,0 +1,39 @@
+<!-- The rest of the pink page. Same words as start.html, new look (pink.css, pink.js). The "Saturday or Sunday?" section was removed at the user's request; a copy is in home/set-aside/pink-map-and-days -->
+<!-- 2. Is this for my problem? -->
+<section class="k doors" id="treatments"><h2>What Brings You In?</h2>
+  <div class="panels">
+    <div class="pl d1"><img class="art" src="img/brings-hurts.webp" alt="" width="1000" height="1000" loading="lazy"><h3><button type="button" aria-expanded="true" aria-controls="a1">Something hurts</button></h3><div class="ans" id="a1"><p>If you have trouble breathing or swallowing, or swelling that is spreading, call 911 or go to an emergency room. For a knocked-out tooth, a swollen face or pain that wakes you, find an open dentist today.</p><a class="go5" href="emergencies.html">See what to do now</a></div></div>
+    <div class="pl d2"><img class="art" src="img/brings-while.webp" alt="" width="1000" height="1000" loading="lazy"><h3><button type="button" aria-expanded="false" aria-controls="a2">It has been a while</button></h3><div class="ans" id="a2"><p>You are welcome here, without judgment. We begin where you are, with a careful cleaning and a full check, then share what we see.</p><a class="go5" href="cleanings.html">Explore your first visit</a></div></div>
+    <div class="pl d3"><img class="art" src="img/brings-straight.webp" alt="" width="1000" height="1000" loading="lazy"><h3><button type="button" aria-expanded="false" aria-controls="a3">I’d like straighter teeth</button></h3><div class="ans" id="a3"><p>Thin, clear trays can guide teeth that have moved, a little at a time. Some bites need braces or a specialist, and if yours does, we will tell you.</p><a class="go5" href="aligners.html">Discover clear aligners</a></div></div>
+    <div class="pl d4"><img class="art" src="img/brings-checkup.webp" alt="" width="1000" height="1000" loading="lazy"><h3><button type="button" aria-expanded="false" aria-controls="a4">A routine checkup</button></h3><div class="ans" id="a4"><p>Small problems rarely hurt, so a regular visit is how they are found. We clean what a toothbrush can’t reach, look at everything, and share what we see.</p><a class="go5" href="cleanings.html">See what to expect</a></div></div>
+  </div>
+  <p class="also">Or explore by treatment: <a href="crowns.html">Crowns</a> <a href="aligners.html">Clear aligners</a> <a href="night-guards.html">Night guards</a> <a href="cleanings.html">Cleanings</a> <a href="emergencies.html">Emergencies</a></p></section>
+<!-- 3. What will you do to me? A walk through the visit: the panel stays still, and each step brings its own picture, words and colour (walk.js). Without motion, the four steps are simply listed -->
+<section class="k tour" id="visit"><h2>See Clearly.<br>Decide Freely.</h2>
+  <div class="pin" style="--len:400vh"><div class="stick"><div class="stage" data-step="1">
+  <ol>
+    <li class="w-look"><img src="img/draw-look-wide.svg" alt="A calm eye looking through a magnifying glass" width="1000" height="870"><div><h3>An unhurried exam.</h3><p>A careful look, at your pace. <span class="nb">X-rays</span> only when there is a reason to take them.</p></div></li>
+    <li class="w-show"><img src="img/draw-show.svg" alt="A phone showing a tooth, half real and half scan" width="800" height="870"><div><h3>A clear picture.</h3><p>A small camera scans your teeth, and we take you through what it shows.</p></div></li>
+    <li class="w-decide"><img src="img/draw-decide.svg" alt="Two doors, one closed and one open with warm light behind it" width="800" height="870"><div><h3>A choice that is yours.</h3><p>Every treatment is explained, with its cost, before any charge. Take the time you need to think it over.</p></div></li>
+    <li class="w-stop"><img src="img/draw-stop.svg" alt="An open hand, raised to say stop" width="800" height="870"><div><h3>Comfort, on your terms.</h3><p>Before we begin, we agree on a signal. Use it at any moment, and we stop.</p></div></li>
+  </ol>
+  <div class="bars" role="group" aria-label="Steps of your visit"><button type="button" aria-label="Step 1: An unhurried exam"><i></i></button><button type="button" aria-label="Step 2: A clear picture"><i></i></button><button type="button" aria-label="Step 3: A choice that is yours"><i></i></button><button type="button" aria-label="Step 4: Comfort, on your terms"><i></i></button></div></div></div></div></section>
+{{CARE}}
+<!-- 4. What will it cost? The full terms must stay on the same screen as the price -->
+<section class="k" id="price"><div class="sheetw price5"><h2><span class="n5">$99</span> <span>for your first visit</span></h2>
+  <ul class="gets5"><li>Comprehensive exam</li><li>X-rays, when needed</li><li>3D scan</li><li>Routine cleaning</li></ul>
+  <div class="fine5">{{TERMS}}</div></div></section>
+<!-- 5. Who are you? Each name sits inside its own dentist's card -->
+<section class="k" id="doctors"><div class="sheetw two5"><div class="txt5"><h2>Two Dentists. Three Languages.</h2><p>Dr. Roy and Dr. Battikha welcome you in English, Tamil or Arabic. They work side by side, and are married to each other.</p><p class="gen"><b>General Dentistry</b><br>Sugar&nbsp;Land, Texas</p></div>
+  <figure class="doc5"><img src="img/hero-jude.webp" alt="Dr. Jude Roy, smiling, in a white coat" width="700" height="700" loading="lazy"><figcaption><b>Dr. Jude Roy, BDS, DDS</b><span>English and Tamil <i lang="ta">வணக்கம்</i></span></figcaption></figure>
+  <figure class="doc5 gr"><img src="img/hero-cheer.webp" alt="Dr. Karmen Battikha, smiling, in a white coat" width="700" height="700" loading="lazy"><figcaption><b>Dr. Karmen Battikha, DDS</b><span>English and Arabic <i lang="ar">أهلاً</i></span></figcaption></figure></div></section>
+<!-- 5b. Dentists near you. Scrolling moves the map to the right; then near.js plays the three steps by itself. DRAFT WORDS -->
+<section class="pin near" data-step="3" style="--len:330vh"><span id="map"></span><div class="stick"><i class="plate"></i>
+  <div class="say3"><div class="step"><h2>Dentists <br>Near You.</h2></div>
+  <div class="step"><h3>But on the <br>Weekend?</h3><p>Most list no Saturday or Sunday hours.</p></div>
+  <div class="step"><h3>Visit Us in <br>Sugar Land.</h3><p>7215 New Territory Blvd, Suite 200.<br>Opening February&nbsp;14,&nbsp;2027.</p></div></div>
+  <div class="tiles"><div class="hours5"><h3>Opening hours</h3><dl><dt>Saturday</dt><dd>8 to 3</dd><dt>Sunday</dt><dd>8 to 3</dd></dl></div>
+  <p class="now5" id="now" hidden>Today <b></b></p>
+  <a class="book5" href="#book"><i><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M10 18l8-8M11 10h7v7"/></svg></i>Book your visit</a></div>
+  {{MAP}}
+  <p class="fine">Hours as listed on OpenStreetMap, December 2026. Many offices there list no hours at all.</p></div></section>
