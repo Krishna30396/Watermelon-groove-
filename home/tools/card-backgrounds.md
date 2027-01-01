@@ -1,4 +1,6 @@
-# Background pictures for "What Brings You In?" (Sri Krishna makes them, January 2027)
+# Background pictures for "What Brings You In?" (January 2027)
+
+Now made by us in `card-art/`. This brief stays in case Sri Krishna wants to swap in other pictures.
 
 Landscape 3:2, at least 2400 x 1600. Object on the right, left side empty for the words.
 Save as: card-hurts, card-while, card-straight, card-checkup.

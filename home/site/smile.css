@@ -7,9 +7,9 @@
 .smile .small{position:absolute;z-index:2;left:var(--px);top:calc(362*var(--u));width:max(330px,calc(290*var(--u)));margin:0;font-weight:500;font-size:max(18px,calc(15*var(--u)));line-height:1.35;letter-spacing:-.01em;color:#fff;text-wrap:balance}
 /* The tooth: a square picture, its middle where the reference has it, standing on the bottom edge */
 .tooth1{position:absolute;z-index:1;left:73.5%;bottom:0;width:calc(612*var(--u));height:calc(612*var(--u));transform:translateX(-50%)}.tooth1>*{width:100%;height:100%;display:block;-webkit-mask:linear-gradient(#000 84%,transparent 99%);mask:linear-gradient(#000 84%,transparent 99%)}
-.cheer{position:absolute;z-index:3;left:var(--px);bottom:0;width:calc(236*var(--u));height:calc(236*var(--u))}.cheer>:is(img,.stand){position:absolute;left:0;bottom:0;width:100%;height:100%;display:block}
-/* The board stands in front, over the edge where the photo ends */
-.sign{position:absolute;z-index:1;left:0;bottom:calc(46*var(--u));width:calc(109*var(--u));height:calc(105*var(--u));margin:0;display:grid;align-content:center;justify-items:center;gap:calc(4*var(--u));text-align:center;color:#B3335A;font-size:calc(13*var(--u));line-height:1.15}.sign svg{position:absolute;inset:0;width:100%;height:100%;fill:#fff;z-index:-1}.sign b{font:400 calc(28*var(--u))/1 var(--hero);letter-spacing:-.04em}.sign span{max-width:7.500em}
+.cheer{position:absolute;z-index:3;left:calc(var(--px) + 46*var(--u));bottom:0;width:calc(270*var(--u));height:calc(270*var(--u))}.cheer>:is(img,.stand){position:absolute;left:0;bottom:0;width:100%;height:100%;display:block}
+/* The board is behind her: her hand closes over its lower edge. Real text, so the date can change */
+.cheer>img{z-index:2;-webkit-mask:linear-gradient(#000 90%,transparent 99.500%);mask:linear-gradient(#000 90%,transparent 99.500%)}.sign{position:absolute;z-index:1;left:calc(-46*var(--u));bottom:calc(41*var(--u));width:calc(128*var(--u));height:calc(118*var(--u));margin:0;display:grid;align-content:center;justify-items:center;gap:calc(4*var(--u));text-align:center;color:#B3335A;font-size:calc(13*var(--u));line-height:1.15}.sign svg{position:absolute;inset:0;width:100%;height:100%;fill:#fff;z-index:-1}.sign b{font:400 calc(28*var(--u))/1 var(--hero);letter-spacing:-.04em}.sign span{max-width:7.500em}
 .stand text{font:600 15px var(--hero);fill:#fff;text-anchor:middle}
 .round{position:absolute;z-index:4;left:50%;bottom:calc(3*var(--u));width:calc(138*var(--u));height:calc(138*var(--u));transform:translateX(-50%);border-radius:50%;background:var(--green);color:#FEF7F1;transition:background-color .3s,scale .5s cubic-bezier(.2,.8,.2,1)}.round:hover{background:var(--green2);scale:1.04}.round:focus-visible{outline:3px solid var(--berry);outline-offset:4px;border-radius:50%}
 .round svg{width:100%;height:100%;display:block}.round text{font:500 11.500px var(--hero);fill:currentColor;white-space:pre}.arrow{fill:none;stroke:currentColor;stroke-width:1.700}.spin{transform-origin:69px 69px}.motion .spin{animation:spin 38s linear infinite}.round:is(:hover,:focus-visible) .spin{animation-play-state:paused}@keyframes spin{to{transform:rotate(360deg)}}
@@ -30,7 +30,7 @@
  .smile{height:auto;min-height:100svh}.card1{height:auto;min-height:100svh;padding:120px 20px 0;display:flex;flex-direction:column}
  .smile :is(h1,.small,.tooth1){position:relative;left:auto;top:auto}.smile h1{margin-left:-3px;font-size:calc(80*var(--u))}
  .smile .small{width:auto;max-width:none;font-size:18px;margin-top:20px}.tooth1{align-self:center;width:calc(392*var(--u));height:calc(392*var(--u));margin:auto -20px 0;transform:none}.tooth1::after{content:none}
- .cheer{left:12px;width:calc(96*var(--u));height:calc(92*var(--u))}.sign{width:calc(96*var(--u));height:calc(92*var(--u));font-size:max(12px,calc(12*var(--u)))}.sign b{font-size:calc(24*var(--u))}.round{left:auto;right:28px;transform:none;width:calc(120*var(--u));height:calc(120*var(--u))}
+ .cheer{left:calc(40*var(--u));width:calc(205*var(--u));height:calc(205*var(--u))}.sign{left:calc(-32*var(--u));bottom:calc(32*var(--u));width:calc(94*var(--u));height:calc(90*var(--u));font-size:max(12px,calc(12*var(--u)))}.sign b{font-size:calc(24*var(--u))}.round{left:auto;right:28px;transform:none;width:calc(120*var(--u));height:calc(120*var(--u))}
  :root:has(.smile) .top{padding-inline:20px 12px}:root:has(.smile) .top .logo::before{inset:-6px -12px}}
 @media(forced-colors:active){.round,.sign{border:1px solid}}
 
@@ -54,3 +54,6 @@
 @media(max-width:800px){.five{flex-direction:column}.five a{height:auto;min-height:172px;display:grid;background:linear-gradient(#A82C55,#BC3A65);grid-template-columns:44% 1fr;grid-template-rows:1fr auto auto 1fr;column-gap:4px;text-align:left;padding:14px 18px 14px 0}.five a::before{display:none}.five img{position:static;grid-area:1/1/5/2;align-self:center;width:100%;height:auto;translate:none}.five :is(b,span){position:static;width:auto;translate:none;opacity:1}.five b{grid-area:2/2;font-size:21px}.five span{grid-area:3/2;margin-top:6px;text-wrap:pretty}}
 @media(prefers-reduced-motion:reduce){.five :is(li,img,b,span){transition:none!important}}
 @media(forced-colors:active){.five a,.visit5{border:1px solid}}
+
+/* Short laptop screens: the words keep their readable size, so she is a little smaller and stays clear of them */
+@media(min-width:801px) and (min-aspect-ratio:1/1) and (max-height:760px){.cheer{width:calc(238*var(--u));height:calc(238*var(--u))}.sign{bottom:calc(36*var(--u));height:calc(112*var(--u))}}
