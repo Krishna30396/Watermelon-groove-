@@ -4,6 +4,7 @@
   "installCommand": "",
   "buildCommand": "node home/site/build.mjs && node home/tools/pack-preview.mjs dist",
   "outputDirectory": "dist",
+  "rewrites": [{ "source": "/slides", "destination": "/slides.html" }],
   "headers": [
     { "source": "/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive" }] }
   ]
