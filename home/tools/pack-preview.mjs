@@ -3,8 +3,8 @@
 import { readFileSync, writeFileSync, mkdirSync, cpSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto'; import { join, dirname } from 'node:path'; import { fileURLToPath } from 'node:url';
 const home = join(dirname(fileURLToPath(import.meta.url)), '..'), site = join(home, 'site'), out = process.argv[2];
-const pages = ['index', 'book', 'crowns', 'aligners', 'night-guards', 'cleanings', 'emergencies'], text = new Map(), seen = new Set(), copy = new Map();
-mkdirSync(join(out, 'films'), { recursive: true });
+const pages = ['index', 'book', 'crowns', 'aligners', 'night-guards', 'cleanings', 'emergencies', 'slides'], text = new Map(), seen = new Set(), copy = new Map();
+mkdirSync(join(out, 'films'), { recursive: true }); cpSync(join(site, 'slides'), join(out, 'slides'), { recursive: true });
 const flat = s => s.replaceAll('../films/', 'films/').replaceAll('../img/', 'brand/').replace(/((?:href|src)="[\w./-]+\.(?:css|js))\?\w+/g, '$1');
 const add = f => { if (seen.has(f) || !existsSync(join(site, f))) return; seen.add(f); const s = readFileSync(join(site, f), 'utf8'); text.set(f, flat(s));
   for (const [, u] of s.matchAll(/["'(]((?:\.\.\/)?[\w./-]+\.(?:css|js|webp|svg|png|jpg|woff2))/g)) { if (/\.(css|js)$/.test(u)) add(u); else if (existsSync(join(site, u))) copy.set(flat('"' + u).slice(1), join(site, u)); } };

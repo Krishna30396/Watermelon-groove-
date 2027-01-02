@@ -1,0 +1,52 @@
+<!-- SECOND VERSION of the home page: one topic per screen, pictures and films only from Vignesh's pack (media in slides/, look in slides.css, films in slides.js).
+     Words come from src/smile.html, rest.html, care.html and book.html. The map is taken from rest.html by build.mjs, so it stays the same on both pages -->
+<!-- 1. Opening: the salt lamp is the whole background, for a calm start (the doctors' wish). It stays still -->
+<section class="smile sl-open" id="top"><div class="stick">
+  <div class="sl-say"><h1>Be Kind To <br>Your Smile</h1><p class="small">Thoughtful dentistry from two dentists in Sugar&nbsp;Land, Texas. <br>Clearly explained, always at your&nbsp;pace.</p></div>
+  <div class="sl-grow"><img src="slides/lamp.webp" alt="A glowing salt lamp on a dark table" width="1280" height="716" fetchpriority="high"></div>
+  <p class="sl-date"><b>Feb&nbsp;14</b> our opening day, 2027</p>
+  <a class="round" href="#book" aria-label="Book your first visit"><svg viewBox="0 0 138 138" aria-hidden="true"><defs><path id="ring" d="M69 69m-51 0a51 51 0 1 1 102 0a51 51 0 1 1-102 0"/></defs><g class="spin"><text><textPath href="#ring" textLength="312">BOOK YOUR FIRST VISIT  •  BOOK YOUR FIRST VISIT  •  </textPath></text></g><path class="arrow" d="M55 83L83 55M58 55H83V80"/></svg></a></div></section>
+<!-- 2. What brings you in: the crown and its scan play by themselves, once, while the four answers light up one after another -->
+<section class="sl sl-in" id="treatments"><div class="head5"><p class="over">How we can help</p><h2>What Brings You In?</h2></div><div class="sl-panel"><div class="sl-full"><img src="slides/exam.webp" alt="A dental crown on still water" width="1280" height="716" loading="lazy"><canvas data-pack="scan" aria-hidden="true"></canvas></div>
+  <button class="sl-pause" type="button" aria-label="Pause the film" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="a" d="M8 6v12M16 6v12"/><path class="b" d="M8 5l11 7-11 7z"/></svg></button>
+  
+  <div class="sl-side"><ul>
+    <li><a href="emergencies.html"><b>Something hurts</b><span>Clear steps for right now. Trouble breathing or swallowing, or swelling that is spreading? Call 911.</span></a></li>
+    <li><a href="cleanings.html"><b>It has been a while</b><span>You are welcome here, without judgment. We begin where you are.</span></a></li>
+    <li><a href="aligners.html"><b>I’d like straighter teeth</b><span>Thin, clear trays guide your teeth, a little at a time.</span></a></li>
+    <li><a href="cleanings.html"><b>A routine checkup</b><span>Small problems rarely hurt, so a regular visit is how they are found.</span></a></li>
+  </ul>
+  <a class="sl-btn" href="book.html"><i><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M10 18l8-8M11 10h7v7"/></svg></i>Book your visit</a></div></div></section>
+<!-- 3. The visit, with its four pictures, from rest.html -->
+{{VISITPART}}
+<!-- 4. Treatments: one large window, five names. The films take turns; pointing at a name shows its own. One round, then it rests -->
+<section class="sl sl-care" id="care"><div class="head5"><p class="over">Treatments</p><h2>Care, Considered in Every Detail</h2></div>
+  <div class="sl-pair"><div class="sl-win">
+    <figure class="on"><img src="slides/crowns.webp" alt="A dental crown resting on still water" width="1280" height="716" loading="lazy"><video data-src="slides/crowns.mp4" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video></figure>
+    <figure><img src="slides/aligners.webp" alt="A clear aligner" width="1280" height="716" loading="lazy"><video data-src="slides/aligners.mp4" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video></figure>
+    <figure><img src="slides/cleanings.webp" alt="A drop of water landing on still water" width="1280" height="716" loading="lazy"><video data-src="slides/cleanings.mp4" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video></figure>
+    <figure><img src="slides/guards.webp" alt="A night guard above still water at night" width="1280" height="716" loading="lazy"><video data-src="slides/guards.mp4" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video></figure>
+    <figure><img src="slides/emergencies.webp" alt="A gloved hand holding a dental crown" width="1280" height="716" loading="lazy"><video data-src="slides/emergencies.mp4" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video></figure>
+    <button class="sl-pause" type="button" aria-label="Pause the films" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="a" d="M8 6v12M16 6v12"/><path class="b" d="M8 5l11 7-11 7z"/></svg></button></div>
+  <ul>
+    <li class="on"><a href="crowns.html"><b>Crowns</b><span>A ceramic cap, shaped to your bite, for a cracked or worn tooth.</span></a></li>
+    <li><a href="aligners.html"><b>Clear aligners</b><span>Thin, clear trays that guide your teeth, a little at a time.</span></a></li>
+    <li><a href="cleanings.html"><b>Cleanings</b><span>A careful cleaning and a full check, at your own pace.</span></a></li>
+    <li><a href="night-guards.html"><b>Night guards</b><span>A smooth guard, made to your bite, to protect teeth as you sleep.</span></a></li>
+    <li><a href="emergencies.html"><b>Emergencies</b><span>In pain? Clear steps to follow now, one at a time.</span></a></li>
+  </ul></div></section>
+<!-- 5. The price, cut out of the watermelon. The full terms must stay on the same screen as the price -->
+<section class="sl sl-fee" id="price">
+  <h2><span class="sl-99">$99</span> <span>for your first visit</span></h2>
+  <ul><li>Comprehensive exam</li><li>X-rays, when needed</li><li>3D scan</li><li>Routine cleaning</li></ul>{{TERMS}}</section>
+<!-- 6. The dentists: their own photos, whole, on the same white they were taken on -->
+<section class="sl sl-docs" id="doctors"><div class="head5"><p class="over">Our dentists</p><h2>Meet Your Dentists</h2></div>
+  <div class="sl-two"><figure><img src="slides/jude.webp" alt="Dr. Jude Roy, smiling, in a white coat" width="700" height="700" loading="lazy"><figcaption><b>Dr. Jude Roy, BDS, DDS</b><em>General Dentistry</em><span>English and Tamil <i lang="ta">வணக்கம்</i></span></figcaption></figure>
+  <figure><img src="slides/karmen.webp" alt="Dr. Karmen Battikha, smiling, in a white coat" width="700" height="700" loading="lazy"><figcaption><b>Dr. Karmen Battikha, DDS</b><em>General Dentistry</em><span>English and Arabic <i lang="ar">أهلاً</i></span></figcaption></figure></div>
+  <p class="sl-foot">They work side by side, and are married to each other.</p></section>
+<!-- 7. Booking: the whole slice, turning once -->
+<section class="sl sl-book" id="book"><div class="sl-full"><img src="slides/slice.webp" alt="A slice of watermelon" width="1280" height="716" loading="lazy"><video data-once data-src="slides/slice.mp4" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
+  <div class="head5"><p class="over">Your first visit</p><h2>Book an Appointment</h2></div>
+  <div class="sl-acts"><a class="sl-btn" href="book.html"><i><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M10 18l8-8M11 10h7v7"/></svg></i>Choose a day</a><a class="sl-btn plain" href="tel:+12817163566" aria-label="Call 281-71-MELON, 281-716-3566">Call 281-71-MELON</a><p>Saturday and Sunday, 8 to 3</p></div></section>
+<!-- 8. The map, from rest.html -->
+{{MAPPART}}

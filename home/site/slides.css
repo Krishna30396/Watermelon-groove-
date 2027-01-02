@@ -1,0 +1,75 @@
+/* The second home page (src/slides.html): one topic per screen, films and photos from Vignesh's pack. Loads after smile.css, pink.css and bar.css */
+html{scroll-padding-top:0}main>section{scroll-margin-top:0}
+.sl{position:relative;min-height:100svh;padding:clamp(104px,13.500svh,136px) 4.25% clamp(28px,4.500svh,48px);display:flex;flex-direction:column;background:#fff;color:var(--berry);font-family:var(--hero);font-size:18px;line-height:1.4;overflow:hidden;isolation:isolate}
+.sl :is(ul,ol){list-style:none;margin:0;padding:0}.sl :is(h3,p,figure){margin:0}.sl a{color:inherit;text-decoration:none}
+.sl :is(a,button):focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:12px}
+.sl :is(img,video),.sl-grow img{display:block;object-fit:cover}
+video[data-src]{opacity:0}video.play{opacity:1}
+.sl-full{position:absolute;inset:0;z-index:-1}.sl-full :is(img,video){position:absolute;inset:0;width:100%;height:100%}
+
+/* 1. Opening. The lamp is the whole background and stays still */
+.sl-open{height:auto;margin:0;background:#0d1611;color:#fff}.sl-open .stick{position:relative;height:100svh;min-height:560px;overflow:hidden}
+.sl-grow{position:absolute;inset:0;background:#0d1611}.sl-grow img{position:absolute;inset:0;width:100%;height:100%;object-position:50% 55%}
+.sl-say{position:absolute;z-index:1;left:47%;right:5%;top:50%;translate:0 -50%}
+.smile.sl-open h1{position:static;margin:0;font-size:min(8.800vw,19svh);line-height:.95;white-space:nowrap}
+.smile.sl-open .small{position:static;margin:clamp(16px,3svh,30px) 0 0;font-size:clamp(16px,1.200vw,19px);width:auto;color:#fff}
+.sl-date{position:absolute;z-index:3;left:4.25%;bottom:36px;margin:0;color:#fff;font-size:16px;line-height:1.3;display:grid}.sl-date b{font-weight:500;font-size:clamp(30px,2.800vw,44px);letter-spacing:-.04em;line-height:1.05}
+.smile.sl-open .round{z-index:3;left:auto;right:4.25%;bottom:36px;transform:none;width:clamp(116px,9.600vw,150px);height:clamp(116px,9.600vw,150px)}.sl-open .round{transition:background-color .3s,scale .5s cubic-bezier(.2,.8,.2,1)}
+
+/* 2. What brings you in. One dark ground with the opening: the lamp fades into it, and the crown has no edges. The heading stands above the film */
+.sl-open,.sl-open .stick,.sl-grow{background:#0b100d!important}.sl-grow::after{content:'';position:absolute;inset:auto 0 0;height:34%;background:linear-gradient(#0b100d00,#0b100d 92%)}
+.sl.sl-in{min-height:0;background:#0b100d;color:#fff;padding:clamp(120px,17svh,168px) 0 clamp(104px,16svh,168px);gap:clamp(40px,7svh,72px)}.sl-in .head5,.sl-in .head5 h2,.sl-in .over{color:#fff!important}
+.sl-panel{position:relative;isolation:isolate;padding:0 4.25%}.sl-full canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0}.sl-full canvas.ok{opacity:1}
+.sl-in .sl-full{width:62%;--m:linear-gradient(90deg,#000 66%,transparent),linear-gradient(transparent,#000 32% 76%,transparent);-webkit-mask:var(--m);-webkit-mask-composite:source-in;mask:var(--m);mask-composite:intersect}
+.sl-side{margin-left:auto;width:min(44%,560px)}.sl-side .sl-btn{margin:clamp(36px,6svh,60px) 0 0 24px}.sl-in li+li{border-top:1px solid #ffffff38}.sl-in li a{display:block;padding:clamp(20px,3.200svh,32px) 0 clamp(20px,3.200svh,32px) 24px;position:relative}
+.sl-in li a::before{content:'';position:absolute;left:0;top:20px;bottom:20px;width:4px;border-radius:4px;background:#F8C1C3;scale:1 0;transform-origin:50% 0;transition:scale .6s cubic-bezier(.2,.8,.2,1)}.sl-in li.on a::before{scale:1 1}.sl-in li.on b,.sl-in a:hover b{color:#F8C1C3}
+.sl-in b,.sl-care b{display:block;font-weight:500;font-size:clamp(24px,2.350vw,36px);line-height:1.1;letter-spacing:-.035em}.sl-in b{transition:color .4s}.sl-in span{display:block;margin-top:10px;font-size:13px;color:#ffffffd9;max-width:50ch;text-wrap:balance}
+.sl-in .sl-pause{left:4.25%;right:auto;bottom:0}.sl-in .sl-pause:focus-visible{outline-color:#fff;border-radius:50%}
+
+/* 3. Your visit: the heading is inside the container and stays while the four steps change */
+.tour{padding-top:12px!important}.stage>.head5{margin:0}.motion .stage>.head5{position:absolute;z-index:2;inset:clamp(104px,13.500svh,128px) 0 auto}
+.motion .tour li{padding-top:clamp(168px,23svh,212px)}.motion .tour li img{height:min(60svh,44vw)}html:not(.motion) .stage{background:#FCE8EC;border-radius:46px;padding-top:56px}html:not(.motion) .stage>.head5{margin-bottom:32px}
+
+/* 4. Treatments: the window runs off the left edge of the screen */
+.sl-pair{flex:1;display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(32px,5vw,84px);align-items:center;margin-top:clamp(28px,4.500svh,52px)}
+.sl-win{position:relative;align-self:stretch;min-height:380px;margin-left:-4.650vw;border-radius:0 46px 46px 0;overflow:hidden;background:#101914}.sl-win figure{position:absolute;inset:0;opacity:0;transition:opacity .7s}.sl-win figure.on{opacity:1}.sl-win :is(img,video){position:absolute;inset:0;width:100%;height:100%}
+.sl-care li a{display:block;padding:clamp(9px,1.500svh,16px) 0 clamp(9px,1.500svh,16px) 22px;position:relative}.sl-care li a::before{content:'';position:absolute;left:0;top:14px;bottom:14px;width:4px;border-radius:4px;background:var(--rose);scale:1 0;transform-origin:50% 0;transition:scale .6s cubic-bezier(.2,.8,.2,1)}.sl-care li.on a::before{scale:1 1}.sl-care li b{transition:color .4s}.sl-care li.on b{color:var(--deep)}
+.sl-care span{display:block;margin-top:3px;font-size:13px;text-wrap:balance;max-width:44ch}
+.sl-pause{position:absolute;right:18px;bottom:18px;width:48px;height:48px;padding:0;border:0;border-radius:50%;background:#fff;color:var(--berry);cursor:pointer}.sl-pause[hidden]{display:none}.sl-pause svg{width:24px;height:24px;display:block;margin:auto;fill:none;stroke:currentColor;stroke-width:2.400;stroke-linecap:round;stroke-linejoin:round}.sl-pause .b,.sl-pause.off .a{display:none}.sl-pause.off .b{display:block}.sl-win .sl-pause:focus-visible{outline-color:#fff;border-radius:50%}
+
+/* 5. The price */
+.sl-fee{padding-block:clamp(112px,15svh,150px) clamp(28px,4.500svh,48px);background:var(--glow);align-items:center;text-align:center;justify-content:space-between;gap:clamp(14px,2.400svh,26px)}.sl-fee h2{margin:0;font-weight:500;font-size:clamp(24px,2.700vw,42px);line-height:1.15;letter-spacing:-.035em}.sl-fee h2 span{display:block}
+.sl-99{font-size:min(40vw,46svh);line-height:.8;letter-spacing:-.065em;padding:.04em .07em .06em 0;color:#E4564F;background:linear-gradient(#B01F3Fb3,#B01F3F99),url(slides/flesh.webp) 50% 100%/120% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}.sl-99+span{margin-top:.3em}
+.sl-fee ul{display:flex;flex-wrap:wrap;justify-content:center;font-weight:500;font-size:clamp(20px,2.200vw,34px);letter-spacing:-.03em}.sl-fee li{padding:0 clamp(14px,1.800vw,28px)}.sl-fee li+li{border-left:1px solid #3D0A1C40}
+.sl-fee .terms{max-width:1180px;display:grid;grid-template-columns:1fr 1fr;gap:10px clamp(28px,4vw,64px);text-align:left;font-size:14px;line-height:1.5;border-top:1px solid #3D0A1C30;padding-top:18px}
+
+/* 6. The dentists */
+.sl-docs{padding-bottom:0}.sl-two{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:1260px;width:100%;margin:clamp(18px,3svh,34px) auto 0;align-items:end}
+.sl-two figure{display:grid;justify-items:center;gap:18px}.sl-two img{width:min(100%,47svh);height:auto;aspect-ratio:1;-webkit-mask:linear-gradient(transparent,#000 .8%);mask:linear-gradient(transparent,#000 .8%)}.sl-two figcaption{order:-1;display:grid;gap:2px;text-align:center}.sl-two figure{gap:14px}.sl-two b{font-weight:500;font-size:clamp(21px,1.900vw,28px);letter-spacing:-.03em;line-height:1.2}.sl-two em{font-style:normal;font-weight:500}.sl-two i{font-style:normal;color:var(--deep);margin-left:6px;white-space:nowrap}
+.sl-foot{order:3;margin-inline:-4.650vw!important;padding:18px 20px;text-align:center;background:var(--blush5);font-size:17px;text-wrap:balance}
+
+/* 7. Booking */
+.sl-book{background:#b3c2ac;align-items:center;justify-content:space-between}.sl-book .over{color:var(--berry)!important}.sl-book .sl-full :is(img,video){object-position:50% 100%}
+.sl-acts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}.sl-acts p{flex-basis:100%;text-align:center}.sl-btn{min-height:56px;display:inline-flex;align-items:center;gap:12px;border-radius:99px;padding:0 26px 0 8px;background:var(--green);font-weight:500;transition:background-color .3s}.sl a.sl-btn{color:#fff}.sl-btn:hover{background:var(--green2)}.sl-btn i{width:40px;height:40px;border-radius:50%;background:#fff;display:grid;place-items:center}.sl-btn svg{width:28px;fill:none;stroke:var(--green);stroke-width:1.700}.sl a.sl-btn.plain{background:#fff;color:var(--berry);padding-inline:26px}.sl a.sl-btn:focus-visible{outline-color:var(--berry);border-radius:99px}
+
+/* The header menus show the same films as stills */
+:root:has(.sl-open) .card img:not(.photo){inset:auto 10px 10px;width:calc(100% - 20px);aspect-ratio:1.150;object-fit:cover;padding:0;border-radius:14px}:root:has(.sl-open) .sheet .cards .card:has(.photo){background:#fff;box-shadow:inset 0 0 0 1px #3D0A1C1f}
+
+@media(max-width:800px),(max-aspect-ratio:1/1){
+ .sl{padding:96px 20px 28px}.smile.sl-open,.sl-open .stick{min-height:100svh}
+ .sl-say{left:20px;right:20px;top:112px;text-align:center;translate:none}.smile.sl-open h1{font-size:min(17.500vw,12svh)}.smile.sl-open .small{font-size:16px;max-width:32ch;margin:14px auto 0}.smile.sl-open .small br{display:none}
+ .sl-grow img{top:24svh;height:76svh;-webkit-mask:linear-gradient(transparent,#000 22%);mask:linear-gradient(transparent,#000 22%)}.sl-grow img{object-position:28% 55%}.sl-date{left:22px;bottom:30px}.smile.sl-open .round{right:20px;bottom:24px;width:108px;height:108px}
+ .sl.sl-in{padding:104px 0 88px;gap:20px}.sl-panel{padding:0}.sl-in .sl-full{position:relative;z-index:0;width:100%;height:clamp(230px,36svh,420px);--m:linear-gradient(transparent,#000 16% 76%,transparent);-webkit-mask-composite:initial;mask-composite:initial}.sl-side{width:auto;margin:20px 24px 0}.sl-side .sl-btn{margin:36px 0 0 16px}.sl-in li a{padding:18px 0 18px 16px}.sl-in span{margin-top:7px}.sl-in b,.sl-care b{font-size:23px}.sl-in .sl-pause{z-index:1;left:auto;right:20px;bottom:auto;top:calc(clamp(230px,36svh,420px) - 60px)}
+ .motion .stage>.head5{top:100px}.motion .bars{top:160px}.motion .tour li{padding-top:212px}.motion .tour li>div{padding-top:0}.motion .tour li img,.motion .tour .w-look img{height:min(42svh,100vw)}html:not(.motion) .stage{border-radius:32px}
+ .sl-pair{display:flex;flex-direction:column;align-items:stretch;gap:12px;margin-top:22px}.sl-win{flex:1 0 22svh;min-height:180px;margin-inline:-12px;border-radius:32px}.sl-care li a{padding:7px 0 7px 16px}.sl-care li a::before{top:9px;bottom:9px}.sl-care span{margin-top:1px;line-height:1.3}
+ .sl-99{font-size:min(50vw,24svh)}.sl-fee ul{display:grid;width:100%;font-size:22px}.sl-fee li{padding:clamp(5px,1.100svh,11px) 0;width:100%}.sl-fee li+li{border-left:0;border-top:1px solid #3D0A1C30}.sl-fee .terms{grid-template-columns:1fr;gap:6px;line-height:1.4;padding-top:12px}.sl-fee{gap:12px;padding:108px 20px 28px}
+ .sl-two{gap:0}.sl-docs{padding-inline:8px}.sl-foot{margin-inline:-8px!important}
+ .sl-book .sl-full{inset:24svh 8px 25svh;border-radius:32px;overflow:hidden}.sl-book{background:var(--glow)}.sl-book .sl-full :is(img,video){object-position:50% 50%}}
+/* Phones: every heading is one size, small enough for the longest to stay on one line */
+@media(max-width:800px),(max-aspect-ratio:1/1){body :is(.head5,.maphead) h2{font-size:min(6.700vw,54px)!important;white-space:nowrap}}
+@media(max-width:640px){.sl-two{grid-template-columns:1fr;gap:26px}.sl-two img{width:min(100%,46svh)}}
+/* Short screens: the heading keeps its own space, and the price stays with all its terms */
+@media(max-height:720px) and (min-width:801px) and (min-aspect-ratio:1/1){.sl{padding-top:102px;padding-bottom:16px}body :is(.head5,.maphead) h2{font-size:clamp(32px,6.400svh,46px)!important}.sl .head5 h2{margin-top:4px}.sl-99{font-size:38svh}.sl-fee{gap:8px;padding-top:108px}.sl-fee .terms{padding-top:10px;line-height:1.4}.sl-care li a{padding-block:6px}.sl-pair{margin-top:20px}.sl-book .sl-full{top:16svh}.sl-book .sl-full :is(img,video){width:auto;aspect-ratio:1280/716;inset:0 auto 0 50%;translate:-50% 0;-webkit-mask:linear-gradient(90deg,transparent,#000 16% 84%,transparent);mask:linear-gradient(90deg,transparent,#000 16% 84%,transparent)}.sl-two img{width:min(100%,40svh)}.sl-foot{padding:10px 20px}}
+@media(max-height:740px) and (max-width:800px){.sl{padding-top:84px;padding-bottom:16px}.sl-fee{padding:88px 20px 14px}.sl .head5 h2{margin-top:4px}.motion .stage>.head5{top:82px}.motion .bars{top:132px}.motion .tour li{padding-top:178px}.sl-say{top:92px}.sl-grow img{top:34svh;height:66svh}.sl-date b{font-size:26px}.sl-99{font-size:min(38vw,18svh)}.sl-fee{gap:6px}.sl-fee ul{grid-template-columns:1fr 1fr;font-size:16px}.sl-fee li{padding:5px 0}.sl-fee li:nth-child(2){border-top:0}.sl-fee h2{font-size:18px}.sl-fee .terms{line-height:1.32;padding-top:8px}.smile.sl-open h1{font-size:min(16vw,11svh)}.smile.sl-open .round{width:88px;height:88px}.sl-book .sl-full{inset:26svh 8px 33svh}}
+@media(prefers-reduced-motion:reduce){.sl *{transition:none!important}}
+@media(forced-colors:active){.sl-btn,.sl-pause{border:1px solid}.sl-99{-webkit-text-fill-color:CanvasText;background:none}}
